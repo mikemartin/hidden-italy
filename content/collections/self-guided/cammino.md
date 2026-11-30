@@ -358,7 +358,7 @@ page_builder:
             content:
               -
                 type: text
-                text: 'With a total length of 258 kilometres, the Cammino can be completed in 17 days if you want to do the whole route in one go. The Cammino can be broken up into three distinct one-week itineraries that can be completed independently and in any combination:'
+                text: 'With a total length of 258 kilometres, the Cammino can be completed in 17 days if you want to do the whole route in one go. The Cammino can be broken up into three distinct itineraries that can be completed independently:'
           -
             type: paragraph
             content:
@@ -437,6 +437,7 @@ page_builder:
         image: self-guided/cammino-of-st-francis-lazio/1.8.jpg
         type: walk
         enabled: true
+        total_distance: 258.0
       -
         id: LkFJfQztXsujxcoVBRogX
         title: 'Boutique accommodation'
@@ -446,7 +447,7 @@ page_builder:
             content:
               -
                 type: text
-                text: "Hidden Italy uses the best accommodation available, a mix of 3-star hotels and lovely family-run 'agriturismos', always with private ensuite bathrooms."
+                text: "In the spirit of the long-distance pilgrimage, we have sought to keep the costs down. The accommodation is in centrally located, historic, family-run 3-star hotels.\_They are comfortable and welcoming. All rooms have ensuite bathrooms."
           -
             type: paragraph
         media:
@@ -579,7 +580,7 @@ locations: central-italy
 landscapes:
   - countryside
 updated_by: 4
-updated_at: 1796075350
+updated_at: 1796075623
 image: self-guided/p5020858.jpg
 gallery:
   - self-guided/rome-1.jpg
