@@ -137,8 +137,8 @@ page_builder:
     type: overview
     enabled: true
     images:
-      - self-guided/cammino-of-st-francis-lazio/p6051915.jpg
       - self-guided/cammino-of-st-francis-umbria-1/3.jpg
+      - self-guided/cammino-of-st-francis-lazio/p6051915.jpg
       - self-guided/cammino-of-st-francis-umbria-2/spoleto.jpg
     show_topography: false
   -
@@ -228,6 +228,7 @@ page_builder:
         elevation: 257
         meals_included:
           - breakfast
+        photo: self-guided/cammino-of-st-francis-umbria-1/umbria-3686911_1280.jpg
       -
         id: Q9CQHZQSWpCwXSG3wA43D
         title: 'Traverse mountain sides'
@@ -359,7 +360,7 @@ locations: central-italy
 landscapes:
   - countryside
 updated_by: 4
-updated_at: 1796073875
+updated_at: 1796073991
 image: self-guided/p5020858.jpg
 gallery:
   - self-guided/rome-1.jpg
