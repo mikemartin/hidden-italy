@@ -228,6 +228,54 @@ page_builder:
         elevation: 257
         meals_included:
           - breakfast
+      -
+        id: Q9CQHZQSWpCwXSG3wA43D
+        title: 'Traverse mountain sides'
+        description: 'After a steep climb to the Franciscan convent of Monteluco (built around a cave in which St Francis lived), this walk crosses forests, along paths that traverse mountain sides with breath-taking views of the Tiber and Nera valleys. After a steep downhill path, you arrive at a hamlet and then follow the Nera River to a gorgeous, small hilltop town.'
+        duration: 6.0
+        distance: 21.0
+        elevation: 666
+        photo: self-guided/cammino-of-st-francis-umbria-2/img_5409.jpg
+        meals_included:
+          - breakfast
+      -
+        id: TRZBobPLG3xh_1uCHLtaj
+        title: 'Overnight in a pretty medieval village'
+        description: 'Today’s walk takes you along a flat trail that passes through a national park beside the Nera River to a pretty medieval village sitting on a rocky pinnacle above the river. Along the way, you will be able to detour to visit a spectacularly sited abbey founded in the 8th century considered one of the most beautiful in central Italy, where you can have lunch and enjoy the views.'
+        duration: 5.0
+        distance: 18.0
+        elevation: 86
+        photo: self-guided/cammino-of-st-francis-umbria-2/7.jpg
+        meals_included:
+          - breakfast
+      -
+        id: qim4e6khJsc7MMBJBBS55
+        title: 'Follow the Nera River'
+        description: 'A spectacular waterfall created when the Romans drained the marshlands of Rieti in 267 BC and a serene lake are the highlights of today’s walk. The undulating trail follows the Nera River along quiet country roads and marked pathways to the lake, home of the Italian national rowing team, where you’ll stay in a hotel on the lake shores.'
+        duration: 3.5
+        distance: 14.0
+        elevation: 178
+        photo: self-guided/cammino-of-st-francis-umbria-2/sofia-msnxoysxjsq-unsplash.jpg
+        meals_included:
+          - breakfast
+      -
+        id: FI7Pmc2upGURig8lxDkJV
+        title: 'Discover the Rieti Valley'
+        description: 'The day’s walk is probably the most demanding of the week, but is also one of the most spectacular. It starts by crossing the border from Umbria into the region of Lazio, climbing to an ancient village perched high above the lake. It continues to a remote  forest and an ancient tree that is believed to have sheltered St Francis during a storm. The long downhill walk is rewarded with an overnight in a medieval village which has beautiful views across the Rieti valley.'
+        duration: 6.0
+        distance: 20.0
+        elevation: 726
+        photo: self-guided/cammino-of-st-francis-umbria-2/img_5356.jpg
+        meals_included:
+          - breakfast
+      -
+        id: 5_cACbUzFPUhOKh36S9nm
+        title: 'Forests, Fields and Farms'
+        description: 'Today takes on a lovely walk through forests, fields and farms to another charming town, followed by a visit to a 13th century sanctuary where St Francis took refuge in the later stages of his life. It finishes in the buzzy centre of Rieti, with shops, restaurants, a rich history and a beautiful cathedral.'
+        duration: 5.0
+        distance: 18.0
+        elevation: 326
+        photo: self-guided/cammino-of-st-francis-umbria-2/p4280723-a.jpg
     section_background: none
     type: itinerary
     enabled: true
@@ -248,7 +296,7 @@ locations: central-italy
 landscapes:
   - countryside
 updated_by: 4
-updated_at: 1796073473
+updated_at: 1796073647
 image: self-guided/p5020858.jpg
 gallery:
   - self-guided/rome-1.jpg
