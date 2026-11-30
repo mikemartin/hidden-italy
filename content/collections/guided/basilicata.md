@@ -144,7 +144,7 @@ page_builder:
         meals_included:
           - breakfast
           - lunch
-        description: "This morning you pull on your boots and head south out of town into the 'Murgia', rolling hills that surround Matera.  At the end of the walk we head to a nearby 'agriturismo' for a farm-fresh lunch, followed by a guided visit to rock hewn, 9th century church whose frecoes have been called the 'Sistine Chapel of the Dark Ages' and after the visit we are transferred back to town.  The evening is free."
+        description: "This morning you pull on your boots and head south out of town into the 'Murgia', rolling hills that surround Matera.  At the end of the walk we head to a nearby 'agriturismo' for a farm-fresh lunch, followed by a guided visit to rock hewn, 9th century church whose frescoes have been called the 'Sistine Chapel of the Dark Ages' and after the visit we are transferred back to town.  The evening is free."
         duration: 3.0
         distance: 10.0
         elevation: 304
@@ -298,7 +298,7 @@ page_builder:
             content:
               -
                 type: text
-                text: "Food, of course, is also a highlight travelling anywhere in Italy, but particularly in the south.  In Basilicata, the cooking is generally very wholesome home-cooking, derived from a long tradition of the 'cucina povera'.  It is based on very fresh season ingredients: fruit and vegetables from the gardens; fresh fish on the coast; and fresh pastas (paricularly ravioli), cheeses and preserved meats in the mountains.  Peperone crusco is the signature dish, sun-dried red peppers that garnish many offering!"
+                text: "Food, of course, is also a highlight of travelling anywhere in Italy, but particularly in the south.  In Basilicata, the cooking is generally very wholesome home-cooking, derived from a long tradition of the 'cucina povera'.  It is based on very fresh seasonal ingredients: fruit and vegetables from the gardens; fresh fish on the coast; and fresh pasta (particularly ravioli), cheeses and preserved meats in the mountains.  Peperone crusco is the signature dish, sun-dried red peppers that garnish many offerings!"
         media:
           - guided/107.jpeg
     show_topography: true
@@ -389,8 +389,8 @@ show_from: true
 seasons: autumn
 locations: southern-italy
 simple_likes: 0
-updated_by: 3
-updated_at: 1795745438
+updated_by: 4
+updated_at: 1796072041
 duplicated_from: d1cf26b9-fdc7-42a1-b94e-f54b36e98efe
 teaser: 'Twelve nights in the heart of southern Italy: mountains, parks and spectacular coastline!'
 image: guided/fasanelli-2.webp

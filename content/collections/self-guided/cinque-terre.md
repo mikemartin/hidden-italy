@@ -6,7 +6,7 @@ name: 'Cinque Terre'
 region: Liguria
 days: 7
 updated_by: 4
-updated_at: 1795562195
+updated_at: 1796071950
 grade: 3
 inclusions:
   - 'Six nights accommodation'
@@ -35,7 +35,7 @@ page_builder:
         content:
           -
             type: text
-            text: "This continous walk along the Cinque Terre follows stone paths that have linked the villages for centuries, starting in Levanto at the eastern end of the National Park and finishing in glorious Portovenere at the western end of the park. They twist and wind along the rugged coast passing through pine forests and terraced vineyards, with breath-taking views out over the Mediterranean, including the less walked routes from Riomaggiore to Portovenere and around the little island off Portovenere. At the end of the walk, you'll be dropped off at La Spezia railway station (on the Rome/Genoa line)."
+            text: "This continuous walk along the Cinque Terre follows stone paths that have linked the villages for centuries, starting in Levanto at the eastern end of the National Park and finishing in glorious Portovenere at the western end of the park. They twist and wind along the rugged coast passing through pine forests and terraced vineyards, with breath-taking views out over the Mediterranean, including the less walked routes from Riomaggiore to Portovenere and around the little island off Portovenere. At the end of the walk, you'll be dropped off at La Spezia railway station (on the Rome/Genoa line)."
     title: 'Stone paths linking the villages for centuries'
     images:
       - self-guided/the-cinque-terre/vernazza-6.jpg
@@ -182,7 +182,7 @@ page_builder:
             content:
               -
                 type: text
-                text: "You follow well-marked tracks, and there are some long climbs up stone stairs.\_The trails between Monterosso and Vernazza and Vernazza and Riomaggiore can get busy in summer but the crowds (usually daytrippers) can be avioded by getting early starts.\_The walks can be comfortably done in half a day, which leaves you plenty of time to explore the little villages you'll be staying in.\_Full details on each walk are on the itinerary."
+                text: "You follow well-marked tracks, and there are some long climbs up stone stairs.\_The trails between Monterosso and Vernazza and Vernazza and Riomaggiore can get busy in summer but the crowds (usually daytrippers) can be avoided by getting early starts.\_The walks can be comfortably done in half a day, which leaves you plenty of time to explore the little villages you'll be staying in.\_Full details on each walk are on the itinerary."
         image: self-guided/the-cinque-terre/img_1544.jpg
         type: walk
         enabled: true
