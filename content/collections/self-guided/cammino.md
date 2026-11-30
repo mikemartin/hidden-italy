@@ -276,6 +276,69 @@ page_builder:
         distance: 18.0
         elevation: 326
         photo: self-guided/cammino-of-st-francis-umbria-2/p4280723-a.jpg
+      -
+        id: me4vseWmWcJpvOBaZdYQ3
+        title: 'Walk into the Apennines'
+        description: 'A mostly flat and easy stage that takes you along creeks and through fields and forests, crossing a 4th century Roman bridge, before climbing up to a small farming town, whose ancient walls are over 2000 years old. You stay in a lovely ‘agriturismo’ on the edge of the town.'
+        duration: 5.5
+        distance: 21.0
+        elevation: 256
+        photo: self-guided/cammino-of-st-francis-lazio/7.jpg
+        meals_included:
+          - breakfast
+      -
+        id: qLxjTIiw68B5ezHNu4abD
+        title: 'Ramble through countryside'
+        description: 'Today’s route takes you south along unsealed country lanes with spectacular mountain scenery and very pleasant walks through orchards, fields and farms, passing an historic village, two lovely Romanesque churches before arriving at an attractive farming village.'
+        duration: 4.0
+        distance: 12.0
+        elevation: 214
+        photo: self-guided/cammino-of-st-francis-lazio/12.7.jpg
+        meals_included:
+          - breakfast
+      -
+        id: HDeTCUSDZFw7iMigY03sK
+        title: 'Farmland and orchards'
+        description: 'Leading down from the mountains onto the Tiber Valley plain, this long and undulating itinerary on unsealed country roads stretches through rich farmlands and orchards to finish at a lovely hilltop town. You will be picked up from here and driven back to your Day 3 accommodation, where you will spend a second night.'
+        duration: 4.0
+        distance: 15.0
+        elevation: 329
+        photo: self-guided/cammino-of-st-francis-lazio/12.2.jpg
+        meals_included:
+          - breakfast
+      -
+        id: 3zU4wsVBmjI7mLv8GaFiv
+        title: 'Passieggiata and an Orsini palace'
+        description: 'This morning you will be driven back to the hilltop town to continue your walk.  Passing through a number of pretty towns, todays walk takes you down onto the plains, passing through a nature reserve, following gravel and asphalt roads before finishing in a buzzy hill-town, famous for its passeggiata and an 18th century Orsini palace. With notice, it is possible to break this leg of the walk into two, staying in a small village along the way. (8 kms then 18 kms).'
+        duration: 6.0
+        distance: 26.0
+        elevation: 398
+        photo: self-guided/cammino-of-st-francis-lazio/13.4.jpg
+        meals_included:
+          - breakfast
+      -
+        id: n8NfkPgJbgP9Ko8zjifoI
+        title: 'First contact with Rome'
+        description: 'The first half of the day is a very pleasant walk through farmland and another nature reserve, while the second half transitions into the busy outer suburbs of Rome finishing at lovely hotel in the fashionable Monte Sacro district.'
+        duration: 5.0
+        distance: 18.0
+        elevation: 132
+        photo: self-guided/cammino-of-st-francis-lazio/p4300817.jpg
+        meals_included:
+          - breakfast
+      -
+        id: rGnxbJiYccIg4lFUHM233
+        title: 'Arrive at the Vatican'
+        description: 'While there is a nearby station that can take you directly to the Vatican, today’s walk is well worth the effort, following a cycle path/greenway that winds along beside the Aniene River before crossing the famous Milvio Bridge then following the Tiber River past eight more bridges to the Castel Sant’Angelo and St Peter’s Square.'
+        duration: 4.5
+        distance: 15.0
+        elevation: 58
+        photo: self-guided/cammino-of-st-francis-lazio/rome-1.jpg
+      -
+        id: zqeByEfrCPlGdU93U-3U1
+        title: 'Depart Rome'
+        description: 'After breakfast, you are fee to continue your holiday.'
+        photo: self-guided/cammino-of-st-francis-lazio/20.jpg
     section_background: none
     type: itinerary
     enabled: true
@@ -296,7 +359,7 @@ locations: central-italy
 landscapes:
   - countryside
 updated_by: 4
-updated_at: 1796073647
+updated_at: 1796073875
 image: self-guided/p5020858.jpg
 gallery:
   - self-guided/rome-1.jpg

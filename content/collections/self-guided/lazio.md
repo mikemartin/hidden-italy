@@ -6,7 +6,7 @@ name: 'Cammino of St Francis Part 3: Lazio'
 region: Lazio
 days: 8
 updated_by: 4
-updated_at: 1791421244
+updated_at: 1796073911
 grade: 4
 inclusions:
   - '7 nights accommodation'
