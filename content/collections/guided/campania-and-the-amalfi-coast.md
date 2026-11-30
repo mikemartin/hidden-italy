@@ -7,8 +7,8 @@ region: 'Campania and Basilicata'
 days: 13
 seasons: spring
 grade: 3
-updated_by: 3
-updated_at: 1795749692
+updated_by: 4
+updated_at: 1796072732
 image: guided/ravello-5.jpg
 tour_size: 15
 inclusions:
@@ -286,7 +286,7 @@ page_builder:
             content:
               -
                 type: text
-                text: "At one time the capital of a kingdom, Naples, and the surrounding region of Campania, is a land of contrasts, and this is reflected in region's cuisine. The poorest and most authentic cooking is intermingled with that of the nobility, which draws heavily from French traditions. With pizza, spaghetti, mozzarella and expresso coffee, Campania created dishes that are not only part of the national cuisine but also part of international gastronomy. \_Campanian cooking is often simple, the chefs respecting the freshness and integrity of their excellent ingredients: vegetables and fruit grown in volcanic soils as well as the abundant fresh fish.\_ We’ll have plenty of opportunity to sample this in all its variety as we move from the city to the mountains and then the coast.\_ Campania's excellent wines also have a very long history, dating back to Greek and Roman times.\_\_Wine is included with each meal."
+                text: "At one time the capital of a kingdom, Naples and the surrounding region of Campania is a land of contrasts, and this is reflected in the region's cuisine. The poorest and most authentic cooking is intermingled with that of the nobility, which draws heavily from French traditions. With pizza, spaghetti, mozzarella and espresso coffee, Campania has created dishes that are not only part of the national cuisine but also part of international gastronomy. \_Campanian cooking is often simple, with chefs respecting the freshness and integrity of their excellent ingredients: vegetables and fruit grown in volcanic soils as well as the abundant fresh fish.\_ We’ll have plenty of opportunity to sample this in all its variety as we move from the city to the mountains and then the coast.\_ Campania's excellent wines also have a very long history, dating back to Greek and Roman times.\_\_Wine is included with each meal."
         media:
           - guided/campania-and-the-amalfi-coast/22.5.jpg
         type: food

@@ -70,7 +70,7 @@ page_builder:
       -
         id: mjflfz9u
         title: 'Enjoy mountain hospitality'
-        summary: 'Enjoy the generous hospitality of the the mountain people in this little-visited part of Italy: warm welcomes, fine food'
+        summary: 'Enjoy the generous hospitality of the mountain people in this little-visited part of Italy: warm welcomes, fine food'
         icon: ski-alpine-Chalet.svg
       -
         id: mjflgcks
@@ -408,8 +408,8 @@ page_builder:
     hide_from_subnav: true
 seasons: summer
 locations: northern-italy
-updated_by: 3
-updated_at: 1795740125
+updated_by: 4
+updated_at: 1796072656
 gallery:
   - guided/trails-to-freedom/94.jpg
   - guided/trails-to-freedom/3-(2).jpg
