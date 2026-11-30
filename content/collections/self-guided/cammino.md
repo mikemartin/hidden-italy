@@ -463,9 +463,11 @@ page_builder:
             content:
               -
                 type: text
-                text: TBA
+                text: "You’ll be walking through two of central Italy’s most characterful food regions. Umbria's focus is on excellent local olive oil, Sagrantino wine, norcineria (cured meats and sausages), lentils, truffles and chocolate. Dishes here are deliberately simple and ingredient-driven — good produce, olive oil, a fire or oven, and time. While in Lazio, the cooking is robust, seasonal country fare shaped by Rome: thick bucatini with classic sauces such as cacio e pepe or carbonara, second courses that range from baccalà and oxtail stew to lamb and offal, and artichokes prepared either stuffed with garlic and mint or deep-fried alla giudia."
         type: food
         enabled: true
+        media:
+          - self-guided/cammino-of-st-francis-umbria-2/7.6.jpg
     section_background: dark
     type: experience
     enabled: true
@@ -580,7 +582,7 @@ locations: central-italy
 landscapes:
   - countryside
 updated_by: 4
-updated_at: 1796075623
+updated_at: 1796080073
 image: self-guided/p5020858.jpg
 gallery:
   - self-guided/rome-1.jpg
