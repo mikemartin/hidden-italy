@@ -146,54 +146,92 @@ page_builder:
     section_background: none
     type: highlights
     enabled: false
-    heading: 'Cammino of St Francis'
+    heading: 'Highlights of the Cammino of St Francis'
     activities:
       -
-        id: 2GTrPDugpqsCNKiic01OB
-        title: 'Section 1 Umbria 1 - 6 days'
-        summary: 'The first section takes you across the beautiful Valle Umbra from the stunning art of Assisi to elegant Spoleto, passing through olive groves, vineyards, farmland and some of the most interesting towns in Umbria.'
-        icon: agriculture-sunflower.svg
+        id: jLnU-i5_lTHjvxZsgSVVX
+        title: "Walking through the 'green heart' of Italy"
+        summary: 'Enjoy a continuous walk through hilltop villages and an unspoilt region of rolling green hills, woods and valleys.'
+        icon: trekking-trekking.svg
       -
-        id: T2J5h8w3ZmFDYpuibTvSN
-        title: 'Section 2 Umbria 2 - 7 days'
-        summary: 'The second section takes you from Spoleto over Monteluco and into the Nera River Valley, a remote area of steep wooded valleys and upland villages surrounded by high mountains. It follows well-marked trails through forests, along river valleys and past lakes to Rieti, home of the Sabines and an ancient rival of Rome.'
-        icon: culture-cappuccino.svg
-      -
-        id: Le3aVYxUSahcg-9dpqxfg
-        title: 'Section 3 Lazio'
-        summary: "The final section takes you along marked trails through the foothills of the Apennines and across fertile plains and farmlands to Rome, the Eternal City. On the last day, you follow a cycle path/greenway beside the Tiber River to the steps of St. Peter's Basilica in Vatican City."
+        id: LnwUzmIcPbqTwIu8axKKZ
+        title: 'Savour the famous food and wines'
+        summary: "Enjoy the region's hearty cuisine: pasta served with garden fresh vegetables, cheeses and meats, teamed with fine wines."
         icon: culture-cheese.svg
+      -
+        id: HCdMGEtiSOOQvGZrBkvXG
+        title: "Lose yourself in the region's fine art"
+        summary: "Lose yourself in small villages and towns holding some of Italy's finest art: Giotto, Pinturicchio and Fra Lippo Lippi."
+        icon: medieval-castle-wall.svg
+      -
+        id: vlhEWu6STldZqVZoSkRLz
+        title: 'Enjoy the accommodation'
+        summary: "Staying in welcoming, family-run accommodation, you'll have plenty of time to explore the gorgeous little-visited towns."
+        icon: culture-Vineyard.svg
+      -
+        id: iqL5dhqNUeXMnkWKrrlH1
+        title: 'Explore the Eternal City'
+        summary: "Your last in the heart of Rome, a few steps from the Vatican, is a perfect base from which to explore the 'Eternal City'"
+        icon: culture-Colosseum.svg
+      -
+        id: '-FWISt56GaaQ3Kvo9vXp1'
+        title: 'Pull on your boots, we’ll handle the rest'
+        summary: 'Enjoy yourself as everything has been looked after, private transfers, daily bag moves, maps, our app and 24-hour local support.'
+        icon: culture-champagne.svg
   -
     id: Caw8prNC_xr-10UnjrGkF
     days:
       -
         id: Ie5cEJe1IJlcH_0DcU42G
-        title: 'Umbria 1 - Section 1 - 6 Days'
-        description: 'The first section takes you across the beautiful Valle Umbra from the stunning art of Assisi to elegant Spoleto, passing through olive groves, vineyards, farmland and some of the most interesting towns in Umbria.'
-        distance: 70.0
-        photo: self-guided/cammino-of-st-francis-umbria-1/umbria-3686911_1280.jpg
+        title: 'Arrive in Assisi'
+        description: 'Arrival in Assisi, one of the most beautiful towns in central Italy. It is, of course, the home of St Francis (1182 – 1226). It is dominated by the two-level Basilica of St Francis (consecrated in 1256) which contains some of the finest art in Western Europe, including works by Giotto, Cimabue and the Lorenzetti brothers.'
+        photo: self-guided/cammino-of-st-francis-umbria-1/2.jpg
         meals_included:
           - breakfast
       -
         id: 60zOhviODV1vo5QZg_2BX
-        title: 'Umbria 2 - Section 2 - 7 days'
-        description: 'The second section takes you from Spoleto over Monteluco and into the Nera River Valley, a remote area of steep wooded valleys and upland villages surrounded by high mountains. It follows well-marked trails through forests, along river valleys and past lakes to Rieti, home of the Sabines and an ancient rival of Rome.'
-        distance: 86.0
-        photo: self-guided/cammino-of-st-francis-umbria-2/sofia-msnxoysxjsq-unsplash.jpg
+        title: "Visit St Francis' retreat"
+        description: 'This itinerary starts with a steep climb up to a beautiful hermitage surrounded by forests that was a place of retreat for St Francis. From here the path contours around the side of Mt Subasio with wide views across the valley to Montefalco and the Martani Hills, before descending to a beautiful hill-town founded by the Romans. There is an alternative, which is lower and shorter.'
+        distance: 15.0
+        photo: self-guided/cammino-of-st-francis-umbria-1/04.jpg
         meals_included:
           - breakfast
+        duration: 5.0
+        elevation: 570
       -
         id: R4OxYw3qVa2U4bzvvqcDs
-        title: 'Lazio - Section 3 - 8 Days'
-        description: "The final section takes you along marked trails through the foothills of the Apennines and across fertile plains and farmlands to Rome, the Eternal City. On the last day, you follow a cycle path/greenway beside the Tiber River to the steps of St. Peter's Basilica in Vatican City."
-        distance: 104.0
-        photo: self-guided/cammino-of-st-francis-lazio/rome-1.jpg
+        title: 'Walk the Olive Trail'
+        description: 'The first half of today’s walk takes you down onto the valley floor passing through a string of towns including Foligno, before climbing up the side of the valley and picking paths that take you classic Umbria countryside dominated by centuries old olive groves, finishing in one of the best-preserved and attractive hill-towns in the region.'
+        distance: 19.5
+        photo: self-guided/cammino-of-st-francis-umbria-1/arriving-in-spello.jpg
+        meals_included:
+          - breakfast
+        duration: 6.0
+        elevation: 185
+      -
+        id: 37J6b8NotuLHk2Dh8XO8b
+        title: 'Enjoy the views'
+        description: 'The route continues to skirt along the side of the mountains with spectacular views across the valley and up to the Sibillini Mountains. It largely follows unsealed country lanes through farmlands and olive groves passing sites of considerable historical interest, including a Franciscan hermitage and a sleepy medieval village.'
+        duration: 3.0
+        distance: 10.0
+        elevation: 228
+        photo: self-guided/cammino-of-st-francis-umbria-1/6.jpg
+        meals_included:
+          - breakfast
+          - dinner
+      -
+        id: RxlPXGKl_dOxWt78GBEy-
+        title: 'Walk the Sentiero degli Ulivi'
+        description: "Today's walk continues along the 'Sentiero degli Ulivi', winding through olive groves, around the side of the hills past a string of villages before arriving in Spoleto, entering this gorgeous city through the lower medieval walls and climbing up to the cathedral square."
+        duration: 5.0
+        distance: 19.0
+        elevation: 257
         meals_included:
           - breakfast
     section_background: none
     type: itinerary
     enabled: true
-    title: 'Cammino of St Francis Sections'
+    title: 'Cammino of St Francis Itinerary'
 seo_noindex: inherit
 seo_nofollow: false
 seo_canonical_type: entry
@@ -210,7 +248,7 @@ locations: central-italy
 landscapes:
   - countryside
 updated_by: 4
-updated_at: 1795743337
+updated_at: 1796073473
 image: self-guided/p5020858.jpg
 gallery:
   - self-guided/rome-1.jpg

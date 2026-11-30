@@ -5,8 +5,8 @@ title: 'Cammino of St Francis Part 1: Umbria 1 - Umbria'
 name: 'Cammino of St Francis Part 1: Umbria 1'
 region: Umbria
 days: 6
-updated_by: 2
-updated_at: 1791351464
+updated_by: 4
+updated_at: 1796073470
 grade: 3
 inclusions:
   - 'Five nights accommodation'
@@ -103,7 +103,7 @@ page_builder:
       -
         id: mloozlek
         title: "Visit St Francis' retreat"
-        description: 'This itinerary starts with a steep climb up to a beautiful hermitage surrounded by forests that was a place of retreat for St Francis. From here the path contours around the side of Mt Subasio with wide views across the valley to Montefalco and the Martani Hills, before descending to a beautiful hill-town founded by the Romans. There is an alternative, which is lower and shorter.  (14.5km, 3.5 hrs; 220m)'
+        description: 'This itinerary starts with a steep climb up to a beautiful hermitage surrounded by forests that was a place of retreat for St Francis. From here the path contours around the side of Mt Subasio with wide views across the valley to Montefalco and the Martani Hills, before descending to a beautiful hill-town founded by the Romans. There is an alternative, which is lower and shorter.'
         duration: 5.0
         distance: 15.0
         elevation: 570
@@ -113,7 +113,7 @@ page_builder:
       -
         id: mlop159i
         title: 'Walk the Olive Trail'
-        description: 'The first half of today’s walk takes you down onto the valley floor passing through a string of towns including Foligno, before climbing up the side of the valley and picking paths that take you classic Umbria countryside dominated by centuries old olive groves finishing in one of the best-preserved and attractive hill-towns in the region.'
+        description: 'The first half of today’s walk takes you down onto the valley floor passing through a string of towns including Foligno, before climbing up the side of the valley and picking paths that take you classic Umbria countryside dominated by centuries old olive groves, finishing in one of the best-preserved and attractive hill-towns in the region.'
         duration: 6.0
         distance: 19.5
         elevation: 185
