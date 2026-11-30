@@ -6,7 +6,7 @@ name: 'Lake Como'
 region: Lombardy
 days: 7
 updated_by: 4
-updated_at: 1795396997
+updated_at: 1796072356
 grade: 3
 inclusions:
   - '6 nights accommodation'
@@ -208,7 +208,7 @@ page_builder:
             content:
               -
                 type: text
-                text: "Forget pizzas and tomato-based suaces, lake cuisine specilaises in risotto, polenta, fresh-caught fish and wild mushrooms in butter.\_The historical emphasis here has been on hearty fare to fuel a day's hard work, making the most of local ingredients, be they corn from the fields; Alpine cheeses from the cattle and goat herds in the mountains; or even frogs from the marshes. However, the key ingredients here are fresh lake fish, which include persico (perch), luccio (pike), lavarello (lavarel) and trout, all best served simply (perhaps fried in butter with sage leaves) to preserve their delicate flavour. There are also some interesting wines produced around the lake."
+                text: "Forget pizzas and tomato-based sauces, lake cuisine specialises in risotto, polenta, fresh-caught fish and wild mushrooms in butter.\_The historical emphasis here has been on hearty fare to fuel a day's hard work, making the most of local ingredients, be they corn from the fields; Alpine cheeses from the cattle and goat herds in the mountains; or even frogs from the marshes. However, the key ingredients here are fresh lake fish, which include persico (perch), luccio (pike), lavarello (lavarel) and trout, all best served simply (perhaps fried in butter with sage leaves) to preserve their delicate flavour. There are also some interesting wines produced around the lake."
           -
             type: paragraph
             content:

@@ -6,7 +6,7 @@ name: 'Sicily: Egadi Islands'
 region: Sicily
 days: 7
 updated_by: 4
-updated_at: 1795397149
+updated_at: 1796072388
 grade: 3
 inclusions:
   - 'Private transfer from Palermo to Trapani on Day 1'
@@ -15,7 +15,7 @@ inclusions:
   - 'Six nights accommodation'
   - 'Daily breakfasts'
   - 'All ferry tickets required (from and back to Trapani and around the islands'
-  - 'Entrance ticklet to the prehistoric grotto on Levanzo'
+  - 'Entrance ticket to the prehistoric grotto on Levanzo'
   - 'Reading lists, historical and cultural notes'
   - 'The Hidden Italy booklet with maps and detailed walking instructions'
   - 'The Hidden Italy App with GPS to complement the booklet'

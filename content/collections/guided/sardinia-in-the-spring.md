@@ -6,8 +6,8 @@ name: 'Sardinia in the Spring'
 region: Sardinia
 days: 13
 seasons: spring
-updated_by: 3
-updated_at: 1793340165
+updated_by: 4
+updated_at: 1796072430
 grade: 3
 tour_size: 15
 date: '2027-05-02 14:00'
@@ -282,7 +282,7 @@ page_builder:
             content:
               -
                 type: text
-                text: "Sardinian cooking is deeply rooted in its past, full of flavours nearly forgotten elsewhere.\_ The essence of Sardinian cooking is unmistakeably biased towards traditional country dishes: fresh seasonal vegetabels; suckling pig and wild boar; rustic stews with wild vegetables and beans; fresh pastas; mountain cheeses; and boggling array of breads, including the famous carta da musica... and, of course, plenty of fresh seafood on the coast.\_ We will eat in a variety of settings including elegant dining in Cagliari and on the Costa Smeralda; seaside osterias, country trattorias, and picnics with the shepherds in the mountains."
+                text: "Sardinian cooking is deeply rooted in its past, full of flavours nearly forgotten elsewhere.\_ The essence of Sardinian cooking is unmistakably biased towards traditional country dishes: fresh seasonal vegetables; suckling pig and wild boar; rustic stews with wild vegetables and beans; fresh pastas; mountain cheeses; and a boggling array of breads, including the famous carta da musica... and, of course, plenty of fresh seafood on the coast.\_ We will eat in a variety of settings including elegant dining in Cagliari and on the Costa Smeralda; seaside osterias, country trattorias, and picnics with the shepherds in the mountains."
         media:
           - guided/sardinia-in-the-spring/84.jpg
         type: food

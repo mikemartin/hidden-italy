@@ -7,7 +7,7 @@ region: Sicily
 seasons: spring
 locations: southern-italy
 updated_by: 4
-updated_at: 1795563132
+updated_at: 1796072608
 days: 14
 image: guided/sicily-in-the-spring/804728531-13.jpg
 grade: 4
@@ -94,7 +94,7 @@ page_builder:
       -
         id: d3oIvR78iTmdORtYuOoEK
         title: 'Experience the food'
-        summary: "One of the highlights of the tour is discovering the island's  wonderous cuisine (some would say the finest in Italy!)"
+        summary: "One of the highlights of the tour is discovering the island's wondrous cuisine (some would say the finest in Italy!)"
         icon: gastronomy-spaghetti.svg
       -
         id: dANQOWIjeF8xx0YKt2kLG

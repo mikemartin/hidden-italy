@@ -6,7 +6,7 @@ name: 'Valley del Lys'
 region: "Val d'Aosta"
 days: 7
 updated_by: 4
-updated_at: 1795566987
+updated_at: 1796072325
 grade: 4
 inclusions:
   - 'Private transfer to and from Pont-Saint-Martin at the beginning and end of the tour'
@@ -64,7 +64,7 @@ page_builder:
       -
         id: mlrbzbll
         title: 'Stay in fabulous accommodation'
-        summary: "Stay in a combination of beautiful boutique hotels and 'rifugi' set in hostoric residences, one from the 16th century."
+        summary: "Stay in a combination of beautiful boutique hotels and 'rifugi' set in historic residences, one from the 16th century."
         icon: ski-alpine-hotel.svg
       -
         id: mlrc2l11
