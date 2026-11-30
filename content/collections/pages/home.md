@@ -4,7 +4,7 @@ blueprint: home
 title: Home
 template: home
 updated_by: 4
-updated_at: 1795211719
+updated_at: 1796077095
 seo_noindex: inherit
 seo_nofollow: false
 seo_canonical_type: entry
@@ -55,7 +55,7 @@ page_builder:
         button_type: button
         type: button
         enabled: true
-    columns: '3'
+    columns: 3
     section_background: none
   -
     id: home_tour_types
@@ -167,7 +167,7 @@ page_builder:
             type: button
             enabled: true
         type: card
-        enabled: true
+        enabled: false
       -
         id: home_shop_book
         type: card
