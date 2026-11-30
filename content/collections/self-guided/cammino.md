@@ -370,7 +370,7 @@ page_builder:
                 text: 'Section 1: Assisi to Spoleto - '
               -
                 type: text
-                text: '6 days, 70 kilometres: The first section of the Way of St Francis, this walk takes you across the beautiful Valle Umbra from the stunning art of Assisi to elegant Spoleto, passing through olive groves, vineyards, farmland and some of the most interesting towns in Umbria. '
+                text: '6 days, 70 kilometres: This walk takes you across the beautiful Valle Umbra from the stunning art of Assisi to elegant Spoleto. '
               -
                 type: text
                 marks:
@@ -395,7 +395,7 @@ page_builder:
                 text: 'Section 2: Spoleto to Rieti  '
               -
                 type: text
-                text: '7 days, 86 kilometres: The second section of the Way of St Francis, this walk takes you from Spoleto over Monteluco and into the Nera River Valley, a remote area of steep wooded valleys and upland villages surrounded by high mountains. It follows well-marked trails through forests, along river valleys and past lakes to Rieti, home of the Sabines and an ancient rival of Rome. '
+                text: '7 days, 86 kilometres: This walk takes you from Spoleto over Monte Luco and into the Nera River Valley to Rieti, home of the Sabines and an ancient rival of Rome. '
               -
                 type: text
                 marks:
@@ -420,7 +420,7 @@ page_builder:
                 text: 'Section 3: Rieti to Rome  '
               -
                 type: text
-                text: "8 days, 104 kilometres: The final section of the Way of St Francis takes you along marked trails through the foothills of the Apennines and across fertile plains and farmlands to Rome, the Eternal City. On the last day, you follow a cycle path/greenway beside the Tiber River to the steps of St. Peter's Basilica in Vatican City. "
+                text: "8 days, 104 kilometres: This walk takes you along marked trails through the foothills of the Apennines and across fertile plains and farmlands to Rome, the Eternal City, finishing at the steps of St. Peter's Basilica in Vatican City. "
               -
                 type: text
                 marks:
@@ -579,7 +579,7 @@ locations: central-italy
 landscapes:
   - countryside
 updated_by: 4
-updated_at: 1796075225
+updated_at: 1796075350
 image: self-guided/p5020858.jpg
 gallery:
   - self-guided/rome-1.jpg
