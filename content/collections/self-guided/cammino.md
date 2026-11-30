@@ -143,9 +143,9 @@ page_builder:
     show_topography: false
   -
     id: 20t7JMHrpYxHnqlm593a4
-    section_background: none
+    section_background: light
     type: highlights
-    enabled: false
+    enabled: true
     heading: 'Highlights of the Cammino of St Francis'
     activities:
       -
@@ -178,6 +178,7 @@ page_builder:
         title: 'Pull on your boots, we’ll handle the rest'
         summary: 'Enjoy yourself as everything has been looked after, private transfers, daily bag moves, maps, our app and 24-hour local support.'
         icon: culture-champagne.svg
+    show_topography: false
   -
     id: Caw8prNC_xr-10UnjrGkF
     days:
@@ -344,6 +345,224 @@ page_builder:
     type: itinerary
     enabled: true
     title: 'Cammino of St Francis Itinerary'
+  -
+    id: bUvLXZiDzRNa2mTcOCgDR
+    title: Experience
+    tabs:
+      -
+        id: VapjJYVFXsh_772qhYtHx
+        title: 'Exceptional walking'
+        description:
+          -
+            type: paragraph
+            content:
+              -
+                type: text
+                text: 'With a total length of 258 kilometres, the Cammino can be completed in 17 days if you want to do the whole route in one go. The Cammino can be broken up into three distinct one-week itineraries that can be completed independently and in any combination:'
+          -
+            type: paragraph
+            content:
+              -
+                type: text
+                marks:
+                  -
+                    type: bold
+                text: 'Section 1: Assisi to Spoleto - '
+              -
+                type: text
+                text: '6 days, 70 kilometres: The first section of the Way of St Francis, this walk takes you across the beautiful Valle Umbra from the stunning art of Assisi to elegant Spoleto, passing through olive groves, vineyards, farmland and some of the most interesting towns in Umbria. '
+              -
+                type: text
+                marks:
+                  -
+                    type: link
+                    attrs:
+                      href: 'https://hiddenitaly.com.au/tours/self-guided/umbria1'
+                      rel: null
+                      target: null
+                      title: null
+                  -
+                    type: bold
+                text: 'Umbria 1 - Section 1'
+          -
+            type: paragraph
+            content:
+              -
+                type: text
+                marks:
+                  -
+                    type: bold
+                text: 'Section 2: Spoleto to Rieti  '
+              -
+                type: text
+                text: '7 days, 86 kilometres: The second section of the Way of St Francis, this walk takes you from Spoleto over Monteluco and into the Nera River Valley, a remote area of steep wooded valleys and upland villages surrounded by high mountains. It follows well-marked trails through forests, along river valleys and past lakes to Rieti, home of the Sabines and an ancient rival of Rome. '
+              -
+                type: text
+                marks:
+                  -
+                    type: link
+                    attrs:
+                      href: 'https://hiddenitaly.com.au/tours/self-guided/umbria2'
+                      rel: null
+                      target: null
+                      title: null
+                  -
+                    type: bold
+                text: 'Umbria 2 - Section 2'
+          -
+            type: paragraph
+            content:
+              -
+                type: text
+                marks:
+                  -
+                    type: bold
+                text: 'Section 3: Rieti to Rome  '
+              -
+                type: text
+                text: "8 days, 104 kilometres: The final section of the Way of St Francis takes you along marked trails through the foothills of the Apennines and across fertile plains and farmlands to Rome, the Eternal City. On the last day, you follow a cycle path/greenway beside the Tiber River to the steps of St. Peter's Basilica in Vatican City. "
+              -
+                type: text
+                marks:
+                  -
+                    type: link
+                    attrs:
+                      href: 'https://hiddenitaly.com.au/tours/self-guided/lazio'
+                      rel: null
+                      target: null
+                      title: null
+                  -
+                    type: bold
+                text: 'Lazio - Section 3'
+        image: self-guided/cammino-of-st-francis-lazio/1.8.jpg
+        type: walk
+        enabled: true
+      -
+        id: LkFJfQztXsujxcoVBRogX
+        title: 'Boutique accommodation'
+        description:
+          -
+            type: paragraph
+            content:
+              -
+                type: text
+                text: "Hidden Italy uses the best accommodation available, a mix of 3-star hotels and lovely family-run 'agriturismos', always with private ensuite bathrooms."
+          -
+            type: paragraph
+        media:
+          - self-guided/cammino-of-st-francis-umbria-2/14.4.jpg
+        type: accommodation
+        enabled: true
+      -
+        id: dZmY-AzCswWNlXPcmWf8m
+        title: 'Authentic food'
+        description:
+          -
+            type: paragraph
+            content:
+              -
+                type: text
+                text: TBA
+        type: food
+        enabled: true
+    section_background: dark
+    type: experience
+    enabled: true
+    show_topography: false
+  -
+    id: gJ6BmXH2PrWsH1UJxYRmc
+    title: 'What you should know'
+    section_background: none
+    type: essentials
+    enabled: true
+    sections:
+      -
+        id: tk1FrNP3pURrg_vmfa8vD
+        heading: 'Support on the tour'
+        body:
+          -
+            type: paragraph
+            content:
+              -
+                type: text
+                text: 'To help guide you on this wonderful walk, you’ll receive our Hidden Italy booklet — a handy A5 guide with detailed daily walking notes and clear maps, updated and revised each year. You’ll also have access to our exclusive Hidden Italy App, which complements the booklet and works on both Apple and Android devices. The app includes route maps, GPS tracks, altimetric profiles, turn-by-turn navigation, an alert if you stray off the path, and an emergency function. In addition, you’ll have 24-hour phone support from our local team.'
+        type: general
+        enabled: true
+      -
+        id: O8afqRnz2Z_OuKhQNasUU
+        body:
+          -
+            type: paragraph
+            content:
+              -
+                type: text
+                text: "A pair of comfortable walking shoes and a mobile phone are the two the most essential items.\_ On the walks, we suggest a loose pair of trousers or shorts, a hiking T-shirt, a hat, walking poles and a waterproof jacket. \_You’ll need to take a good supply of water, some energy food and a small first aid kit. \_Dining is fairly relaxed, so you can leave your ties and tiaras at home, but you are still in Italy: smart casual wear is best."
+        type: equipment
+        enabled: true
+      -
+        id: eLRk3tNmUNXDugGfui_hC
+        body:
+          -
+            type: paragraph
+            content:
+              -
+                type: text
+                text: 'To secure a booking a deposit of 25% of the total value of the booking is required on receipt of invoice. Bookings are cancelled automatically if payment is not received within 7 days from date of invoice date.'
+          -
+            type: paragraph
+            content:
+              -
+                type: text
+                text: 'Deposits are refunded in the event of customer cancellations less a fee of $750 per person per tour (the cancellation fee is non-refundable and non-transferable) plus any non-refundable booking fees or third-party costs if applicable. Final payment is required 60 days before the first day of the tour.'
+          -
+            type: paragraph
+            content:
+              -
+                type: text
+                text: 'Bookings within 60 days of the first day of the tour require full payment on receipt of invoice.'
+        type: booking_cancellation
+        enabled: true
+      -
+        id: ns0Yyb5PhaTTIuED29vI-
+        body:
+          -
+            type: paragraph
+            content:
+              -
+                type: text
+                marks:
+                  -
+                    type: bold
+                text: 'Travel insurance is very strongly recommended on all of our international & domestic tours'
+              -
+                type: text
+                text: '. It is you responsibility to obtain the insurance and your insurance should provide cover against personal accident and sickness, medical expenses, emergency repatriation and personal liability. We also recommend that the policy covers cancellation, curtailment and loss/theft of luggage and personal effects. Hidden Walks Pty Ltd cannot be held responsible where travel insurance has not been obtained or for insufficient cover for any loss(es).'
+        type: travel_insurance
+        enabled: true
+  -
+    id: JO-nFG-DWB-xkIRpIH_GC
+    heading: 'Frequently asked questions'
+    show_common_questions: true
+    section_background: none
+    type: faqs
+    enabled: true
+  -
+    id: u8hbK1wLZbtd8vtVer6aJ
+    heading: 'What our travellers are saying'
+    testimonials:
+      - 82ffcd37-2ac7-4803-b2f4-042a61d8aa6e
+      - 6b14dc69-5c8e-4c0c-b37c-7f1340d9e33f
+      - a332228f-c6ab-4251-b5b1-f1c2756165d6
+    section_background: none
+    type: testimonials
+    enabled: true
+  -
+    id: CovH0PckCQhKlehfgA6-O
+    section_background: light
+    hide_from_subnav: true
+    type: walking_benefits
+    enabled: true
+    show_topography: false
 seo_noindex: inherit
 seo_nofollow: false
 seo_canonical_type: entry
@@ -360,7 +579,7 @@ locations: central-italy
 landscapes:
   - countryside
 updated_by: 4
-updated_at: 1796073991
+updated_at: 1796075225
 image: self-guided/p5020858.jpg
 gallery:
   - self-guided/rome-1.jpg
