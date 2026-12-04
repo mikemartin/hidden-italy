@@ -6,7 +6,7 @@ name: 'Abruzzo and Molise'
 region: 'Apennines & Adriatic Coast'
 days: 13
 updated_by: 3
-updated_at: 1795740440
+updated_at: 1796362584
 grade: 3
 inclusions:
   - '12 nights accommodation (see the itinerary for details) in hotels and private apartments'
@@ -130,7 +130,7 @@ page_builder:
       -
         id: mlor10w3
         title: "Visit L'Aquila"
-        description: 'This morning we drive thirty kilometres north to L’Aquila, the mountain capital of Abruzzo, which has an ancient history. The city’s golden days were in the 15th century, when it had its own university, its own mint and was the home of saints and scholars. After lunch, we will return to our base, where the rest of the afternoon is free. In the evening, we will have a lesson that will introduce us to one of the secrets of traditional Abruzzo cuisine. This will be followed by dinner.'
+        description: 'This morning we drive north to L’Aquila, the mountain capital of Abruzzo, which has an ancient history. The city’s golden days were in the 15th century, when it had its own university, its own mint and was the home of saints and scholars. After lunch, we will return to our base, where the rest of the afternoon is free. In the evening, we will have a lesson that will introduce us to one of the secrets of traditional Abruzzo cuisine. This will be followed by dinner.'
         meals_included:
           - breakfast
           - lunch
