@@ -1,6 +1,5 @@
 ---
 id: 4593e2c0-033d-43f5-bb16-5d7963550cdf
-published: false
 blueprint: tour
 title: 'Cammino of St Francis - Central Italy'
 region: 'Central Italy'
@@ -571,7 +570,7 @@ seo_nofollow: false
 seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
-price: 'A$5,950 pp'
+price: 'A$7,000 pp'
 show_from: false
 simple_likes: 0
 seasons:
@@ -582,7 +581,7 @@ locations: central-italy
 landscapes:
   - countryside
 updated_by: 4
-updated_at: 1796080073
+updated_at: 1796363305
 image: self-guided/p5020858.jpg
 gallery:
   - self-guided/rome-1.jpg

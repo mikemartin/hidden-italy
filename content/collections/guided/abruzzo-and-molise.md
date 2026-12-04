@@ -6,7 +6,7 @@ name: 'Abruzzo and Molise'
 region: 'Apennines & Adriatic Coast'
 days: 13
 updated_by: 3
-updated_at: 1796362584
+updated_at: 1796363216
 grade: 3
 inclusions:
   - '12 nights accommodation (see the itinerary for details) in hotels and private apartments'
@@ -159,7 +159,7 @@ page_builder:
       -
         id: mlor6aar
         title: 'Walk along a ridge'
-        description: 'This morning, we take a thirty-minute winding drive up to a small village that is the highest point in the valley. From here we follow trails up through beech forest to a long ridge, with spectacular views. We will have a cut lunch in the forest. The rest of the afternoon is free. In the evening, we will have a short transfer to one of the surprises of the area, a lovely farm-based restaurant where we will have a degustation dinner prepared by their Michelin-starred local chef.'
+        description: 'This morning, we take a winding drive up to a small village that is the highest point in the valley. From here we follow trails up through beech forest to a long ridge, with spectacular views. We will have a cut lunch in the forest. The rest of the afternoon is free. In the evening, we will have a short transfer to one of the surprises of the area, a lovely farm-based restaurant where we will have a degustation dinner prepared by their Michelin-starred local chef.'
         duration: 4.0
         distance: 10.0
         elevation: 340
