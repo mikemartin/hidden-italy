@@ -37,7 +37,7 @@ finish_location:
       code: null
       level: 2
   country: Italy
-now_open: false
+now_open: true
 headline: 'Follow the 17 day pilgrim routes Assisi to Rome'
 summary:
   -
@@ -581,8 +581,9 @@ locations: central-italy
 landscapes:
   - countryside
 updated_by: 4
-updated_at: 1796593084
+updated_at: 1796594435
 image: self-guided/p5020858.jpg
+badge_text: POPULAR
 gallery:
   - self-guided/rome-1.jpg
   - self-guided/14.jpg

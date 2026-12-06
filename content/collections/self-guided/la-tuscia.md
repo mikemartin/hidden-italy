@@ -6,7 +6,7 @@ name: 'La Tuscia'
 region: 'Tuscany and Umbria'
 days: 7
 updated_by: 4
-updated_at: 1795562309
+updated_at: 1796594526
 grade: 3
 inclusions:
   - 'Private transfer from Rome to Pitigliano on Day 1'
@@ -349,7 +349,7 @@ gallery:
   - self-guided/la-tuscia/orvieto-1.jpg
   - self-guided/la-tuscia/orvieto-5.jpg
   - self-guided/la-tuscia/f1020008.jpg
-now_open: false
+now_open: true
 seasons:
   - spring
   - autumn
@@ -404,4 +404,5 @@ seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
 overlay_opacity: 20
+badge_text: POPULAR
 ---

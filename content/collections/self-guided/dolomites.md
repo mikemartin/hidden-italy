@@ -5,8 +5,8 @@ title: 'Dolomites - Trentino-Alto Adige'
 name: Dolomites
 region: 'Trentino-Alto Adige'
 days: 6
-updated_by: 3
-updated_at: 1790314861
+updated_by: 4
+updated_at: 1796594500
 grade: 3
 inclusions:
   - 'Private transfer to and from Bolzano at the beginning and end of the tour'
@@ -360,7 +360,7 @@ start_location:
       code: null
       level: 2
   country: Italy
-now_open: true
+now_open: false
 seasons:
   - summer
   - autumn
@@ -397,6 +397,5 @@ seo_nofollow: false
 seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
-badge_text: Featured
 overlay_opacity: 30
 ---

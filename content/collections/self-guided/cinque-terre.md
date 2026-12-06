@@ -6,7 +6,7 @@ name: 'Cinque Terre'
 region: Liguria
 days: 7
 updated_by: 4
-updated_at: 1796071950
+updated_at: 1796594452
 grade: 3
 inclusions:
   - 'Six nights accommodation'
@@ -374,7 +374,7 @@ finish_location:
       code: null
       level: 2
   country: Italy
-now_open: true
+now_open: false
 seasons:
   - spring
   - autumn
@@ -399,5 +399,4 @@ sitemap_change_frequency: weekly
 sitemap_priority: 0.5
 availability_text: 'Optional extra Santa Margherita/Portofino 4-day/3-night'
 overlay_opacity: 30
-badge_text: Popular
 ---
