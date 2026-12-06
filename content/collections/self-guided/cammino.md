@@ -49,7 +49,7 @@ summary:
   -
     type: paragraph
 days: 17
-grade: 2
+grade: 4
 inclusions:
   - 'Seventeen nights accommodation'
   - 'Daily breakfasts and one dinner'
@@ -581,7 +581,7 @@ locations: central-italy
 landscapes:
   - countryside
 updated_by: 4
-updated_at: 1796363305
+updated_at: 1796593084
 image: self-guided/p5020858.jpg
 gallery:
   - self-guided/rome-1.jpg
