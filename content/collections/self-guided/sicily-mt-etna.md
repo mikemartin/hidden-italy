@@ -6,7 +6,7 @@ name: 'Sicily: Mt Etna and Taormina'
 region: Sicily
 days: 8
 updated_by: 2
-updated_at: 1795065082
+updated_at: 1796605912
 grade: 4
 inclusions:
   - 'Private transfers to and from Catania at the beginning and end of the tour'
@@ -97,7 +97,7 @@ page_builder:
       -
         id: mlooymbz
         title: 'Transfer to Montalbano Elicona'
-        description: "Today you will have a private transfer from Catania (with its airport and train station) to Montalbano Elicona, 1.5 hours away. Montalbano is a beautiful medieval hilltop town that enjoys views of both the Aeolian Islands to the north and Mt Etna to the south. Although only small, Montalbano has a long and fascinating history. It was also elected Italy's most beautiful town in 2016. Your accommodation is in a restored, medieval palazzo."
+        description: "Today you will have a private transfer from Catania (with its airport and train station) to Montalbano Elicona, 1.5 hours away. Montalbano is a beautiful medieval hilltop town that enjoys views of both the Aeolian Islands to the north. Although only small, Montalbano has a long and fascinating history. It was also elected Italy's most beautiful town in 2016. Your accommodation is in a restored, medieval palazzo."
         photo: self-guided/istock-1203219187.jpg
         meals_included:
           - dinner
@@ -116,7 +116,7 @@ page_builder:
       -
         id: mlop159i
         title: "Walk to the 'Black City'"
-        description: "The longest walk of the tour takes you gradually downhill following mostly unsealed country lanes to Randazzo, a bustling market town at the foot of Mt Etna. Randazzo has a colourful history. Founded by the Romans, its heyday was in the Middle Ages when it was variously ruled by the Byzantines, the Arabs, the Normans and the Spanish. It is nicknamed the Black City because it was built out of volcanic stones from nearby Etna. Your accommodation is in a B&B in a historical 1800s 'palazzo nobile'."
+        description: "The longest walk of the tour takes you gradually downhill following mostly unsealed country lanes to Randazzo, a bustling market town at the foot of Mt Etna. Randazzo has a colourful history. Founded by the Romans, its heyday was in the Middle Ages when it was variously ruled by the Byzantines, the Arabs, the Normans and the Spanish. It is nicknamed the Black City because it was built out of volcanic stones from nearby Etna. Your accommodation is in a B&B in an historical 'palazzo nobile'."
         duration: 4.5
         distance: 17.0
         elevation: 230
@@ -138,7 +138,7 @@ page_builder:
       -
         id: mlop5205
         title: 'Walk the Alcantara River'
-        description: "This morning you enjoy a beautiful walk down the fertile plains of the Alcantara River, passing vineyards, olive groves and fruit orchards.  The route follows 50% unsealed country lane and 50% (quiet) sealed country lanes.  At the end of your walk, you can dive into one of the many spectacular swimming holes that the river offers.  Once you're done, you continue to your nearby accommodation, which is in a luxury country resort with a swimming pool."
+        description: "This morning you enjoy a beautiful walk down the fertile plains of the Alcantara River, passing vineyards, olive groves and fruit orchards.  The route follows 50% unsealed country lane and 50% (quiet) sealed country lanes.  Towards the end of your walk, you can go for a swim, diving into one of the swimming holes that the river has to offer.  Once you're done, you continue to your nearby accommodation, which is in a country resort with its own swimming pool."
         duration: 3.5
         distance: 11.0
         elevation: 51
