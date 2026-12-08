@@ -7,7 +7,7 @@ name: 'Sicily: Madonie Mountains'
 region: Sicily
 days: 7
 updated_by: 4
-updated_at: 1793336102
+updated_at: 1796700218
 grade: 3
 inclusions:
   - 'Private transfer from Palermo or Catania to Nicosia on Day 1'
@@ -177,7 +177,7 @@ page_builder:
     tabs:
       -
         id: fpHvrxAdfZnl5Y7tvG0om
-        title: 'Exceptional walkings'
+        title: 'Exceptional walking'
         grade: 0
         description:
           -

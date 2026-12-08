@@ -5,8 +5,8 @@ title: 'Puglia: The Gargano Peninsula - Puglia'
 name: 'Puglia: The Gargano Peninsula'
 region: Puglia
 days: 8
-updated_by: 3
-updated_at: 1790314975
+updated_by: 4
+updated_at: 1796700195
 grade: 3
 inclusions:
   - 'Private transfer from Foggia to San Marco on Day 1'
@@ -183,7 +183,7 @@ page_builder:
     tabs:
       -
         id: f5vcwKvlzUwoGllEJW7e5
-        title: 'Exceptional walkings'
+        title: 'Exceptional walking'
         grade: 0
         description:
           -

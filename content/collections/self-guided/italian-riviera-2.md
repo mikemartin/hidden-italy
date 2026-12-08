@@ -6,7 +6,7 @@ name: 'Italian Riviera 2'
 region: Liguria
 days: 9
 updated_by: 4
-updated_at: 1795563347
+updated_at: 1796700153
 grade: 3
 inclusions:
   - 'Eight nights accommodation'
@@ -193,7 +193,7 @@ page_builder:
     tabs:
       -
         id: ljsZcf26MaePy5eVgM-9n
-        title: 'Exceptional walkings'
+        title: 'Exceptional walking'
         grade: 3
         description:
           -

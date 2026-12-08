@@ -6,7 +6,7 @@ name: 'Tuscany 1'
 region: Tuscany
 days: 6
 updated_by: 4
-updated_at: 1796594403
+updated_at: 1796700238
 grade: 1
 inclusions:
   - 'Pick up at either Siena or Chiusi (on the Rome/Florence rail line) and drop-off at the end back in Chiusi'
@@ -157,7 +157,7 @@ page_builder:
     tabs:
       -
         id: JTeAttRp1U3VqiEkToA6K
-        title: 'Exceptional walkings'
+        title: 'Exceptional walking'
         total_distance: 50.0
         total_elevation: 1203
         grade: 1

@@ -6,7 +6,7 @@ name: 'Lake Como'
 region: Lombardy
 days: 7
 updated_by: 4
-updated_at: 1796072356
+updated_at: 1796700174
 grade: 3
 inclusions:
   - '6 nights accommodation'
@@ -164,7 +164,7 @@ page_builder:
     tabs:
       -
         id: UWuoa3i6XJocQEfsXVRkm
-        title: 'Exceptional walkings'
+        title: 'Exceptional walking'
         grade: 0
         description:
           -

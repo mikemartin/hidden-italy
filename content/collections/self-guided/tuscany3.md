@@ -5,8 +5,8 @@ title: 'Tuscany 3 - Tuscany'
 name: 'Tuscany 3'
 region: Tuscany
 days: 5
-updated_by: 2
-updated_at: 1791346870
+updated_by: 4
+updated_at: 1796700259
 grade: 2
 inclusions:
   - 'Private transfer from Florence to San Gimignano on Day 1'
@@ -165,7 +165,7 @@ page_builder:
     tabs:
       -
         id: uoQNOk3xz3I0So87biTFG
-        title: 'Exceptional walkings'
+        title: 'Exceptional walking'
         grade: 0
         description:
           -

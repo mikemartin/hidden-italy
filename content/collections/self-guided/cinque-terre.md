@@ -6,7 +6,7 @@ name: 'Cinque Terre'
 region: Liguria
 days: 7
 updated_by: 4
-updated_at: 1796594452
+updated_at: 1796700127
 grade: 3
 inclusions:
   - 'Six nights accommodation'
@@ -174,7 +174,7 @@ page_builder:
     tabs:
       -
         id: VPMYlzlYJW_a-h4wvNqkO
-        title: 'Exceptional walkings'
+        title: 'Exceptional walking'
         grade: 3
         description:
           -

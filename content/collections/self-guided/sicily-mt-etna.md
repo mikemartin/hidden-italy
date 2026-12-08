@@ -5,8 +5,8 @@ title: 'Sicily: Mt Etna and Taormina - Sicily'
 name: 'Sicily: Mt Etna and Taormina'
 region: Sicily
 days: 8
-updated_by: 2
-updated_at: 1796605912
+updated_by: 4
+updated_at: 1796700228
 grade: 4
 inclusions:
   - 'Private transfers to and from Catania at the beginning and end of the tour'
@@ -184,7 +184,7 @@ page_builder:
     tabs:
       -
         id: AQLrEh44beSblC6yaQZgA
-        title: 'Exceptional walkings'
+        title: 'Exceptional walking'
         grade: 3
         description:
           -

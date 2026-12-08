@@ -5,8 +5,8 @@ title: 'Italian Riviera 1 - Liguria'
 name: 'Italian Riviera 1'
 region: Liguria
 days: 8
-updated_by: 3
-updated_at: 1793340075
+updated_by: 4
+updated_at: 1796700142
 grade: 3
 inclusions:
   - 'Seven nights accommodation'
@@ -198,7 +198,7 @@ page_builder:
     tabs:
       -
         id: V8mGS9Amnm2UfF6XBni8f
-        title: 'Exceptional walkings'
+        title: 'Exceptional walking'
         grade: 4
         description:
           -

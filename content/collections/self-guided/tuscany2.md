@@ -5,8 +5,8 @@ title: 'Tuscany 2 - Tuscany'
 name: 'Tuscany 2'
 region: Tuscany
 days: 7
-updated_by: 3
-updated_at: 1790315050
+updated_by: 4
+updated_at: 1796700248
 grade: 3
 inclusions:
   - 'Private transfer from Florence on Day 1 and to Siena on Day 6'
@@ -172,7 +172,7 @@ page_builder:
     tabs:
       -
         id: OP85htJdF8NKhc6jXS1-9
-        title: 'Exceptional walkings'
+        title: 'Exceptional walking'
         total_distance: 64.0
         total_elevation: 707
         grade: 4

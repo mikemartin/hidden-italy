@@ -6,7 +6,7 @@ name: 'Valley del Lys'
 region: "Val d'Aosta"
 days: 7
 updated_by: 4
-updated_at: 1796072325
+updated_at: 1796700277
 grade: 4
 inclusions:
   - 'Private transfer to and from Pont-Saint-Martin at the beginning and end of the tour'
@@ -179,7 +179,7 @@ page_builder:
     tabs:
       -
         id: qZKpOK0h9QRlSouIPFB1H
-        title: 'Exceptional walkings'
+        title: 'Exceptional walking'
         total_distance: 52.0
         total_elevation: 2471
         grade: 4

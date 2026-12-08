@@ -5,8 +5,8 @@ title: 'Portofino and the Tigullio Gulf - Liguria'
 name: 'Portofino and the Tigullio Gulf'
 region: Liguria
 days: 6
-updated_by: 3
-updated_at: 1790314953
+updated_by: 4
+updated_at: 1796700185
 grade: 1
 inclusions:
   - 'Five nights’ accommodation'
@@ -168,7 +168,7 @@ page_builder:
     tabs:
       -
         id: FMil8DyuNemeDMw9RLcKI
-        title: 'Exceptional walkings'
+        title: 'Exceptional walking'
         grade: 1
         description:
           -

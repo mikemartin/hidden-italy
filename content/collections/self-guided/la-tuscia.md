@@ -6,7 +6,7 @@ name: 'La Tuscia'
 region: 'Tuscany and Umbria'
 days: 7
 updated_by: 4
-updated_at: 1796594526
+updated_at: 1796700163
 grade: 3
 inclusions:
   - 'Private transfer from Rome to Pitigliano on Day 1'
@@ -167,7 +167,7 @@ page_builder:
     tabs:
       -
         id: hm_KqkbxxKsWJItLexN2s
-        title: 'Exceptional walkings'
+        title: 'Exceptional walking'
         total_distance: 63.0
         total_elevation: 1179
         grade: 3
