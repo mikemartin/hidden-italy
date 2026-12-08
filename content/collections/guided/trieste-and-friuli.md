@@ -6,7 +6,7 @@ name: 'Trieste and Friuli'
 region: 'Friuli Venezia Giulia'
 days: 13
 updated_by: 4
-updated_at: 1796594342
+updated_at: 1796700944
 grade: 4
 inclusions:
   - '12 night’s accommodation (see the itinerary for details) in excellent boutique hotels'
@@ -227,7 +227,7 @@ page_builder:
     tabs:
       -
         id: Uc-1uEYyywlP03OD_0Vbp
-        title: 'Exceptional walkings'
+        title: 'Exceptional walking'
         grade: 3
         description:
           -

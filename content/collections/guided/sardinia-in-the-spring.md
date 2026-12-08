@@ -7,7 +7,7 @@ region: Sardinia
 days: 13
 seasons: spring
 updated_by: 4
-updated_at: 1796072430
+updated_at: 1796700910
 grade: 3
 tour_size: 15
 date: '2027-05-02 14:00'
@@ -247,7 +247,7 @@ page_builder:
     tabs:
       -
         id: fNQh20jsh9lDQRHXc18jv
-        title: 'Exceptional walkings'
+        title: 'Exceptional walking'
         grade: 0
         description:
           -

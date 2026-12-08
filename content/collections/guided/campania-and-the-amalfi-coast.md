@@ -8,7 +8,7 @@ days: 13
 seasons: spring
 grade: 3
 updated_by: 4
-updated_at: 1796072732
+updated_at: 1796700890
 image: guided/ravello-5.jpg
 tour_size: 15
 inclusions:
@@ -239,7 +239,7 @@ page_builder:
     tabs:
       -
         id: fYIXmjYPBmHhUcM3k3JuE
-        title: 'Exceptional walkings'
+        title: 'Exceptional walking'
         grade: 0
         description:
           -
