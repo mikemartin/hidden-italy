@@ -70,20 +70,20 @@ page_builder:
         content:
           -
             type: text
-            text: 'In 1209, Francis and his posse of bare-footed disciples walked from Assisi to Rome to confront the not-so-innocent Pope Innocent III. This beautiful seventeen-day walk recreates this journey, starting in Assisi, passing through vineyards and art towns of the Vale Umbria; the forests and rivers of the Nerina Valley and the undulating hills of northern Lazio before finishing on the steps of St Peter’s Basilica in the heart of Rome. No saint speaks to the modern mind like St Francis, the patron saint of Italy, his love of nature and his messages of freedom, fraternity and modesty still resonating across the centuries. St Francis was also a great walker, indeed, his career began with a long walk from Assisi to Rome: this marvellous walk follows this route. The trail takes you through some of the most striking and varied countryside in central Italy: the olive groves, vineyards and farmlands of the Valle Umbra. (between Assisi and Spoleto); the hills, forests, rivers and lakes of the Valnerina (between Spoleto and Rieti); and the fertile plains of northern Lazio,  '
+            text: 'In 1209, Francis and his posse of bare-footed disciples walked from Assisi to Rome to confront the not-so-innocent Pope Innocent III. This beautiful seventeen-day walk recreates this journey, starting in Assisi, passing through vineyards and art towns of the Valle Umbra; the forests and rivers of the Nerina Valley and the undulating hills of northern Lazio before finishing on the steps of St Peter’s Basilica in the heart of Rome. No saint speaks to the modern mind like St Francis, the patron saint of Italy, his love of nature and his messages of freedom, fraternity and modesty still resonating across the centuries. St Francis was also a great walker, indeed, his career began with a long walk from Assisi to Rome: this marvellous walk follows this route. The trail takes you through some of the most striking and varied countryside in central Italy: the olive groves, vineyards and farmlands of the Valle Umbra (between Assisi and Spoleto)the hills, forests, rivers and lakes of the Valnerina (between Spoleto and Rieti); and the fertile plains of northern Lazio,  '
     column_right:
       -
         type: paragraph
         content:
           -
             type: text
-            text: 'with their memories of ancient Rome, barbarian invasions, Renaissance princes and prelates (between Rieti and Rome), finishing in the centre of the ‘Eternal City’ itself. Along the way, you’ll visit extraordinary towns, villages and monasteries with long and rich histories, many of which have changed little since the time St Francis. Although not a ‘hike’ the routes includes some steep climbs and some long days and requires a good level of fitness. You walk along a mixture of unsealed country lanes and mountain trails with some stretches of asphalt, particularly entering and leaving the larger towns (although we have sought to keep this to a minimum).'
+            text: 'with their memories of ancient Rome, barbarian invasions, Renaissance princes and prelates (between Rieti and Rome), finishing in the centre of the ‘Eternal City’ itself. Along the way, you’ll visit extraordinary towns, villages and monasteries with long and rich histories, many of which have changed little since the time of St Francis. Although not a ‘hike’ the route includes some steep climbs and some long days and requires a good level of fitness. You walk along a mixture of unsealed country lanes and mountain trails with some stretches of asphalt, particularly entering and leaving the larger towns (although we have sought to keep this to a minimum).'
       -
         type: paragraph
         content:
           -
             type: text
-            text: 'This tour can be broken up in to 3 sections should you not wish to walk the full 17 days as follows:'
+            text: 'This tour can be broken up into 3 sections should you not wish to walk the full 17 days as follows:'
       -
         type: paragraph
         content:
@@ -170,7 +170,7 @@ page_builder:
       -
         id: iqL5dhqNUeXMnkWKrrlH1
         title: 'Explore the Eternal City'
-        summary: "Your last in the heart of Rome, a few steps from the Vatican, is a perfect base from which to explore the 'Eternal City'"
+        summary: "Your last night in the heart of Rome, a few steps from the Vatican, a perfect base from which to explore the 'Eternal City'"
         icon: culture-Colosseum.svg
       -
         id: '-FWISt56GaaQ3Kvo9vXp1'
@@ -201,7 +201,7 @@ page_builder:
       -
         id: R4OxYw3qVa2U4bzvvqcDs
         title: 'Walk the Olive Trail'
-        description: 'The first half of today’s walk takes you down onto the valley floor passing through a string of towns including Foligno, before climbing up the side of the valley and picking paths that take you classic Umbria countryside dominated by centuries old olive groves, finishing in one of the best-preserved and attractive hill-towns in the region.'
+        description: 'The first half of today’s walk takes you down onto the valley floor passing through a string of towns including Foligno, before climbing up the side of the valley and picking paths that take you through the classic Umbria countryside dominated by centuries old olive groves, finishing in one of the best-preserved and attractive hill-towns in the region.'
         distance: 19.5
         photo: self-guided/cammino-of-st-francis-umbria-1/arriving-in-spello.jpg
         meals_included:
@@ -272,7 +272,7 @@ page_builder:
       -
         id: 5_cACbUzFPUhOKh36S9nm
         title: 'Forests, Fields and Farms'
-        description: 'Today takes on a lovely walk through forests, fields and farms to another charming town, followed by a visit to a 13th century sanctuary where St Francis took refuge in the later stages of his life. It finishes in the buzzy centre of Rieti, with shops, restaurants, a rich history and a beautiful cathedral.'
+        description: 'Today takes you on a lovely walk through forests, fields and farms to another charming town, followed by a visit to a 13th century sanctuary where St Francis took refuge in the later stages of his life. It finishes in the buzzy centre of Rieti, with shops, restaurants, a rich history and a beautiful cathedral.'
         duration: 5.0
         distance: 18.0
         elevation: 326
@@ -300,7 +300,7 @@ page_builder:
       -
         id: HDeTCUSDZFw7iMigY03sK
         title: 'Farmland and orchards'
-        description: 'Leading down from the mountains onto the Tiber Valley plain, this long and undulating itinerary on unsealed country roads stretches through rich farmlands and orchards to finish at a lovely hilltop town. You will be picked up from here and driven back to your Day 3 accommodation, where you will spend a second night.'
+        description: 'Leading down from the mountains onto the Tiber Valley plain, this long and undulating itinerary on unsealed country roads stretches through rich farmlands and orchards to finish at a lovely hilltop town. You will be picked up from here and driven back to your Day 12  accommodation, where you will spend a second night.'
         duration: 4.0
         distance: 15.0
         elevation: 329
@@ -309,8 +309,8 @@ page_builder:
           - breakfast
       -
         id: 3zU4wsVBmjI7mLv8GaFiv
-        title: 'Passieggiata and an Orsini palace'
-        description: 'This morning you will be driven back to the hilltop town to continue your walk.  Passing through a number of pretty towns, todays walk takes you down onto the plains, passing through a nature reserve, following gravel and asphalt roads before finishing in a buzzy hill-town, famous for its passeggiata and an 18th century Orsini palace. With notice, it is possible to break this leg of the walk into two, staying in a small village along the way. (8 kms then 18 kms).'
+        title: 'Passeggiata and an Orsini palace'
+        description: "This morning you will be driven back to the hilltop town to continue your walk.  Passing through a number of pretty towns, today's walk takes you down onto the plains, passing through a nature reserve, following gravel and asphalt roads before finishing in a buzzy hill-town, famous for its passeggiata and an 18th century Orsini palace. With notice, it is possible to break this leg of the walk into two, staying in a small village along the way. (8 kms then 18 kms)."
         duration: 6.0
         distance: 26.0
         elevation: 398
@@ -581,7 +581,7 @@ locations: central-italy
 landscapes:
   - countryside
 updated_by: 4
-updated_at: 1796773463
+updated_at: 1796774246
 image: self-guided/p5020858.jpg
 badge_text: POPULAR
 gallery:
