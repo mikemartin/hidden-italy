@@ -7,7 +7,7 @@ region: Sicily
 seasons: spring
 locations: southern-italy
 updated_by: 4
-updated_at: 1796072608
+updated_at: 1796700401
 days: 14
 image: guided/sicily-in-the-spring/804728531-13.jpg
 grade: 4
@@ -304,7 +304,7 @@ page_builder:
             content:
               -
                 type: text
-                text: "One of the highlights of the tour is the exploration of the island's diverse and wonderous cuisine (some would say the finest in Italy): the rich ‘cucina povera' of Palermo; the fine country cooking of the interior; the excellent seafood of the Aeolian Islands and Taormina - all the ingredients rigorously seasonal and local.\_ We'll eat in fine restaurants, small trattoria's, enjoy picnic lunches, all exalting the best of Sicilian cooking.\_ Wine is included with all meals."
+                text: "One of the highlights of the tour is the exploration of the island's diverse and wondrous cuisine (some would say the finest in Italy): the rich ‘cucina povera' of Palermo; the fine country cooking of the interior; the excellent seafood of the Aeolian Islands and Taormina - all the ingredients rigorously seasonal and local.\_ We'll eat in fine restaurants, small trattorias, and enjoy picnic lunches, all exalting the best of Sicilian cooking.\_ Wine is included with all meals."
         media:
           - guided/sicily-in-the-spring/taormina-7.jpg
         type: food
