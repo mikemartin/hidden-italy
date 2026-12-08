@@ -240,7 +240,7 @@ page_builder:
             content:
               -
                 type: text
-                text: "A pair of comfortable walking shoes and a mobile phone are the two the most essential items.\_ On the walks, we suggest a loose pair of trousers or shorts, a hiking T-shirt, a hat, walking poles and a waterproof jacket. \_You’ll need to take a good supply of water, some energy food and a small first aid kit. \_Dining is fairly relaxed, so you can leave your ties and tiaras at home, but you are still in Italy: smart casual wear is best."
+                text: "A pair of comfortable walking shoes and a mobile phone are the two most essential items.\_ On the walks, we suggest a loose pair of trousers or shorts, a hiking T-shirt, a hat, walking poles and a waterproof jacket. \_You’ll need to take a good supply of water, some energy food and a small first aid kit. \_Dining is fairly relaxed, so you can leave your ties and tiaras at home, but you are still in Italy: smart casual wear is best."
         type: equipment
         enabled: true
       -
@@ -439,7 +439,7 @@ seasons:
 landscapes:
   - coastal
 updated_by: 4
-updated_at: 1795563244
+updated_at: 1796700701
 locations: australasia
 gallery:
   - self-guided/22.5.jpeg
