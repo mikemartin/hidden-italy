@@ -5,8 +5,8 @@ title: 'Verona and the Dolomites - Trentino-Alto Adige & Veneto'
 name: 'Verona and the Dolomites'
 region: 'Trentino-Alto Adige & Veneto'
 days: 13
-updated_by: 3
-updated_at: 1793340268
+updated_by: 4
+updated_at: 1796700971
 locations: northern-italy
 grade: 3
 image: guided/verona-and-the-dolomites/-p9192176.jpg
@@ -245,7 +245,7 @@ page_builder:
     tabs:
       -
         id: d0AHPD8QyyUAhyiGlXN5t
-        title: 'Exceptional walkings'
+        title: 'Exceptional walking'
         grade: 0
         description:
           -
