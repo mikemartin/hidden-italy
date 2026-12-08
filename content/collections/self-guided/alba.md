@@ -5,8 +5,8 @@ title: 'Alba and Le Langhe - Piedmont'
 name: 'Alba and Le Langhe'
 region: Piedmont
 days: 8
-updated_by: 2
-updated_at: 1793337239
+updated_by: 4
+updated_at: 1796700061
 grade: 3
 inclusions:
   - 'Private transfer to and from Turin at the beginning and end of the tour'
@@ -176,7 +176,7 @@ page_builder:
     tabs:
       -
         id: AQLrEh44beSblC6yaQZgA
-        title: 'Exceptional walkings'
+        title: 'Exceptional walking'
         grade: 3
         description:
           -

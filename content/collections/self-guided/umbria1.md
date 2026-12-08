@@ -6,7 +6,7 @@ name: 'Cammino of St Francis Part 1: Umbria 1'
 region: Umbria
 days: 6
 updated_by: 4
-updated_at: 1796073470
+updated_at: 1796700096
 grade: 3
 inclusions:
   - 'Five nights accommodation'
@@ -158,7 +158,7 @@ page_builder:
     tabs:
       -
         id: FR3faXfk73iAF3NKH5tOt
-        title: 'Exceptional walkings'
+        title: 'Exceptional walking'
         total_distance: 62.0
         total_elevation: 1220
         grade: 3

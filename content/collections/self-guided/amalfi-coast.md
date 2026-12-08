@@ -5,8 +5,8 @@ title: 'Amalfi Coast - Campania'
 name: 'Amalfi Coast'
 region: Campania
 days: 6
-updated_by: 2
-updated_at: 1792459662
+updated_by: 4
+updated_at: 1796700071
 grade: 3
 inclusions:
   - 'Private transfer from Naples to Ravello on Day 1'
@@ -156,7 +156,7 @@ page_builder:
     tabs:
       -
         id: UWuoa3i6XJocQEfsXVRkm
-        title: 'Exceptional walkings'
+        title: 'Exceptional walking'
         grade: 0
         description:
           -
