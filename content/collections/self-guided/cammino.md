@@ -38,7 +38,7 @@ finish_location:
       level: 2
   country: Italy
 now_open: true
-headline: 'Follow the 17 day pilgrim routes Assisi to Rome'
+headline: 'Follow the 17 day pilgrim route Assisi to Rome'
 summary:
   -
     type: paragraph
@@ -51,7 +51,7 @@ summary:
 days: 17
 grade: 4
 inclusions:
-  - 'Seventeen nights accommodation'
+  - 'Sixteen nights accommodation'
   - 'Daily breakfasts and one dinner'
   - 'Reading lists and historical and cultural notes'
   - 'The Hidden Italy booklet with maps and detailed walking instructions'
@@ -70,7 +70,7 @@ page_builder:
         content:
           -
             type: text
-            text: 'In 1209, Francis and his posse of bare-footed disciples walked from Assisi to Rome to confront the not-so-innocent Pope Innocent III. This beautiful nineteen-day walk recreates this journey, starting in Assisi, passing through vineyards and art towns of the Vale Umbria; the forests and rivers of the Nerina Valley and the undulating hills of northern Lazio before finishing on the steps of St Peter’s Basilica in the heart of Rome. No saint speaks to the modern mind like St Francis, the patron saint of Italy, his love of nature and his messages of freedom, fraternity and modesty still resonating across the centuries. St Francis was also a great walker, indeed, his career began with a long walk from Assisi to Rome: this marvellous walk follows this route. The trail takes you through some of the most striking and varied countryside in central Italy: the olive groves, vineyards and farmlands of the Valle Umbra. (between Assisi and Spoleto); the hills, forests, rivers and lakes of the Valnerina (between Spoleto and Rieti); and the fertile plains of northern Lazio,  '
+            text: 'In 1209, Francis and his posse of bare-footed disciples walked from Assisi to Rome to confront the not-so-innocent Pope Innocent III. This beautiful seventeen-day walk recreates this journey, starting in Assisi, passing through vineyards and art towns of the Vale Umbria; the forests and rivers of the Nerina Valley and the undulating hills of northern Lazio before finishing on the steps of St Peter’s Basilica in the heart of Rome. No saint speaks to the modern mind like St Francis, the patron saint of Italy, his love of nature and his messages of freedom, fraternity and modesty still resonating across the centuries. St Francis was also a great walker, indeed, his career began with a long walk from Assisi to Rome: this marvellous walk follows this route. The trail takes you through some of the most striking and varied countryside in central Italy: the olive groves, vineyards and farmlands of the Valle Umbra. (between Assisi and Spoleto); the hills, forests, rivers and lakes of the Valnerina (between Spoleto and Rieti); and the fertile plains of northern Lazio,  '
     column_right:
       -
         type: paragraph
@@ -436,7 +436,7 @@ page_builder:
         image: self-guided/cammino-of-st-francis-lazio/1.8.jpg
         type: walk
         enabled: true
-        total_distance: 258.0
+        total_distance: 260.0
       -
         id: LkFJfQztXsujxcoVBRogX
         title: 'Boutique accommodation'
@@ -580,8 +580,8 @@ seasons:
 locations: central-italy
 landscapes:
   - countryside
-updated_by: 3
-updated_at: 1796710142
+updated_by: 4
+updated_at: 1796773463
 image: self-guided/p5020858.jpg
 badge_text: POPULAR
 gallery:
