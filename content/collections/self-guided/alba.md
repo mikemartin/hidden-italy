@@ -5,8 +5,8 @@ title: 'Alba and Le Langhe - Piedmont'
 name: 'Alba and Le Langhe'
 region: Piedmont
 days: 8
-updated_by: 4
-updated_at: 1796700061
+updated_by: 3
+updated_at: 1796709983
 grade: 3
 inclusions:
   - 'Private transfer to and from Turin at the beginning and end of the tour'
@@ -393,7 +393,7 @@ summary:
       -
         type: text
         text: "This delightful 8-day/7-night circuit walk starts with a private transfer to beautiful Alba, 95 kilometres south of Turin.\_A handsome town of Roman origin, Alba is the ‘capital’ of the Langhe, a close-knit range of hills and valleys which are crowded with impeccably tended rows of nebbiolo vines, the source of some of Italy’s finest wines, including Barolo and Barbaresco.\_They form a unique and striking landscape which is dotted with attractive hill-towns, castles and wineries, so much so that the district was recently listed as a UNESCO World Heritage site."
-price: 'A$3,300 pp'
+price: 'A$3,550 pp'
 show_from: true
 og_image: piedmont-alba-and-le-langhe-og-1779335292.png
 seo_noindex: inherit

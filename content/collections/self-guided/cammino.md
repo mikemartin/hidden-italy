@@ -580,8 +580,8 @@ seasons:
 locations: central-italy
 landscapes:
   - countryside
-updated_by: 4
-updated_at: 1796594435
+updated_by: 3
+updated_at: 1796710142
 image: self-guided/p5020858.jpg
 badge_text: POPULAR
 gallery:
