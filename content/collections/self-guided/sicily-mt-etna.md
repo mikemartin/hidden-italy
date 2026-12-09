@@ -6,7 +6,7 @@ name: 'Sicily: Mt Etna and Taormina'
 region: Sicily
 days: 8
 updated_by: 4
-updated_at: 1796702660
+updated_at: 1796859398
 grade: 4
 inclusions:
   - 'Private transfers to and from Catania at the beginning and end of the tour'
@@ -97,7 +97,7 @@ page_builder:
       -
         id: mlooymbz
         title: 'Transfer to Montalbano Elicona'
-        description: "Today you will have a private transfer from Catania (with its airport and train station) to Montalbano Elicona, 1.5 hours away. Montalbano is a beautiful medieval hilltop town that enjoys views of both the Aeolian Islands to the north. Although only small, Montalbano has a long and fascinating history. It was also elected Italy's most beautiful town in 2016. Your accommodation is in a restored, medieval palazzo."
+        description: "Today you will have a private transfer from Catania (with its airport and train station) to Montalbano Elicona, 1.5 hours away. Montalbano is a beautiful medieval hilltop town that enjoys views of the Aeolian Islands to the north. Although only small, Montalbano has a long and fascinating history. It was also elected Italy's most beautiful town in 2016. Your accommodation is in a restored, medieval palazzo."
         photo: self-guided/istock-1203219187.jpg
         meals_included:
           - dinner
