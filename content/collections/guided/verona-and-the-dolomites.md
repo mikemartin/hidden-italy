@@ -6,7 +6,7 @@ name: 'Verona and the Dolomites'
 region: 'Trentino-Alto Adige & Veneto'
 days: 13
 updated_by: 3
-updated_at: 1796788684
+updated_at: 1796793806
 locations: northern-italy
 grade: 3
 image: guided/verona-and-the-dolomites/-p9192176.jpg
@@ -147,7 +147,7 @@ page_builder:
         title: 'Explore Bolzano'
         description: "Today we drive to Bolzano, the capital of the Alto Adige, a pretty town on a river with a long history and strong Austrian feel. We stop in the hills above Bolzano for a short walk downhill through lovely forests to a cable car, which we’ll take down to Bolzano. After lunch, we will visit one of the highlights of the region: the excellent museum dedicated to Ötzi, the 5000-year-old 'Iceman’ found in 1991, before returning to our valley."
         duration: 2.0
-        distance: 5.6
+        distance: 6.0
         meals_included:
           - breakfast
           - dinner
