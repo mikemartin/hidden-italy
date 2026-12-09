@@ -5,12 +5,12 @@ title: "Turin and Val d'Aosta - Val d'Aosta"
 name: "Turin and Val d'Aosta"
 region: "Val d'Aosta"
 days: 13
-updated_by: 4
-updated_at: 1796700952
+updated_by: 3
+updated_at: 1796805410
 grade: 4
 inclusions:
   - '12 nights accommodation (see the itinerary for details) in 4-star boutique hotels'
-  - 'All breakfast, and all lunches and dinners (wine included) as listed in the itinerary'
+  - 'All breakfasts, and all lunches and dinners (wine included) as listed in the itinerary'
   - 'All transfers during the tours'
   - 'All taxes and service charges at the hotels and restaurants'
   - 'All paid admissions during the tour'

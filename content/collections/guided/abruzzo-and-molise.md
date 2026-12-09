@@ -6,11 +6,11 @@ name: 'Abruzzo and Molise'
 region: 'Apennines & Adriatic Coast'
 days: 13
 updated_by: 3
-updated_at: 1796363216
+updated_at: 1796805297
 grade: 3
 inclusions:
   - '12 nights accommodation (see the itinerary for details) in hotels and private apartments'
-  - 'All breakfast, and all lunches and dinners (wine included) as listed in the itinerary'
+  - 'All breakfasts, and all lunches and dinners (wine included) as listed in the itinerary'
   - 'All land and sea transfers during the tours'
   - 'All taxes and service charges at the hotels and restaurants'
   - 'All paid admissions during the tour'

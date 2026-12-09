@@ -49,7 +49,7 @@ tour_size: 15
 leader: 469290c8-2f8b-4d10-b639-574b4f4f1b8a
 inclusions:
   - '12 nights accommodation in boutique hotels (see the itinerary for details)'
-  - 'All breakfast, and all lunches and dinners (wine included) as listed in the itinerary'
+  - 'All breakfasts, and all lunches and dinners (wine included) as listed in the itinerary'
   - 'All transfers and activities during the tours'
   - 'All taxes and service charges at the hotels and restaurants'
   - 'All paid admissions during the tour'
@@ -390,8 +390,8 @@ show_from: true
 seasons: autumn
 locations: central-italy
 simple_likes: 0
-updated_by: 4
-updated_at: 1796771525
+updated_by: 3
+updated_at: 1796805426
 summary:
   -
     type: paragraph
