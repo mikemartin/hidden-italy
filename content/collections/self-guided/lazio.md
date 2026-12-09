@@ -6,7 +6,7 @@ name: 'Cammino of St Francis Part 3: Lazio'
 region: Lazio
 days: 8
 updated_by: 4
-updated_at: 1796073911
+updated_at: 1796774429
 grade: 4
 inclusions:
   - '7 nights accommodation'
@@ -135,8 +135,8 @@ page_builder:
         photo: self-guided/cammino-of-st-francis-lazio/12.2.jpg
       -
         id: mlop5205
-        title: 'Passieggiata and an Orsini palace'
-        description: 'This morning you will be driven back to the hilltop town to continue your walk.  Passing through a number of pretty towns, todays walk takes you down onto the plains, passing through a nature reserve, following gravel and asphalt roads before finishing in a buzzy hill-town, famous for its passeggiata and an 18th century Orsini palace. With notice, it is possible to break this leg of the walk into two, staying in a small village along the way. (8 kms then 18 kms).'
+        title: 'Passeggiata and an Orsini palace'
+        description: "This morning you will be driven back to the hilltop town to continue your walk.  Passing through a number of pretty towns, today's walk takes you down onto the plains, passing through a nature reserve, following gravel and asphalt roads before finishing in a buzzy hill-town, famous for its Passeggiata and an 18th century Orsini palace. With notice, it is possible to break this leg of the walk into two, staying in a small village along the way. (8 kms then 18 kms)."
         duration: 6.0
         distance: 26.0
         elevation: 398
@@ -146,7 +146,7 @@ page_builder:
       -
         id: mlop6avf
         title: 'First contact with Rome'
-        description: 'The first half of the day is a very pleasant walk through farmland and another nature reserve, while the second half transitions into the busy outer suburbs of Rome finishing at lovely hotel in the fashionable Monte Sacro district.'
+        description: 'The first half of the day is a very pleasant walk through farmland and another nature reserve, while the second half transitions into the busy outer suburbs of Rome, finishing at a lovely hotel in the fashionable Monte Sacro district.'
         duration: 5.0
         distance: 18.0
         elevation: 132
@@ -166,7 +166,7 @@ page_builder:
       -
         id: mlop9wks
         title: 'Depart Rome'
-        description: 'After breakfast, you are fee to continue your holiday.'
+        description: 'After breakfast, you are free to continue your holiday.'
         meals_included:
           - breakfast
         photo: self-guided/cammino-of-st-francis-lazio/20.jpg

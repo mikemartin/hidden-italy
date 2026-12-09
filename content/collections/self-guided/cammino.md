@@ -4,7 +4,7 @@ blueprint: tour
 title: 'Cammino of St Francis - Central Italy'
 region: 'Central Italy'
 name: 'Cammino of St Francis'
-teaser: 'This marvellous pilgrim long distance walks takes you through the green heart of Italy.'
+teaser: 'This marvellous long-distance pilgrim walk takes you through the green heart of Italy.'
 overlay_opacity: 30
 start_location:
   label: 'Assisi, Perugia, Umbria, 06081, Italy'
@@ -277,6 +277,8 @@ page_builder:
         distance: 18.0
         elevation: 326
         photo: self-guided/cammino-of-st-francis-umbria-2/p4280723-a.jpg
+        meals_included:
+          - breakfast
       -
         id: me4vseWmWcJpvOBaZdYQ3
         title: 'Walk into the Apennines'
@@ -320,7 +322,7 @@ page_builder:
       -
         id: n8NfkPgJbgP9Ko8zjifoI
         title: 'First contact with Rome'
-        description: 'The first half of the day is a very pleasant walk through farmland and another nature reserve, while the second half transitions into the busy outer suburbs of Rome finishing at lovely hotel in the fashionable Monte Sacro district.'
+        description: 'The first half of the day is a very pleasant walk through farmland and another nature reserve, while the second half transitions into the busy outer suburbs of Rome, finishing at a lovely hotel in the fashionable Monte Sacro district.'
         duration: 5.0
         distance: 18.0
         elevation: 132
@@ -335,11 +337,15 @@ page_builder:
         distance: 15.0
         elevation: 58
         photo: self-guided/cammino-of-st-francis-lazio/rome-1.jpg
+        meals_included:
+          - breakfast
       -
         id: zqeByEfrCPlGdU93U-3U1
         title: 'Depart Rome'
-        description: 'After breakfast, you are fee to continue your holiday.'
+        description: 'After breakfast, you are free to continue your holiday.'
         photo: self-guided/cammino-of-st-francis-lazio/20.jpg
+        meals_included:
+          - breakfast
     section_background: none
     type: itinerary
     enabled: true
@@ -391,7 +397,7 @@ page_builder:
                 marks:
                   -
                     type: bold
-                text: 'Section 2: Spoleto to Rieti  '
+                text: 'Section 2: Spoleto to Rieti -  '
               -
                 type: text
                 text: '7 days, 86 kilometres: This walk takes you from Spoleto over Monte Luco and into the Nera River Valley to Rieti, home of the Sabines and an ancient rival of Rome. '
@@ -416,7 +422,7 @@ page_builder:
                 marks:
                   -
                     type: bold
-                text: 'Section 3: Rieti to Rome  '
+                text: 'Section 3: Rieti to Rome -  '
               -
                 type: text
                 text: "8 days, 104 kilometres: This walk takes you along marked trails through the foothills of the Apennines and across fertile plains and farmlands to Rome, the Eternal City, finishing at the steps of St. Peter's Basilica in Vatican City. "
@@ -581,7 +587,7 @@ locations: central-italy
 landscapes:
   - countryside
 updated_by: 4
-updated_at: 1796774246
+updated_at: 1796774422
 image: self-guided/p5020858.jpg
 badge_text: POPULAR
 gallery:
