@@ -6,7 +6,7 @@ name: 'Verona and the Dolomites'
 region: 'Trentino-Alto Adige & Veneto'
 days: 13
 updated_by: 3
-updated_at: 1796793806
+updated_at: 1796794384
 locations: northern-italy
 grade: 3
 image: guided/verona-and-the-dolomites/-p9192176.jpg
@@ -156,7 +156,7 @@ page_builder:
       -
         id: mlrb874i
         title: 'Walk the high plains'
-        description: "Today's walk in the mountains starts with another cable car ride. We travel to the top of the northern side of the valley (2,500 metres) from where you have breathtaking 360 degree views over the whole mountain range, stretching to the horizon on all sides. From here we take a good path across and down through alpine pastures to a mountain lodge for lunch. After lunch we continue downhill back to our base."
+        description: "Today's walk in the mountains starts with another cable car ride. We travel to the top of the northern side of the valley (2,500 metres) from where you have breathtaking 360 degree views over the whole mountain range, stretching to the horizon on all sides. From here we take a good path across and down through alpine pastures to a mountain lodge where you can have lunch at leisure. After lunch we continue downhill back to our base."
         duration: 4.0
         distance: 10.0
         elevation: 85
