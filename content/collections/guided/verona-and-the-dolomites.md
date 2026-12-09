@@ -5,8 +5,8 @@ title: 'Verona and the Dolomites - Trentino-Alto Adige & Veneto'
 name: 'Verona and the Dolomites'
 region: 'Trentino-Alto Adige & Veneto'
 days: 13
-updated_by: 4
-updated_at: 1796700971
+updated_by: 3
+updated_at: 1796788684
 locations: northern-italy
 grade: 3
 image: guided/verona-and-the-dolomites/-p9192176.jpg
@@ -132,8 +132,8 @@ page_builder:
         id: mlrb55m6
         title: 'Meet the Dolomites'
         description: |-
-          Today's walk is a wonderful introduction to the Dolomites with a cable car ride up the southern side of the valley(2,000 metres) from where we walk across the beautiful rolling pastures, a vast undulating amphitheatre of alpine meadows surrounded by some of the most spectacular ranges in the area. After a picnic lunch, we continue under soaring cliffs, where we get a lift back to the hotel.
-          For the energetic, there is an option of following a trail down through forest into the valley to our base(4 kms).
+          Today's walk is a wonderful introduction to the Dolomites with a cable car ride up the southern side of the valley (2,000 metres) from where we walk across the beautiful rolling pastures, a vast undulating amphitheatre of alpine meadows surrounded by some of the most spectacular ranges in the area. After a picnic lunch, we continue under soaring cliffs, where we get a lift back to the hotel.
+          For the energetic, there is an option of following a trail down through forest into the valley to our base (4 kms).
         duration: 5.0
         distance: 12.0
         elevation: 85
@@ -158,7 +158,7 @@ page_builder:
         title: 'Walk the high plains'
         description: "Today's walk in the mountains starts with another cable car ride. We travel to the top of the northern side of the valley (2,500 metres) from where you have breathtaking 360 degree views over the whole mountain range, stretching to the horizon on all sides. From here we take a good path across and down through alpine pastures to a mountain lodge for lunch. After lunch we continue downhill back to our base."
         duration: 4.0
-        distance: 10.5
+        distance: 10.0
         elevation: 85
         meals_included:
           - breakfast
