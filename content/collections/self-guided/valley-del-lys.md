@@ -6,7 +6,7 @@ name: 'Valley del Lys'
 region: "Val d'Aosta"
 days: 7
 updated_by: 4
-updated_at: 1796700523
+updated_at: 1796775221
 grade: 4
 inclusions:
   - 'Private transfer to and from Pont-Saint-Martin at the beginning and end of the tour'
@@ -118,7 +118,7 @@ page_builder:
       -
         id: mlrchqfo
         title: 'Walk through forest'
-        description: 'You will be able to enjoy the magnificent views of Monte Rosa for most of the day while following sections of the Great Walser Trail. The hamlet is one of the most beautiful villages in the Aosta Valley. The rifugio is famous throughout the valley for its cooking. Please note that there is also a shorter less challenging option for today’s walk. Your beautiful accommodation tonight does not have car access, you will need to take a change of clothes, pyjamas and a toothbrush.'
+        description: 'You will be able to enjoy the magnificent views of Monte Rosa for most of the day while following sections of the Great Walser Trail. The hamlet is one of the most beautiful villages in the Aosta Valley. The rifugio is famous throughout the valley for its cooking. Please note that there is also a shorter, less challenging option for today’s walk. Your beautiful accommodation tonight does not have car access, you will need to take a change of clothes, pyjamas and a toothbrush.'
         duration: 3.5
         distance: 10.0
         elevation: 713
