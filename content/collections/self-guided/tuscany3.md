@@ -1,12 +1,12 @@
 ---
 id: 7e191ba5-7ed0-4683-bf70-1a754fadc11d
 blueprint: tour
-title: 'Tuscany 3 - Tuscany'
-name: 'Tuscany 3'
+title: 'Tuscany:  Via Francigena 1 - Tuscany'
+name: 'Tuscany:  Via Francigena 1'
 region: Tuscany
 days: 5
-updated_by: 4
-updated_at: 1796700259
+updated_by: 2
+updated_at: 1796867155
 grade: 2
 inclusions:
   - 'Private transfer from Florence to San Gimignano on Day 1'
@@ -357,7 +357,7 @@ summary:
     content:
       -
         type: text
-        text: "Walking the Via Francigena from San Gimignano to Siena is a unique experience.\_It starts in San Gimignano, a gorgeous town with a stunning hilltop skyline of towers. From here you follow in the footsteps of medieval pilgrims all the way to the glorious walled city of Siena, 'the most perfectly preserved medieval city in Europe'.\_In between, you stay in a town that made its wealth from the wool trade in the Middle Ages and in a fortified village that was Siena's stronghold against Florence."
+        text: "Walking this beautiful section of the Via Francigena from San Gimignano to Siena is a unique experience.\_The walk starts in San Gimignano, a gorgeous town with a stunning hilltop skyline of towers. From here you follow in the footsteps of medieval pilgrims all the way to the glorious walled city of Siena, 'the most perfectly preserved medieval city in Europe'.\_In between, you stay in a town that made its wealth from the wool trade in the Middle Ages and in a fortified village that was Siena's stronghold against Florence."
 price: 'A$3,000 pp'
 show_from: true
 og_image: tuscany-tuscany-3-og-1779335305.png

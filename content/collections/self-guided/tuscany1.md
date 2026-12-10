@@ -1,12 +1,12 @@
 ---
 id: 5300daa4-c274-4a6e-8715-fbd320d02144
 blueprint: tour
-title: 'Tuscany 1 - Tuscany'
-name: 'Tuscany 1'
+title: 'Tuscany:  Via Francigena 2 - Tuscany'
+name: 'Tuscany:  Via Francigena 2'
 region: Tuscany
 days: 6
-updated_by: 4
-updated_at: 1796700238
+updated_by: 2
+updated_at: 1796867104
 grade: 1
 inclusions:
   - 'Pick up at either Siena or Chiusi (on the Rome/Florence rail line) and drop-off at the end back in Chiusi'
@@ -377,7 +377,7 @@ summary:
     content:
       -
         type: text
-        text: "This wonderful 6-day/5-night tour starts with a private transfer from Siena (or Chiusi) to Montalcino, a gorgeous hill-town celebrated for its wines. The walk takes you through the Val d'Orcia, one of the most beautiful places in Italy (the world?). "
+        text: "This wonderful 6-day/5-night tour is part of the Via Francigena, the Medieval pilgrim route that linked Canterbury to Rome.  The tour starts with a private transfer from Siena (or Chiusi) to Montalcino, a gorgeous hill-town celebrated for its wines. The walk takes you through the Val d'Orcia, one of the most beautiful places in Italy (the world?). "
   -
     type: paragraph
     content:
