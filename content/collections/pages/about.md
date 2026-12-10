@@ -67,7 +67,7 @@ page_builder:
         id: stat_tours
         type: stat
         enabled: true
-        value: '32'
+        value: '34'
         label: 'Walking tours'
         icon: route
       -
@@ -100,7 +100,7 @@ page_builder:
     type: benefits
     enabled: true
     heading: 'Why tour with us?'
-    columns: '4'
+    columns: 4
     intro:
       -
         type: paragraph
@@ -161,7 +161,7 @@ seo_nofollow: false
 seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
-updated_by: 2
-updated_at: 1789317003
+updated_by: 4
+updated_at: 1796861708
 og_image: about-og-1779331726.png
 ---
