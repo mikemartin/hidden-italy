@@ -5,8 +5,8 @@ title: 'Sicily: Mt Etna and Taormina - Sicily'
 name: 'Sicily: Mt Etna and Taormina'
 region: Sicily
 days: 8
-updated_by: 4
-updated_at: 1796859398
+updated_by: 2
+updated_at: 1796865951
 grade: 4
 inclusions:
   - 'Private transfers to and from Catania at the beginning and end of the tour'
@@ -105,29 +105,31 @@ page_builder:
         id: mloozlek
         title: 'Enjoy the Nebrodi forests'
         description: 'This morning, you follow gently climbing mountain trails (mostly unsealed country lanes) through forests and past hazelnut groves to a small village in the heart of the Nebrodi Natural Park. The village was originally founded by the Romans, who logged the surrounding forests.  It was abandoned and then re-founded in the 1600s under Spanish rule. Your accommodation is in a restored medieval home.'
-        duration: 4.0
-        distance: 15.0
-        elevation: 738
+        duration: 5.5
+        distance: 16.0
+        elevation: 777
         meals_included:
           - breakfast
           - lunch
           - dinner
         photo: self-guided/img_4834.jpeg
+        descent: 379
       -
         id: mlop159i
         title: "Walk to the 'Black City'"
         description: "The longest walk of the tour takes you gradually downhill following mostly unsealed country lanes to Randazzo, a bustling market town at the foot of Mt Etna. Randazzo has a colourful history. Founded by the Romans, its heyday was in the Middle Ages when it was variously ruled by the Byzantines, the Arabs, the Normans and the Spanish. It is nicknamed the Black City because it was built out of volcanic stones from nearby Etna. Your accommodation is in a B&B in an historical 'palazzo nobile'."
         duration: 4.5
-        distance: 17.0
-        elevation: 230
+        distance: 18.0
+        elevation: 160
         meals_included:
           - breakfast
           - lunch
         photo: self-guided/istock-814590114.jpg
+        descent: 671
       -
         id: mlop3c5r
         title: 'Discover Mount Etna'
-        description: 'Today is a very special day: you will have the opportunity to walk on the slopes of Mt. Etna. You have two options, both follow clear, well-marked, unsealed trails. The lower option is a beautiful loop walk through pine and beach forests.  The higher option takes you up towards the craters at the top of the mountain. In both cases, you will also have the option to hire a local guide. Your accommodation is in a restored boutique hotel from the 1800s.'
+        description: "Today is a special day: you will have the opportunity to walk on the slopes of Mt. Etna! You have two options, both follow clear, well-marked trails. The lower option is a beautiful loop walk through pine and beech forests.  The higher option takes you up towards the craters at the top of the mountain. You will also have the option to hire a local guide for these. There is an alternative walk, if you don't want to visit Etna (7.5 kms).  Accommodation is in a boutique hotel from the 1800s."
         duration: 4.0
         distance: 13.0
         elevation: 267
@@ -135,28 +137,31 @@ page_builder:
           - breakfast
           - dinner
         photo: self-guided/istock-2205176309.jpg
+        descent: 631
       -
         id: mlop5205
         title: 'Walk the Alcantara River'
-        description: "This morning you enjoy a beautiful walk down the fertile plains of the Alcantara River, passing vineyards, olive groves and fruit orchards.  The route follows 50% unsealed country lane and 50% (quiet) sealed country lanes.  Towards the end of your walk, you can go for a swim, diving into one of the swimming holes that the river has to offer.  Once you're done, you continue to your nearby accommodation, which is in a country resort with its own swimming pool."
-        duration: 3.5
+        description: "This morning you enjoy a beautiful walk down the fertile plains of the Alcantara River, passing vineyards, olive groves and fruit orchards.  The route follows 50% unsealed country lane and 50% (quiet) sealed country lanes.  Towards the end of your walk, you can go for a swim, diving into one of the swimming holes that the river has to offer.  Once you're done, you continue to your nearby accommodation, which is in a lovely agriturismo with a large swimming pool."
+        duration: 4.0
         distance: 11.0
-        elevation: 51
+        elevation: 13
         meals_included:
           - breakfast
           - dinner
         photo: self-guided/istock-1203991622.jpg
+        descent: 456
       -
         id: mlop6avf
         title: 'Arrive at Castelmola'
         description: 'After a short drive to a village in the neighbouring valley, you follow a trail uphill through olive groves and almond groves with spectacular views over the coastline and sea, finally descending to Castelmola, a medieval village perched on a promontory with breathtaking views over Taormina and the Ionian Sea. The route follows 50% unsealed country lane and 50% (quiet) sealed country lanes.  Your accommodation for the next two nights is in a 4-star hotel.'
-        duration: 4.0
+        duration: 5.0
         distance: 12.0
         elevation: 766
         meals_included:
           - breakfast
           - lunch
         photo: self-guided/istock-969736902.jpg
+        descent: 434
       -
         id: mlop8uiy
         title: 'Explore Taormina'
