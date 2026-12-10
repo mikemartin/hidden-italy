@@ -5,8 +5,8 @@ title: 'Sicily: Egadi Islands - Sicily'
 name: 'Sicily: Egadi Islands'
 region: Sicily
 days: 7
-updated_by: 4
-updated_at: 1796700209
+updated_by: 2
+updated_at: 1796869445
 grade: 3
 inclusions:
   - 'Private transfer from Palermo to Trapani on Day 1'
@@ -401,5 +401,5 @@ seo_nofollow: false
 seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
-overlay_opacity: 30
+overlay_opacity: 0
 ---

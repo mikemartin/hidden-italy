@@ -5,8 +5,8 @@ title: "Valley del Lys - Val d'Aosta"
 name: 'Valley del Lys'
 region: "Val d'Aosta"
 days: 7
-updated_by: 4
-updated_at: 1796775221
+updated_by: 2
+updated_at: 1796869409
 grade: 4
 inclusions:
   - 'Private transfer to and from Pont-Saint-Martin at the beginning and end of the tour'
@@ -477,6 +477,6 @@ seo_nofollow: false
 seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
-overlay_opacity: 20
+overlay_opacity: 0
 availability_text: 'Available from early June to 7 September only'
 ---
