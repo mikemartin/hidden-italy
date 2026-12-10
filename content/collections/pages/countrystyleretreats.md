@@ -141,7 +141,7 @@ page_builder:
                     content:
                       -
                         type: text
-                        text: 'Discount does not apply to extras'
+                        text: 'Offer applies to the tour price only and excludes any single supplement, additional nights, additional transfers or any other additional charges.'
               -
                 type: listItem
                 content:
@@ -164,8 +164,8 @@ sitemap_change_frequency: weekly
 sitemap_priority: 0.5
 card_image: basilicata-2.jpg
 updated_by: 4
-updated_at: 1796870839
-headline: 'Country Style Retreat'
+updated_at: 1796871206
+headline: 'Country Style Retreat Offer'
 description: 'As a reader of Country Style Retreat, enjoy 5% off any Guided or Self-Guided tour package with Hidden Italy.'
 og_image: exclusive-offer-og-1796870734.png
 duplicated_from: 85e803cb-fc81-4eea-b0af-b61fd3a9d6c4
