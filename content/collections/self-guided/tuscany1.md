@@ -1,12 +1,12 @@
 ---
 id: 5300daa4-c274-4a6e-8715-fbd320d02144
 blueprint: tour
-title: 'Tuscany:  Via Francigena 2 - Tuscany'
-name: 'Tuscany:  Via Francigena 2'
+title: 'Tuscany 1 - Tuscany'
+name: 'Tuscany 1'
 region: Tuscany
 days: 6
-updated_by: 2
-updated_at: 1796867104
+updated_by: 4
+updated_at: 1796872420
 grade: 1
 inclusions:
   - 'Pick up at either Siena or Chiusi (on the Rome/Florence rail line) and drop-off at the end back in Chiusi'

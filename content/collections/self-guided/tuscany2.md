@@ -1,12 +1,12 @@
 ---
 id: 97c7707c-9b34-4f4f-9445-39668362d1fd
 blueprint: tour
-title: 'Tuscany:  Chianti - Tuscany'
-name: 'Tuscany:  Chianti'
+title: 'Tuscany 2 - Tuscany'
+name: 'Tuscany 2'
 region: Tuscany
 days: 7
-updated_by: 2
-updated_at: 1796867183
+updated_by: 4
+updated_at: 1796872371
 grade: 3
 inclusions:
   - 'Private transfer from Florence on Day 1 and to Siena on Day 6'

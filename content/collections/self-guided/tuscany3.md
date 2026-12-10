@@ -1,12 +1,12 @@
 ---
 id: 7e191ba5-7ed0-4683-bf70-1a754fadc11d
 blueprint: tour
-title: 'Tuscany:  Via Francigena 1 - Tuscany'
-name: 'Tuscany:  Via Francigena 1'
+title: 'Tuscany 3 - Tuscany'
+name: 'Tuscany 3'
 region: Tuscany
 days: 5
-updated_by: 2
-updated_at: 1796867155
+updated_by: 4
+updated_at: 1796872387
 grade: 2
 inclusions:
   - 'Private transfer from Florence to San Gimignano on Day 1'
