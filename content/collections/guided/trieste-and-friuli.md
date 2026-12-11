@@ -5,8 +5,8 @@ title: 'Trieste and Friuli - Friuli Venezia Giulia'
 name: 'Trieste and Friuli'
 region: 'Friuli Venezia Giulia'
 days: 13
-updated_by: 3
-updated_at: 1796962112
+updated_by: 2
+updated_at: 1796964237
 grade: 4
 inclusions:
   - '12 night’s accommodation (see the itinerary for details) in excellent boutique hotels'
@@ -417,19 +417,19 @@ summary:
     content:
       -
         type: text
-        text: "Italy does not stop at Venice, as some people say think! \_In between Venice and the border lies Friuli-Venezia-Giulia (FVG), one of Italy’s most beautiful, and most underestimated, regions.\_"
+        text: "Italy does not stop at Venice, as some people seem to think! \_In between Venice and the border lies Friuli-Venezia-Giulia (FVG), one of Italy’s most beautiful, and most underestimated, regions.\_"
   -
     type: paragraph
     content:
       -
         type: text
-        text: "With Austria to the north and Slovenia to the east, FVG has long been contested by rival powers wanting to access the rich plains of northern Italy and today, German, Slavic and Italian populations all call the region home.\_ FVG’s landscapes are equally varied, a beguiling combination of soaring Alps, limestone plateaux, deep green valleys, rolling plains and a long stretch of Adriatic coastline, all within an hour’s drive of each other.\_\_"
+        text: "With Austria to the north and Slovenia to the east, FVG has long been contested by rival powers wanting to access the rich plains of northern Italy, and today German, Slavic and Italian populations all call the region home.\_ FVG’s landscapes are equally varied, a beguiling combination of soaring Alps, limestone plateaux, deep green valleys, rolling plains and a long stretch of Adriatic coastline, all within an hour’s drive of each other and all crossed by a network of well-marked walking trails."
   -
     type: paragraph
     content:
       -
         type: text
-        text: "FVG’s towns and cities also reflect this diversity, from the prosperity and contentment of agricultural Udine to the fascinating history of Cividale del Friuli (founded by Julius Cesare); from charming Cormons (capital of the region’s burgeoning wine industry and only a stone’s throw from Slovenia); to Trieste, the region’s sophisticated capital (a dynamic city which was once the main port for the Austro-Hungarian Empire).\_ FVG is a very rewarding place to visit!\_ "
+        text: "FVG’s towns and cities also reflect this diversity, from the prosperity and contentment of agricultural Udine to the fascinating history of Cividale del Friuli (founded by Julius Cesare); from charming Cormons (capital of the region’s burgeoning wine industry); to Trieste, the region’s sophisticated capital (a dynamic city which was once the main port for the Austro-Hungarian Empire).\_ FVG is a very rewarding place to visit!\_ "
   -
     type: paragraph
     content:
