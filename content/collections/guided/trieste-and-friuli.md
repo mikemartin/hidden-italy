@@ -6,7 +6,7 @@ name: 'Trieste and Friuli'
 region: 'Friuli Venezia Giulia'
 days: 13
 updated_by: 2
-updated_at: 1796869433
+updated_at: 1796960204
 grade: 4
 inclusions:
   - '12 night’s accommodation (see the itinerary for details) in excellent boutique hotels'
@@ -34,14 +34,14 @@ page_builder:
         content:
           -
             type: text
-            text: "Bordering Austria to the north and Slovenia to the east, FVG has long been contested by rival powers wanting to access the rich plains of northern Italy.\_ Today, German, Slavic and Italian populations all call it home.\_ The region’s landscapes are equally varied, a beguiling combination of soaring Alps, limestone plateaux, deep green valleys, rolling plains and a long stretch of Adriatic coastline."
+            text: "This marvellous tour starts with two days in Udine, an elegant provincial capital.\_ We then head north-east into the mountains, staying in a beautifully preserved village in the heart of the Carnian Alps, our base for the next four days.\_ From here we drive east across the plains to ‘Venetian Slovenia’, a wedge of forested hills that forms the frontier between Italy and Slovenia. \_Our base is a family-run hotel in the centre of beautiful frontier town that was founded by Julius Caesar. \_Our last two nights are in the grand port city of Trieste, for four centuries the Mediterranean port for the Austro-Hungarian Empire.\_ Trieste has fast train connections to the rest of Italy."
     column_right:
       -
         type: paragraph
         content:
           -
             type: text
-            text: "This marvellous tour starts with two days in Udine, an elegant provincial capital.\_ We then head north-east into the mountains, staying in a beautifully preserved village in the heart of the Carnian Alps, our base for the next four days.\_ From here we drive east across the plains to ‘Venetian Slovenia’, a wedge of forested hills that forms the frontier between Italy and Slovenia.\_ Our base is a family-run hotel in the centre of beautiful frontier town that was founded by Julius Caesar.\_ Our last two nights are in the grand port city of Trieste, for four centuries the Mediterranean port for the Austro-Hungarian Empire.\_ Trieste has fast train connections to the rest of Italy."
+            text: 'Highlights of the tour include discovering the charm and elegance of Udine; beautiful walks along well marked trails through with views over the Austrian and Slovenian Alps; the accommodation, starting and finishing in two classic 4-star hotels and staying in lovely family-run hotels in between; the food, a delicious blend of Italian, Slavic and German cuisine, including dishes such as cialzons (pasta filled with spinach, raisins and nutmeg), jota (a bean and sauerkraut soup); and frico (a delicious potato soup); the history (including a visit to Aquilea, once a Roman capital, now one of the most important archaeological sites in northern Italy).'
     title: 'A beguiling combination of mountains, plains and sea'
     images:
       - guided/trieste-and-friuli/16.5.jpg
@@ -417,7 +417,28 @@ summary:
     content:
       -
         type: text
-        text: "With its mountains, plains and seashores all less than an hour's drive apart, Italian writer Ippolito Nievo fondly described the region Friuli Venezia Giulia (FVG) as a \"little compendium of the universe\".\_ This Hidden Italy special sets about exploring that universe."
+        text: "Italy does not stop at Venice, as some people say think! \_In between Venice and the border lies Friuli-Venezia-Giulia (FVG), one of Italy’s most beautiful, and most underestimated, regions.\_"
+  -
+    type: paragraph
+    content:
+      -
+        type: text
+        text: "With Austria to the north and Slovenia to the east, FVG has long been contested by rival powers wanting to access the rich plains of northern Italy and today, German, Slavic and Italian populations all call the region home.\_ FVG’s landscapes are equally varied, a beguiling combination of soaring Alps, limestone plateaux, deep green valleys, rolling plains and a long stretch of Adriatic coastline, all within an hour’s drive of each other.\_\_"
+  -
+    type: paragraph
+    content:
+      -
+        type: text
+        text: "FVG’s towns and cities also reflect this diversity, from the prosperity and contentment of agricultural Udine to the fascinating history of Cividale del Friuli (founded by Julius Cesare); from charming Cormons (capital of the region’s burgeoning wine industry and only a stone’s throw from Slovenia); to Trieste, the region’s sophisticated capital (a dynamic city which was once the main port for the Austro-Hungarian Empire).\_ FVG is a very rewarding place to visit!\_ "
+  -
+    type: paragraph
+    content:
+      -
+        type: text
+        marks:
+          -
+            type: italic
+        text: "Italian writer Ippolito Nievo fondly described the region as a \"little compendium of the universe\".\_ This Hidden Italy special sets about exploring that\_universe."
 price: 'A$8,990 pp'
 show_from: true
 og_image: friuli-venezia-giulia-trieste-and-friuli-og-1779335242.png
