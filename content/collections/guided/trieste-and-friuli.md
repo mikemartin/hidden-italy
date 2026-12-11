@@ -5,8 +5,8 @@ title: 'Trieste and Friuli - Friuli Venezia Giulia'
 name: 'Trieste and Friuli'
 region: 'Friuli Venezia Giulia'
 days: 13
-updated_by: 2
-updated_at: 1796960204
+updated_by: 3
+updated_at: 1796962112
 grade: 4
 inclusions:
   - '12 night’s accommodation (see the itinerary for details) in excellent boutique hotels'
@@ -177,7 +177,7 @@ page_builder:
         photo: guided/trieste-and-friuli/13.jpg
       -
         id: mlor867w
-        title: 'A day of relax'
+        title: 'A day to relax'
         description: 'You will have a morning free to sleep in and explore our base. After lunch, we will take a guided tour around the town, which was founded by Julius Caesar, became an important Lombard capital in the 6th century, was the seat of the powerful Patriarch of Aquileia in the 8th century, and is now a vibrant town. It was declared a UNESCO World Heritage site in 2007. In the evening, we will go to a vineyard where we will enjoy a wine tasting and a light dinner.'
         meals_included:
           - breakfast
