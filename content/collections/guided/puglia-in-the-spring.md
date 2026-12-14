@@ -6,7 +6,7 @@ name: 'Puglia in the Spring'
 region: Puglia
 days: 13
 updated_by: 3
-updated_at: 1796805345
+updated_at: 1797292625
 grade: 2
 inclusions:
   - '12 nights accommodation (see the itinerary for details) in 4-star boutique hotels'
@@ -435,7 +435,7 @@ summary:
       -
         type: text
         text: 'A bridge between Italy and the East, Puglia is pure southern Italy: layers of history, vibrant cities and towns, ancient traditions celebrated in colourful festivals; a timeless interior edged by an endless coastline; gracious hospitality and fabulous food.'
-price: 'A$8,990 pp'
+price: 'A$9,240 pp'
 show_from: true
 og_image: puglia-puglia-in-the-spring-og-1779335247.png
 seo_noindex: inherit
@@ -444,4 +444,5 @@ seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
 overlay_opacity: 30
+availability_text: '2027 Tour starts 2 May 2027 ... 2028 Tour starts 30 April 2028'
 ---
