@@ -8,7 +8,7 @@ days: 13
 seasons: spring
 grade: 3
 updated_by: 3
-updated_at: 1796805331
+updated_at: 1797292338
 image: guided/ravello-5.jpg
 tour_size: 15
 inclusions:
@@ -431,7 +431,7 @@ summary:
       -
         type: text
         text: 'The Romans called the region around Naples ‘Campania Felix’ or the ‘happy lands’. With its rich history, spectacular coastline and fertile interior, Campania has much to be happy about: a stunningly beautiful area with endless surprises and all the exuberance and colour of southern Italy.  This marvellous tour takes you from the bustle of Naples, to the tranquility of the Piacentini Mountains and the Policastro Gulf, and finishes with the incomparable beauty of the Amalfi Coast.'
-price: 'A$9,990 pp'
+price: 'A$10,750 pp'
 show_from: true
 date: '2027-05-09 14:00'
 og_image: campania-and-basilicata-campania-and-the-amalfi-coast-og-1779335240.png
@@ -441,4 +441,5 @@ seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
 overlay_opacity: 15
+availability_text: '2027 Tour starts 10 May 2027 ... 2028 Tour start 14 May 2028'
 ---
