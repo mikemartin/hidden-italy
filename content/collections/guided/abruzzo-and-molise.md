@@ -5,8 +5,8 @@ title: 'Abruzzo and Molise - Apennines & Adriatic Coast'
 name: 'Abruzzo and Molise'
 region: 'Apennines & Adriatic Coast'
 days: 13
-updated_by: 4
-updated_at: 1797291549
+updated_by: 3
+updated_at: 1797292097
 grade: 3
 inclusions:
   - '12 nights accommodation (see the itinerary for details) in hotels and private apartments'
@@ -20,7 +20,7 @@ inclusions:
 locations: southern-italy
 duplicated_from: 96805144-50d8-471e-9208-b397627a3a1c
 tour_size: 7
-date: '2027-06-03 14:00'
+date: '2028-05-27 14:00'
 page_builder:
   -
     id: 0450d451adcf794b
@@ -409,7 +409,7 @@ summary:
         text: 'Starting with two nights in Rome, this exclusive 7-person tour explores Abruzzo and Molise, two of Italy’s least-visited regions, nestled in the Apennines, the mountainous spine of Italy but also bound by the endless beaches of the Adriatic Coast.'
 leader: 469290c8-2f8b-4d10-b639-574b4f4f1b8a
 show_from: true
-price: 'A$10,990 pp'
+price: 'A$11,950 pp'
 og_image: abruzzo-and-molise-abruzzo-and-molise-og-1779335238.png
 seo_noindex: inherit
 seo_nofollow: false
@@ -417,5 +417,4 @@ seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
 overlay_opacity: 30
-availability_text: '2027 Fully Booked - 2028 waitlist opened'
 ---

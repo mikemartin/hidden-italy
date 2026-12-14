@@ -27,7 +27,7 @@ page_builder:
         content:
           -
             type: text
-            text: 'Our first guided walking tour was based in Montalcino in southern Tuscany in 1994, and we introduced our first self-guided walks in 2000, also in Tuscany. Since then, we have taken people walking to many different parts of Italy, from the Dolomites and the Lakes in the north to Puglia and Sicily in the south, and lots of places in between, including Liguria, Tuscany, Lazio, Umbria, Abruzzo, Sardinia, Campania and the Amalfi Coast.'
+            text: 'Our first guided walking tour was based in Montalcino in southern Tuscany in 1993, and we introduced our first self-guided walks in 2000, also in Tuscany. Since then, we have taken people walking to many different parts of Italy, from the Dolomites and the Lakes in the north to Puglia and Sicily in the south, and lots of places in between, including Liguria, Tuscany, Lazio, Umbria, Abruzzo, Sardinia, Campania and the Amalfi Coast.'
       -
         type: paragraph
         content:
@@ -162,6 +162,6 @@ seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
 updated_by: 4
-updated_at: 1796861708
+updated_at: 1797291976
 og_image: about-og-1779331726.png
 ---
