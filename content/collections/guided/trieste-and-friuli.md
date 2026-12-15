@@ -5,13 +5,13 @@ title: 'Trieste and Friuli - Friuli Venezia Giulia'
 name: 'Trieste and Friuli'
 region: 'Friuli Venezia Giulia'
 days: 13
-updated_by: 3
-updated_at: 1797293699
+updated_by: 4
+updated_at: 1797366204
 grade: 4
 inclusions:
   - '12 night’s accommodation (see the itinerary for details) in excellent boutique hotels'
   - 'All breakfasts, and all lunches and dinners (wine included) as listed in the itinerary'
-  - 'All transfers during the tours'
+  - 'All transfers during the tour'
   - 'All taxes and service charges at the hotels and restaurants'
   - 'All paid admissions during the tour'
   - '7 guided walks'

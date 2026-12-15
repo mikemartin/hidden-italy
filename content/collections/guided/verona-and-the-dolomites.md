@@ -5,19 +5,19 @@ title: 'Verona and the Dolomites - Trentino-Alto Adige & Veneto'
 name: 'Verona and the Dolomites'
 region: 'Trentino-Alto Adige & Veneto'
 days: 13
-updated_by: 3
-updated_at: 1797295873
+updated_by: 4
+updated_at: 1797366257
 locations: northern-italy
 grade: 3
 image: guided/verona-and-the-dolomites/-p9192176.jpg
 inclusions:
   - '12 nights accommodation (see the itinerary for details) in 4-star boutique hotels'
   - 'All breakfasts, and all lunches and dinners (wine included) as listed in the itinerary'
-  - 'All transfers and activities during the tours'
+  - 'All transfers and activities during the tour'
   - 'All taxes and service charges at the hotels and restaurants'
   - 'All paid admissions during the tour'
   - '7 guided walks'
-  - 'Guided sight seeing tours of Bolzano and Verona'
+  - 'Guided sightseeing tours of Bolzano and Verona'
   - 'Services of a full-time professional tour guide'
 gallery:
   - guided/verona-and-the-dolomites/7.jpg

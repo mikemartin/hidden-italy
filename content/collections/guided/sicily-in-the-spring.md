@@ -6,8 +6,8 @@ name: 'Sicily in the Spring'
 region: Sicily
 seasons: spring
 locations: southern-italy
-updated_by: 3
-updated_at: 1797293345
+updated_by: 4
+updated_at: 1797366178
 days: 14
 image: guided/sicily-in-the-spring/804728531-13.jpg
 grade: 4
@@ -448,7 +448,7 @@ summary:
 inclusions:
   - '13 nights accommodation (see the itinerary for details) in 4-star boutique hotels'
   - 'All breakfasts, and all lunches and dinners (wine included) as listed in the itinerary'
-  - 'All land and sea transfers during the tours'
+  - 'All land and sea transfers during the tour'
   - 'All taxes and service charges at the hotels and restaurants'
   - 'All paid admissions during the tour'
   - '7 guided walks'

@@ -50,10 +50,10 @@ leader: 469290c8-2f8b-4d10-b639-574b4f4f1b8a
 inclusions:
   - '12 nights accommodation in boutique hotels (see the itinerary for details)'
   - 'All breakfasts, and all lunches and dinners (wine included) as listed in the itinerary'
-  - 'All transfers and activities during the tours'
+  - 'All transfers and activities during the tour'
   - 'All taxes and service charges at the hotels and restaurants'
   - 'All paid admissions during the tour'
-  - '8 guided walks including sight seeing tours of Gubbio, Assisi, Spoleto and Orvieto'
+  - '8 guided walks including sightseeing tours of Gubbio, Assisi, Spoleto and Orvieto'
   - 'Services of a full-time, professional bi-lingual tour leader'
 page_builder:
   -
@@ -390,8 +390,8 @@ show_from: true
 seasons: autumn
 locations: central-italy
 simple_likes: 0
-updated_by: 3
-updated_at: 1797295913
+updated_by: 4
+updated_at: 1797366231
 summary:
   -
     type: paragraph
