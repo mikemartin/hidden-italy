@@ -7,7 +7,7 @@ region: Sicily
 seasons: spring
 locations: southern-italy
 updated_by: 3
-updated_at: 1796805369
+updated_at: 1797293345
 days: 14
 image: guided/sicily-in-the-spring/804728531-13.jpg
 grade: 4
@@ -455,7 +455,7 @@ inclusions:
   - 'Services of a full-time professional tour guide'
 price: 'A$10,490 pp'
 show_from: true
-date: '2027-05-13 14:00'
+date: '2028-05-11 14:00'
 og_image: sicily-sicily-in-the-spring-og-1779335251.png
 seo_noindex: inherit
 seo_nofollow: false
@@ -463,5 +463,4 @@ seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
 overlay_opacity: 20
-availability_text: '2027 Fully Booked - 2028 waitlist opened'
 ---
