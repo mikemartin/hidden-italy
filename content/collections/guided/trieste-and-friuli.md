@@ -5,8 +5,8 @@ title: 'Trieste and Friuli - Friuli Venezia Giulia'
 name: 'Trieste and Friuli'
 region: 'Friuli Venezia Giulia'
 days: 13
-updated_by: 2
-updated_at: 1796964237
+updated_by: 3
+updated_at: 1797293699
 grade: 4
 inclusions:
   - '12 night’s accommodation (see the itinerary for details) in excellent boutique hotels'
@@ -19,8 +19,8 @@ inclusions:
 locations: northern-italy
 duplicated_from: bf401969-bac2-4370-8ffd-d7c62b8f4ade
 tour_size: 15
-date: '2027-09-02 14:00'
-leader: 469290c8-2f8b-4d10-b639-574b4f4f1b8a
+date: '2028-09-14 14:00'
+leader: a57f65fe-0f32-4e5f-b2e2-6579fdb2d632
 page_builder:
   -
     id: f283973a7502079d
@@ -448,5 +448,6 @@ seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
 overlay_opacity: 0
+availability_text: '2027 Tour starts 3 Sept 2027 ... 2028 Tour starts 15 Sept 2028'
 badge_text: FEATURED
 ---

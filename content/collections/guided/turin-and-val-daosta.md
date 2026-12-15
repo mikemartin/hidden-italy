@@ -6,7 +6,7 @@ name: "Turin and Val d'Aosta"
 region: "Val d'Aosta"
 days: 13
 updated_by: 3
-updated_at: 1796805410
+updated_at: 1797293929
 grade: 4
 inclusions:
   - '12 nights accommodation (see the itinerary for details) in 4-star boutique hotels'
@@ -427,4 +427,5 @@ seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
 overlay_opacity: 30
+availability_text: '2027 Tour starts 3 Sept 2027 ... 2028 Tour starts 1 Sept 2028'
 ---
