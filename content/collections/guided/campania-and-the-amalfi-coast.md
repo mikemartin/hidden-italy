@@ -8,13 +8,13 @@ days: 13
 seasons: spring
 grade: 3
 updated_by: 4
-updated_at: 1797365819
+updated_at: 1797366113
 image: guided/ravello-5.jpg
 tour_size: 15
 inclusions:
   - '12 nights accommodation (see the itinerary for details) in excellent boutique hotels'
   - 'All breakfasts, and all lunches and dinners (wine included) as listed in the itinerary'
-  - 'All land and sea transfers during the tours'
+  - 'All land and sea transfers during the tour'
   - 'All taxes and service charges at the hotels and restaurants'
   - 'All paid admissions during the tour'
   - '7 guided walks'

@@ -6,15 +6,15 @@ name: 'Sardinia in the Spring'
 region: Sardinia
 days: 13
 seasons: spring
-updated_by: 3
-updated_at: 1797293039
+updated_by: 4
+updated_at: 1797366167
 grade: 3
 tour_size: 15
 date: '2028-04-30 14:00'
 inclusions:
   - '12 nights accommodation (see the itinerary for details) in 4-star boutique hotels'
   - 'All breakfasts, and all lunches and dinners (wine included) as listed in the itinerary'
-  - 'All land and sea transfers during the tours'
+  - 'All land and sea transfers during the tour'
   - 'All taxes and service charges at the hotels and restaurants'
   - 'All paid admissions during the tour'
   - '7 guided walks'

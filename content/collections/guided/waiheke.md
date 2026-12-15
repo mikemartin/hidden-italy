@@ -24,7 +24,7 @@ leader: 8e21b5fb-a972-4a2e-a81c-2e6f8425841f
 inclusions:
   - '6 nights accommodation in excellent hotels'
   - 'All breakfasts, and 5 lunches and 4 dinners'
-  - 'All land and sea transfers during the tours'
+  - 'All land and sea transfers during the tour'
   - 'All taxes and service charges at the hotels and restaurants'
   - 'All paid admissions during the tour'
   - '5 guided walks'
@@ -325,8 +325,8 @@ show_from: false
 seasons: summer
 locations: australasia
 simple_likes: 0
-updated_by: 3
-updated_at: 1796805460
+updated_by: 4
+updated_at: 1797366156
 badge_text: 'FULLY BOOKED'
 og_image: waiheke-new-zealand-og-1790048024.png
 ---

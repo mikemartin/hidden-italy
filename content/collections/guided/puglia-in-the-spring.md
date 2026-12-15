@@ -5,17 +5,17 @@ title: 'Puglia in the Spring - Puglia'
 name: 'Puglia in the Spring'
 region: Puglia
 days: 13
-updated_by: 3
-updated_at: 1797292625
+updated_by: 4
+updated_at: 1797366141
 grade: 2
 inclusions:
   - '12 nights accommodation (see the itinerary for details) in 4-star boutique hotels'
   - 'All breakfasts, and all lunches and dinners (wine included) as listed in the itinerary'
-  - 'All transfers and activities during the tours'
+  - 'All transfers and activities during the tour'
   - 'All taxes and service charges at the hotels and restaurants'
   - 'All paid admissions during the tour'
   - '6 guided walks'
-  - 'Guided sight seeing tours of Bari and Lecce'
+  - 'Guided sightseeing tours of Bari and Lecce'
   - 'Services of a full-time professional tour guide'
 locations: southern-italy
 duplicated_from: 0a9fa8ea-0566-4e26-b235-c7a7b1aa9b34
