@@ -390,7 +390,7 @@ seasons: autumn
 locations: southern-italy
 simple_likes: 0
 updated_by: 3
-updated_at: 1796805314
+updated_at: 1797295815
 duplicated_from: d1cf26b9-fdc7-42a1-b94e-f54b36e98efe
 teaser: 'Twelve nights in the heart of southern Italy: mountains, parks and spectacular coastline!'
 image: guided/fasanelli-2.webp
@@ -416,4 +416,5 @@ gallery:
   - guided/maratea-port-1785654095.jpeg
   - guided/111.jpg
 price: 'Intro offer A$9,590 pp'
+availability_text: '2027 Tour starts 5 Oct 2027 ... 2028 Tour starts 19 May 2028'
 ---

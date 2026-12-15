@@ -391,7 +391,7 @@ seasons: autumn
 locations: central-italy
 simple_likes: 0
 updated_by: 3
-updated_at: 1796805426
+updated_at: 1797295913
 summary:
   -
     type: paragraph
@@ -413,4 +413,5 @@ gallery:
   - guided/castelluccio-2.jpg
   - guided/img_7469.jpg
 price: 'A$10,499 pp'
+availability_text: '2027 Tour starts 20 Sept 2027 .... 2028 Tour starts 16 Sept 2028'
 ---
