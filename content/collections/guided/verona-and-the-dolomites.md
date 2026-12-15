@@ -6,7 +6,7 @@ name: 'Verona and the Dolomites'
 region: 'Trentino-Alto Adige & Veneto'
 days: 13
 updated_by: 3
-updated_at: 1796805449
+updated_at: 1797294399
 locations: northern-italy
 grade: 3
 image: guided/verona-and-the-dolomites/-p9192176.jpg
@@ -33,7 +33,7 @@ gallery:
   - guided/verona-and-the-dolomites/p9192166.jpg
   - guided/verona-and-the-dolomites/61.jpg
 simple_likes: 0
-leader: 699bd6c8-377d-46a8-bd97-234a3720b9f1
+leader: 656b56c6-ff12-45de-86a3-c6c480d7c141
 page_builder:
   -
     id: c96bec259b9cca9c
@@ -427,9 +427,9 @@ summary:
       -
         type: text
         text: "Starting in Verona, this exciting small-group tour in the Dolomites takes you through the most beautiful mountains in the world. Its well-marked trails, charming villages and mountain huts provide some of the finest walking in Europe. \_"
-price: 'A$9,450 pp'
+price: 'A$10,700 pp'
 show_from: true
-date: '2027-09-16 14:00'
+date: '2028-09-14 14:00'
 og_image: trentino-alto-adige-verona-and-the-dolomites-og-1779335253.png
 seo_noindex: inherit
 seo_nofollow: false
@@ -437,5 +437,4 @@ seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
 overlay_opacity: 30
-availability_text: '2027 Fully Booked - 2028 waitlist opened'
 ---
