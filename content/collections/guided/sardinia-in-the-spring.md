@@ -7,7 +7,7 @@ region: Sardinia
 days: 13
 seasons: spring
 updated_by: 3
-updated_at: 1797292828
+updated_at: 1797293039
 grade: 3
 tour_size: 15
 date: '2028-04-30 14:00'
