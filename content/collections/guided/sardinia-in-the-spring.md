@@ -7,10 +7,10 @@ region: Sardinia
 days: 13
 seasons: spring
 updated_by: 3
-updated_at: 1796805356
+updated_at: 1797292828
 grade: 3
 tour_size: 15
-date: '2027-05-02 14:00'
+date: '2028-04-30 14:00'
 inclusions:
   - '12 nights accommodation (see the itinerary for details) in 4-star boutique hotels'
   - 'All breakfasts, and all lunches and dinners (wine included) as listed in the itinerary'
@@ -429,7 +429,7 @@ summary:
       -
         type: text
         text: "Sardinia is the second largest island in the Mediterranean, suspended off the Italian coast between Corsica and Sicily. \_It is an island of contrasts, with buzzy cities like Cagliari, its capital, a beautiful port with ancient origins; spectacular coastline; and rugged, brooding mountains, where the 'real' Sardinians live."
-price: 'A$8,990 pp'
+price: 'A$9,490 pp'
 show_from: true
 og_image: sardinia-sardinia-in-the-spring-og-1779335249.png
 seo_noindex: inherit
@@ -438,5 +438,4 @@ seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
 overlay_opacity: 30
-availability_text: '2027 Fully Booked - 2028 waitlist opened'
 ---
