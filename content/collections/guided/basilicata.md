@@ -47,13 +47,13 @@ leader: fa3be588-b0dd-4d37-9213-bafbd1992434
 inclusions:
   - '12 nights accommodation (see the itinerary for details)'
   - 'All breakfasts, and all lunches and dinners (wine included) as listed in the itinerary'
-  - 'All transfers and activities during the tours'
+  - 'All transfers and activities during the tour'
   - 'All taxes and service charges at the hotels and restaurants'
   - 'All paid admissions during the tour'
   - 'Services of qualified local hiking guides on each walk'
   - 'Services of a full-time professional tour leader'
   - '7 guided walks'
-  - "Guided sight seeing tours of Matera, Craco and the 'Lucani Dolomites'"
+  - "Guided sightseeing tours of Matera, Craco and the 'Lucani Dolomites'"
   - 'Private boat trip exploring the Tyhrrenian coastline'
 page_builder:
   -
@@ -126,7 +126,7 @@ page_builder:
       -
         id: Om5y5FTAtdk95fGc42Xbj
         title: 'Arrive in Matera'
-        description: 'Check-in to your gorgeous hotel in Sassi district, the historic heart of Matera. After you have unpacked and settled in, you will meet you tour leader at 18:30 in front of the hotels restaurant for a briefing followed by an aperitif and dinner.'
+        description: 'Check-in to your gorgeous hotel in Sassi district, the historic heart of Matera. After you have unpacked and settled in, you will meet your tour leader at 18:30 in front of the hotels restaurant for a briefing followed by an aperitif and dinner.'
         meals_included:
           - dinner
         photo: guided/102.jpg
@@ -144,7 +144,7 @@ page_builder:
         meals_included:
           - breakfast
           - lunch
-        description: "This morning you pull on your boots and head south out of town into the 'Murgia', rolling hills that surround Matera.  At the end of the walk we head to a nearby 'agriturismo' for a farm-fresh lunch, followed by a guided visit to rock hewn, 9th century church whose frescoes have been called the 'Sistine Chapel of the Dark Ages' and after the visit we are transferred back to town.  The evening is free."
+        description: "This morning you pull on your boots and head south out of town into the 'Murgia', rolling hills that surround Matera.  At the end of the walk we head to a nearby 'agriturismo' for a farm-fresh lunch, followed by a guided visit to a rock-hewn, 9th century church whose frescoes have been called the 'Sistine Chapel of the Dark Ages' and after the visit we are transferred back to town.  The evening is free."
         duration: 3.0
         distance: 10.0
         elevation: 304
@@ -208,7 +208,7 @@ page_builder:
           - breakfast
           - lunch
           - dinner
-        description: "Today is another loop route, following historical droving trails up through chestnut and beech forests to the tree-free ridges to enjoy 360 degrees views over the whole national park.  We will have a picnic lunch. On the way back, we will visit some ancient 'loricato' pine, only found in the Pollino NP.  Dinner is at our accommodation."
+        description: "Today is another loop route, following historical droving trails up through chestnut and beech forests to the tree-free ridges to enjoy 360 degree views over the whole national park.  We will have a picnic lunch. On the way back, we will visit some ancient 'loricato' pine, only found in the Pollino NP.  Dinner is at our accommodation."
         duration: 3.0
         distance: 10.0
         elevation: 300
@@ -323,7 +323,7 @@ page_builder:
             content:
               -
                 type: text
-                text: "A pair of comfortable walking shoes and a mobile phone are the two the most essential items.\_ On the walks, we suggest a loose pair of trousers or shorts, a hiking T-shirt, a hat, walking poles and a waterproof jacket. \_You’ll need to take a good supply of water, some energy food and a small first aid kit. \_Dining is fairly relaxed, so you can leave your ties and tiaras at home, but you are still in Italy: smart casual wear is best."
+                text: "A pair of comfortable walking shoes and a mobile phone are the two most essential items.\_ On the walks, we suggest a loose pair of trousers or shorts, a hiking T-shirt, a hat, walking poles and a waterproof jacket. \_You’ll need to take a good supply of water, some energy food and a small first aid kit. \_Dining is fairly relaxed, so you can leave your ties and tiaras at home, but you are still in Italy: smart casual wear is best."
         type: equipment
         enabled: true
       -
@@ -363,7 +363,7 @@ page_builder:
                 text: 'Travel insurance is very strongly recommended on all of our international & domestic tours'
               -
                 type: text
-                text: '. It is you responsibility to obtain the insurance and your insurance should provide cover against personal accident and sickness, medical expenses, emergency repatriation and personal liability. We also recommend that the policy covers cancellation, curtailment and loss/theft of luggage and personal effects. Hidden Walks Pty Ltd cannot be held responsible where travel insurance has not been obtained or for insufficient cover for any loss(es).'
+                text: '. It is your responsibility to obtain the insurance and your insurance should provide cover against personal accident and sickness, medical expenses, emergency repatriation and personal liability. We also recommend that the policy covers cancellation, curtailment and loss/theft of luggage and personal effects. Hidden Walks Pty Ltd cannot be held responsible where travel insurance has not been obtained or for insufficient cover for any loss(es).'
         type: travel_insurance
         enabled: true
   -
@@ -389,8 +389,8 @@ show_from: true
 seasons: autumn
 locations: southern-italy
 simple_likes: 0
-updated_by: 3
-updated_at: 1797295815
+updated_by: 4
+updated_at: 1797365749
 duplicated_from: d1cf26b9-fdc7-42a1-b94e-f54b36e98efe
 teaser: 'Twelve nights in the heart of southern Italy: mountains, parks and spectacular coastline!'
 image: guided/fasanelli-2.webp

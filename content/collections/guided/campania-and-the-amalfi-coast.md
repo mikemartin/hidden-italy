@@ -7,8 +7,8 @@ region: 'Campania and Basilicata'
 days: 13
 seasons: spring
 grade: 3
-updated_by: 3
-updated_at: 1797292338
+updated_by: 4
+updated_at: 1797365819
 image: guided/ravello-5.jpg
 tour_size: 15
 inclusions:
@@ -316,7 +316,7 @@ page_builder:
             content:
               -
                 type: text
-                text: "A pair of comfortable walking shoes and a mobile phone are the two the most essential items.\_ On the walks, we suggest a loose pair of trousers or shorts, a hiking T-shirt, a hat, walking poles and a waterproof jacket. \_You’ll need to take a good supply of water, some energy food and a small first aid kit. \_Dining is fairly relaxed, so you can leave your ties and tiaras at home, but you are still in Italy: smart casual wear is best."
+                text: "A pair of comfortable walking shoes and a mobile phone are the two most essential items.\_ On the walks, we suggest a loose pair of trousers or shorts, a hiking T-shirt, a hat, walking poles and a waterproof jacket. \_You’ll need to take a good supply of water, some energy food and a small first aid kit. \_Dining is fairly relaxed, so you can leave your ties and tiaras at home, but you are still in Italy: smart casual wear is best."
         type: equipment
         enabled: true
       -
@@ -356,7 +356,7 @@ page_builder:
                 text: 'Travel insurance is very strongly recommended on all of our international & domestic tours'
               -
                 type: text
-                text: '. It is you responsibility to obtain the insurance and your insurance should provide cover against personal accident and sickness, medical expenses, emergency repatriation and personal liability. We also recommend that the policy covers cancellation, curtailment and loss/theft of luggage and personal effects. Hidden Walks Pty Ltd cannot be held responsible where travel insurance has not been obtained or for insufficient cover for any loss(es).'
+                text: '. It is your responsibility to obtain the insurance and your insurance should provide cover against personal accident and sickness, medical expenses, emergency repatriation and personal liability. We also recommend that the policy covers cancellation, curtailment and loss/theft of luggage and personal effects. Hidden Walks Pty Ltd cannot be held responsible where travel insurance has not been obtained or for insufficient cover for any loss(es).'
         type: travel_insurance
         enabled: true
     type: essentials
@@ -423,7 +423,7 @@ finish_location:
   country: Italy
 now_open: false
 headline: '13 days exploring colourful southern Italy'
-teaser: 'Campania a stunningly beautiful area with all the exuberance and colour of southern Italy.'
+teaser: 'Campania, a stunningly beautiful area with all the exuberance and colour of southern Italy.'
 summary:
   -
     type: paragraph
