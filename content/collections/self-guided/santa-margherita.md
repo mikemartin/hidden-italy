@@ -7,7 +7,7 @@ name: 'Santa Margherita Ligure'
 region: Liguria
 days: 4
 updated_by: 4
-updated_at: 1797403641
+updated_at: 1797412358
 grade: 2
 inclusions:
   - '3 nights accommodation'
@@ -49,7 +49,7 @@ page_builder:
         content:
           -
             type: text
-            text: 'Want to make your trip a bit longer? This is a great add-on to our '
+            text: 'Want to make your trip a bit longer? Add on our '
           -
             type: text
             marks:
@@ -353,7 +353,7 @@ seasons:
   - autumn
   - summer
   - winter
-headline: '4 days at a seaside resort'
+headline: '4 days in a seaside village'
 teaser: 'Enjoy some of the most rewarding walking on the Italian Riviera!'
 summary:
   -
@@ -361,7 +361,7 @@ summary:
     content:
       -
         type: text
-        text: 'Send 4-days/3 nights in the beautiful Santa Margherita Ligure, a fishing village that became a seaside resort at the turn of the 20th century. Situated at the foot of the Portofino Regional Natural Park, it is still one of the most popular resorts of the Riviera. '
+        text: 'Spend 4-days/3 nights in the beautiful Santa Margherita Ligure, a fishing village that became a seaside resort at the turn of the 20th century. Situated at the foot of the Portofino Regional Natural Park, it is still one of the most popular resorts of the Riviera. '
 price: 'A$2,100 pp'
 show_from: true
 og_image: liguria-the-cinque-terre-og-1779335291.png

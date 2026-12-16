@@ -6,7 +6,7 @@ name: 'Italian Riviera 2'
 region: Liguria
 days: 9
 updated_by: 4
-updated_at: 1796700153
+updated_at: 1797412574
 grade: 3
 inclusions:
   - 'Eight nights accommodation'
@@ -50,7 +50,22 @@ page_builder:
             marks:
               -
                 type: italic
-            text: 'Please note, that the Italian Riviera 2 walk is the second section of the complete 15 day Italian Riviera walk, which takes you the whole length of the whole eastern Italian Riviera, from Genoa to Portofino, passing through the Cinque Terre along the way. '
+            text: 'Please note that the Italian Riviera 2 walk is the second section of the complete 15 day Italian Riviera walk, which takes you the whole length of the eastern Italian Riviera, from Genoa to Portofino, passing through the Cinque Terre along the way. Read about the Italian Riviera 1 '
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: 'statamic://entry::c10e8a1d-dab8-454a-8c80-abbba7b0a648'
+                  rel: null
+                  target: null
+                  title: null
+              -
+                type: bold
+              -
+                type: italic
+            text: here.
     title: 'From the Bay of Silence to Portovenere'
     images:
       - self-guided/italian-riviera-2/25.jpg

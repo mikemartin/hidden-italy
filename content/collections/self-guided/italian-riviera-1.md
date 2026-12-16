@@ -5,8 +5,8 @@ title: 'Italian Riviera 1 - Liguria'
 name: 'Italian Riviera 1'
 region: Liguria
 days: 8
-updated_by: 3
-updated_at: 1796709903
+updated_by: 4
+updated_at: 1797412528
 grade: 3
 inclusions:
   - 'Seven nights accommodation'
@@ -56,7 +56,7 @@ page_builder:
         content:
           -
             type: text
-            text: ' sauce and crunchy focaccia bread, as well as the freshest seafood including swordfish, mussels, scampi, octopus and anchovies, all accompanied some very fine white wines and olive oils.'
+            text: ' sauce and crunchy focaccia bread, as well as the freshest seafood including swordfish, mussels, scampi, octopus and anchovies, all accompanied by some very fine white wines and olive oils.'
       -
         type: paragraph
         content:
@@ -65,7 +65,22 @@ page_builder:
             marks:
               -
                 type: italic
-            text: 'Please note, that the Italian Riviera 1 walk is the only first section of the complete 15 day Italian Riviera walk, which takes you the whole length of the whole eastern Italian Riviera, from Genoa to Portofino, passing through the Cinque Terre along the way.  '
+            text: 'Please note that the Italian Riviera 1 walk is the first section of the complete 15-day Italian Riviera walk, which takes you the whole length of the eastern Italian Riviera, from Genoa to Portofino, passing through the Cinque Terre along the way. Read about the Italian Riviera 2 '
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: 'statamic://entry::f943eb67-6a4d-42c3-b854-183322963089'
+                  rel: null
+                  target: null
+                  title: null
+              -
+                type: bold
+              -
+                type: italic
+            text: here.
     title: 'Seaside paths, country lanes and forest trails'
     images:
       - self-guided/italian-riviera-1/nastasia-yakoub-4nreelf-_6c-unsplash-a.jpg
