@@ -7,7 +7,7 @@ name: 'Santa Margherita Ligure'
 region: Liguria
 days: 4
 updated_by: 4
-updated_at: 1797399732
+updated_at: 1797402924
 grade: 3
 inclusions:
   - '3 nights accommodation'
@@ -75,12 +75,12 @@ page_builder:
     title: 'A Picturesque Port'
   -
     id: mloocwbk
-    heading: 'Highlights of the Cinque Terre walk'
+    heading: 'Highlights of the Santa Margherita walk'
     activities:
       -
         id: mlooee34
         title: Explore
-        summary: 'Enjoy a continuous walk from village to village for the whole six days (no trains to get to and from the walks each day)'
+        summary: XXXX
         icon: trekking-trekking.svg
       -
         id: mloog7vk
@@ -96,7 +96,7 @@ page_builder:
         id: mlooun08
         title: 'Immerse yourself in gorgeous history'
         summary: 'Visit a beautifully restored 1000 year old abbey tucked in a tiny bay that is only accessible by water or on foot.'
-        icon: nature-beach.svg
+        icon: medieval-castle-church.svg
       -
         id: mpkrDehOpEFtkL4YdtWzO
         title: 'Go for a swim'
@@ -114,78 +114,44 @@ page_builder:
     hide_from_subnav: false
   -
     id: mloox88g
-    title: 'Cinque Terre walking tour itinerary'
+    title: 'Santa Margherita walking tour itinerary'
     summary: 'Following an extraordinary trail, this continuous walk (no trains) takes you the length of the Cinque Terre National Park along Italy’s most spectacular coastline, starting in Levanto and arriving in Portovenere 6 days later, with plenty of time to explore the charming villages you stay in each day.'
     days:
       -
         id: mlooymbz
-        title: 'Arrive in Levanto'
-        description: 'The tour starts in Levanto, a charming and unpretentious town on the main Genoa/Rome railway line with a sandy beach and a wonderful new cycle-way, a thoroughly Italian sea-side resort.'
-        photo: self-guided/the-cinque-terre/levanto-1-1775014187.jpg
+        title: 'Arrive in Santa Margherita'
+        description: "Arrive in Santa Margherita, easily accessed by rail or road, an ideal base from which to explore this fascinating part of the Ligurian coast. You'll stay in an excellent family-run hotel near the waterfront."
       -
         id: mloozlek
-        title: 'Breathtaking views over the gulf'
-        description: 'The first walk follows a superb coastal path, through woods and scented scrub with breathtaking views over the gulf and the five villages of Cinque Terre. Along the way, it passes the ruins of an abandoned convent, before dipping down to the first Cinque Terre village.'
+        title: 'Walk a beautiful ancient trail'
+        description: 'Your walk starts with a short ferry ride around the promontory to a beautifully restored 1000 year old abbey tucked in a tiny bay that is only accessible by water or on foot. A beautiful, ancient trail takes you from here up through forest to the top of the national park and then back down through olive groves into Santa Margherita. Along the way, you will have the option of detouring to visit the tiny port of Portofino, one of the most picturesque and glamorous spots on the Italian Riviera, sitting on a tidy bay surrounded by cypress pines, olive groves and very expensive boats.'
         duration: 3.0
-        distance: 7.0
-        elevation: 314
+        distance: 9.0
+        elevation: 463
         meals_included:
           - breakfast
-        photo: self-guided/the-cinque-terre/monterosso-9.jpg
       -
         id: mlop159i
-        title: 'Walk through vineyards'
-        description: "With today's walk you start on the Sentiero Azzurro, the celebrated path that links all the five villages of the Cinque Terre. The walk today weaves along cliffs and through terraces, offering spectacular views over the bays and the villages, before taking you to Vernazza, which, with its natural harbour and its Gothic church, many consider the loveliest of all."
-        duration: 2.5
-        distance: 5.0
-        elevation: 200
-        meals_included:
-          - breakfast
-        photo: self-guided/the-cinque-terre/vernazza-3-a.jpg
-      -
-        id: mlop3c5r
-        title: 'Explore local olive groves'
-        description: "This morning, you pick up the Sentiero Azzurro again passing through olive groves with views up to ancient terraces in the mountains above you.  Along the way you visit two more of the Cinque Terre villages (perfect for refreshments and lunch) and then continue to the last of the five villages, where you'll stay the night. We also include a beautiful alternative high walk through the vineyards of Volastra."
+        title: 'Spectacular Coastal Walking'
+        description: "Today's walk starts with a short train ride to a very attractive fishing port on the western side of the National Park, the ‘saltiest, roughest and most piratical little place' according to Charles Dickens when he visited the town. The spectacular walk takes you along the coast, skirting the whole headland before rising to the ridge top, cutting into forest and then gently descending through olive trees and palms to the abbey, where you can have lunch and catch the ferry back to Santa Margherita."
         duration: 3.0
-        distance: 7.0
-        elevation: 184
+        distance: 8.0
+        elevation: 537
         meals_included:
           - breakfast
-        photo: self-guided/the-cinque-terre/vernazza-10-a.jpeg
-      -
-        id: mlop5205
-        title: 'The Gulf of the Poets'
-        description: 'Today you walk above the eastern part of the gulf to Portovenere. It’s starts with a big climb up through forest to the ridge, passing an ancient religious sanctuary along the way. From here you slowly descend to Portovenere, an ancient, narrow-laned town that sits astride a spit of land on the very tip of the Gulf of the Poets. Portovenere has a small, sandy beach and a number of rocky coves, excellent for swimming.'
-        duration: 4.0
-        distance: 14.0
-        elevation: 563
-        meals_included:
-          - breakfast
-        photo: self-guided/the-cinque-terre/portovenere-town-1.jpg
-      -
-        id: mlop6avf
-        title: 'Do a lap of an island'
-        description: 'The walk this morning starts with a short boat ride across the narrow waterway that separates Portovenere from a fascinating island, which has a small fishing village, the remains of a monastery from the 11th century, and a very good small restaurant. The walk circumnavigates the island, starting and finishing at the wharf. You return by boat to Portovenere.'
-        duration: 2.5
-        distance: 6.0
-        elevation: 181
-        meals_included:
-          - breakfast
-        photo: self-guided/the-cinque-terre/camogli-5.jpg
       -
         id: mlop8uiy
-        title: 'Transfer to La Spezia'
-        description: "After breakfast, you'll be transferred by private vehicle to La Spezia (30 minutes away) a busy and colourful port, with a number of excellent museums, a picturesque harbour and daily markets. La Spezia has regular rail connections to Rome, Florence and Milan."
+        title: 'Transfer to Levanto'
+        description: 'After breakfast, you will be transferred to Levanto, a 40 minute drive from Santa Margherita, where you can continue on your holiday or begin our Cinque Terre walk.'
         meals_included:
           - breakfast
-        photo: self-guided/the-cinque-terre/siret-jaksic-yats80aqvmm-unsplash.jpg
     type: itinerary
     enabled: true
     section_background: none
     hide_from_subnav: false
   -
     id: I4oWuumPU31wnOL_G34Pw
-    title: 'Cinque Terre Experience'
+    title: 'Santa Margherita Experience'
     tabs:
       -
         id: VPMYlzlYJW_a-h4wvNqkO
@@ -197,8 +163,23 @@ page_builder:
             content:
               -
                 type: text
-                text: "You follow well-marked tracks, and there are some long climbs up stone stairs.\_The trails between Monterosso and Vernazza and Vernazza and Riomaggiore can get busy in summer but the crowds (usually daytrippers) can be avoided by getting early starts.\_The walks can be comfortably done in half a day, which leaves you plenty of time to explore the little villages you'll be staying in.\_Full details on each walk are on the itinerary."
-        image: self-guided/the-cinque-terre/img_1544.jpg
+                text: "You follow well-marked tracks, and there are some long climbs up stone stairs.\_XXXX "
+          -
+            type: paragraph
+          -
+            type: paragraph
+            content:
+              -
+                type: text
+                text: "The walks can be comfortably done in half a day, which leaves you plenty of time to explore XXXX the little villages you'll be staying in."
+          -
+            type: paragraph
+          -
+            type: paragraph
+            content:
+              -
+                type: text
+                text: 'Full details on each walk are on the itinerary.'
         type: walk
         enabled: true
       -
@@ -210,9 +191,7 @@ page_builder:
             content:
               -
                 type: text
-                text: "Hidden Italy uses the best accommodation available.\_On the Cinque Terre this means very comfortable, centrally located, family-run hotels. All rooms have ensuite bathrooms and air-conditioning.\_Please bear in mind that these are essentially small fishing villages and don't have a range of accommodation options."
-        media:
-          - self-guided/the-cinque-terre/terrazza_hotel_villa_argentina.jpg
+                text: "Hidden Italy uses the best accommodation available.\_On the Santa Margherita tour, this means a very comfortable, centrally located, family-run hotel for your entire stay. All rooms have ensuite bathrooms and air-conditioning.\_Please bear in mind that these are essentially small fishing villages and don't have a range of accommodation options."
         type: accommodation
         enabled: true
       -
@@ -267,7 +246,7 @@ page_builder:
             content:
               -
                 type: text
-                text: "A pair of comfortable walking shoes and a mobile phone are the two the most essential items.\_ On the walks, we suggest a loose pair of trousers or shorts, a hiking T-shirt, a hat, walking poles and a waterproof jacket. \_You’ll need to take a good supply of water, some energy food and a small first aid kit. \_Dining is fairly relaxed, so you can leave your ties and tiaras at home, but you are still in Italy: smart casual wear is best."
+                text: "A pair of comfortable walking shoes and a mobile phone are the two most essential items.\_ On the walks, we suggest a loose pair of trousers or shorts, a hiking T-shirt, a hat, walking poles and a waterproof jacket. \_You’ll need to take a good supply of water, some energy food and a small first aid kit. \_Dining is fairly relaxed, so you can leave your ties and tiaras at home, but you are still in Italy: smart casual wear is best."
         type: equipment
         enabled: true
       -
@@ -307,7 +286,7 @@ page_builder:
                 text: 'Travel insurance is very strongly recommended on all of our international & domestic tours'
               -
                 type: text
-                text: '. It is you responsibility to obtain the insurance and your insurance should provide cover against personal accident and sickness, medical expenses, emergency repatriation and personal liability. We also recommend that the policy covers cancellation, curtailment and loss/theft of luggage and personal effects. Hidden Walks Pty Ltd cannot be held responsible where travel insurance has not been obtained or for insufficient cover for any loss(es).'
+                text: '. It is your responsibility to obtain the insurance and your insurance should provide cover against personal accident and sickness, medical expenses, emergency repatriation and personal liability. We also recommend that the policy covers cancellation, curtailment and loss/theft of luggage and personal effects. Hidden Walks Pty Ltd cannot be held responsible where travel insurance has not been obtained or for insufficient cover for any loss(es).'
         type: travel_insurance
         enabled: true
     type: essentials
@@ -326,11 +305,9 @@ page_builder:
     id: e0MVbbIGrAUhO79dXb94n
     heading: 'What our travellers are saying'
     testimonials:
-      - a3519272-9f93-46df-90cf-8c28d7a03683
-      - 67398d4d-4c1a-4103-a4fd-4ec816867e63
-      - 740df3a3-af3b-4b7b-adb2-26e42fe3e024
+      - 23407f92-6a8d-40ff-87ca-9fb6c96ca6a2
     type: testimonials
-    enabled: true
+    enabled: false
     section_background: none
     hide_from_subnav: false
   -
@@ -377,7 +354,7 @@ seasons:
   - summer
   - winter
 headline: '4 days at a seaside resort'
-teaser: "Follow a continuous trail along Italy's most spectacular stretch of coastline!"
+teaser: 'Enjoy some of the most rewarding walking on the Italian Riviera!'
 summary:
   -
     type: paragraph
