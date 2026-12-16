@@ -7,7 +7,7 @@ name: 'Santa Margherita Ligure'
 region: Liguria
 days: 4
 updated_by: 4
-updated_at: 1797402924
+updated_at: 1797403219
 grade: 3
 inclusions:
   - '3 nights accommodation'
@@ -95,7 +95,7 @@ page_builder:
       -
         id: mlooun08
         title: 'Immerse yourself in gorgeous history'
-        summary: 'Visit a beautifully restored 1000 year old abbey tucked in a tiny bay that is only accessible by water or on foot.'
+        summary: 'Visit a picturesque little hamlet in a rocky inlet of a lovely bay, surrounded by wooded hills only accessible by sea.'
         icon: medieval-castle-church.svg
       -
         id: mpkrDehOpEFtkL4YdtWzO
