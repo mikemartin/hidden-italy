@@ -2,12 +2,12 @@
 id: 809df7a1-32f5-4440-a593-e9547e33e12e
 published: false
 blueprint: tour
-title: 'Santa Margherita - Liguria'
-name: 'Santa Margherita'
+title: 'Santa Margherita Ligure - Liguria'
+name: 'Santa Margherita Ligure'
 region: Liguria
 days: 7
 updated_by: 4
-updated_at: 1797398190
+updated_at: 1797398760
 grade: 3
 inclusions:
   - 'Six nights accommodation'
@@ -329,7 +329,7 @@ page_builder:
     hide_from_subnav: true
 simple_likes: 0
 duplicated_from: 65354be1-c899-4486-82f9-2883d090c270
-image: self-guided/the-cinque-terre/vernazza-8-a.jpg
+image: self-guided/linfer3-santa-margherita-2784154_1920.jpg
 gallery:
   - self-guided/the-cinque-terre/levanto-1.jpg
   - self-guided/the-cinque-terre/monterosso-9.jpg
@@ -344,34 +344,26 @@ gallery:
   - self-guided/the-cinque-terre/portovenere-town-1.jpg
   - self-guided/the-cinque-terre/siret-jaksic-yats80aqvmm-unsplash.jpg
 start_location:
-  label: 'Levanto, Liguria, Italy'
-  lat: '44.1699056'
-  lon: '9.6120397'
-  postalCode: '19015'
-  locality: Levanto
+  label: 'Santa Margherita Ligure, Genoa, Liguria, 16038, Italy'
+  lat: '44.3281018'
+  lon: '9.1927075'
+  postalCode: '16038'
+  locality: 'Santa Margherita Ligure'
   adminLevels:
-    1:
-      name: Liguria
-      code: null
-      level: 1
     2:
-      name: 'La Spezia'
+      name: Genoa
       code: null
       level: 2
   country: Italy
 finish_location:
-  label: 'Portovenere, Liguria, Italy'
-  lat: '44.0506605'
-  lon: '9.8344585'
-  postalCode: '19025'
-  locality: Portovenere
+  label: 'Santa Margherita Ligure, Genoa, Liguria, 16038, Italy'
+  lat: '44.3346773'
+  lon: '9.2127172'
+  postalCode: '16038'
+  locality: 'Santa Margherita Ligure'
   adminLevels:
-    1:
-      name: Liguria
-      code: null
-      level: 1
     2:
-      name: 'La Spezia'
+      name: Genoa
       code: null
       level: 2
   country: Italy
@@ -381,7 +373,7 @@ seasons:
   - autumn
   - summer
   - winter
-headline: "7 days along Italy's finest coast"
+headline: '4 days at a seaside resort'
 teaser: "Follow a continuous trail along Italy's most spectacular stretch of coastline!"
 summary:
   -
@@ -389,8 +381,8 @@ summary:
     content:
       -
         type: text
-        text: 'Following an extraordinary trail, this continuous 7-day/ 6-night walking tour (no trains!) takes you the length of the Cinque Terre National Park along Italy’s most spectacular coastline, starting in Levanto and arriving in Portovenere six days later, leaving you plenty of time to explore the charming villages you stay in each day.'
-price: 'A$2,950 pp'
+        text: 'Send 4-days/3 nights in the beautiful Santa Margherita Ligure, a fishing village that became a seaside resort at the turn of the 20th century. It is still one of the most popular resorts of the Riviera. The lovely park of the 16th century Villa Durazzo opens daily in summer. In the church of the Cappuccini is a fine 13th century statue of the Madonna Enthroned.'
+price: 'A$2,100 pp'
 show_from: true
 og_image: liguria-the-cinque-terre-og-1779335291.png
 seo_noindex: inherit
@@ -398,6 +390,5 @@ seo_nofollow: false
 seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
-availability_text: 'Optional extra Santa Margherita/Portofino 4-day/3-night'
 overlay_opacity: 30
 ---
