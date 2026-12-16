@@ -7,10 +7,10 @@ name: 'Santa Margherita Ligure'
 region: Liguria
 days: 4
 updated_by: 4
-updated_at: 1797399216
+updated_at: 1797399732
 grade: 3
 inclusions:
-  - '3nights accommodation'
+  - '3 nights accommodation'
   - 'Daily breakfasts'
   - 'Reading lists, historical and cultural notes'
   - 'The Hidden Italy booklet with maps and detailed walking instructions'
@@ -36,10 +36,6 @@ page_builder:
           -
             type: text
             text: 'Santa Margherita Ligure is a lively and picturesque port at the foot of superb Portofino National Park, a large promontory surrounded by cliffs and small coves, which has some of the most rewarding walking on the Italian Riviera. The slopes of the park are covered with wild thyme, pine and holm oak and offer views over successive headlands from the summit. '
-    images:
-      - self-guided/the-cinque-terre/vernazza-6.jpg
-      - self-guided/the-cinque-terre/manarola-1-a.jpg
-      - self-guided/the-cinque-terre/44.jpg
     hide_from_subnav: false
     column_right:
       -
@@ -76,13 +72,14 @@ page_builder:
           -
             type: text
             text: 'self-guided tour.'
+    title: 'A Picturesque Port'
   -
     id: mloocwbk
     heading: 'Highlights of the Cinque Terre walk'
     activities:
       -
         id: mlooee34
-        title: 'Enjoy a continuous 6-day walk'
+        title: Explore
         summary: 'Enjoy a continuous walk from village to village for the whole six days (no trains to get to and from the walks each day)'
         icon: trekking-trekking.svg
       -
@@ -97,8 +94,8 @@ page_builder:
         icon: nature-lake.svg
       -
         id: mlooun08
-        title: 'Immerse yourself in gorgeous villages'
-        summary: "You will have all the time in the world to immerse yourself in the life of six of Italy's most beautiful villages."
+        title: 'Immerse yourself in gorgeous history'
+        summary: 'Visit a beautifully restored 1000 year old abbey tucked in a tiny bay that is only accessible by water or on foot.'
         icon: nature-beach.svg
       -
         id: mpkrDehOpEFtkL4YdtWzO
@@ -347,6 +344,8 @@ page_builder:
 simple_likes: 0
 duplicated_from: 65354be1-c899-4486-82f9-2883d090c270
 image: self-guided/linfer3-santa-margherita-2784154_1920.jpg
+gallery:
+  - self-guided/linfer3-santa-margherita-2784154_1920.jpg
 start_location:
   label: 'Santa Margherita Ligure, Genoa, Liguria, 16038, Italy'
   lat: '44.3281018'
@@ -385,7 +384,7 @@ summary:
     content:
       -
         type: text
-        text: 'Send 4-days/3 nights in the beautiful Santa Margherita Ligure, a fishing village that became a seaside resort at the turn of the 20th century. It is still one of the most popular resorts of the Riviera. '
+        text: 'Send 4-days/3 nights in the beautiful Santa Margherita Ligure, a fishing village that became a seaside resort at the turn of the 20th century. Situated at the foot of the Portofino Regional Natural Park, it is still one of the most popular resorts of the Riviera. '
 price: 'A$2,100 pp'
 show_from: true
 og_image: liguria-the-cinque-terre-og-1779335291.png
