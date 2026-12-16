@@ -5,21 +5,20 @@ blueprint: tour
 title: 'Santa Margherita Ligure - Liguria'
 name: 'Santa Margherita Ligure'
 region: Liguria
-days: 7
+days: 4
 updated_by: 4
-updated_at: 1797398760
+updated_at: 1797399216
 grade: 3
 inclusions:
-  - 'Six nights accommodation'
+  - '3nights accommodation'
   - 'Daily breakfasts'
   - 'Reading lists, historical and cultural notes'
   - 'The Hidden Italy booklet with maps and detailed walking instructions'
   - 'The Hidden Italy App with GPS to complement the booklet'
-  - 'Daily transfers of baggage between hotels'
   - 'A curated list of restaurants for each town you visit'
-  - 'Drop-off at the end of the tour from Portovenere to La Spezia station (on the Rome/Genoa line)'
   - '24-hour support from our local manager'
   - 'City taxes are not included in the cost of the tour'
+  - 'Transfers to Levanto at the end of the tour'
 locations: northern-italy
 landscapes:
   - coastal
@@ -36,8 +35,7 @@ page_builder:
         content:
           -
             type: text
-            text: "This continuous walk along the Cinque Terre follows stone paths that have linked the villages for centuries, starting in Levanto at the eastern end of the National Park and finishing in glorious Portovenere at the western end of the park. They twist and wind along the rugged coast passing through pine forests and terraced vineyards, with breath-taking views out over the Mediterranean, including the less walked routes from Riomaggiore to Portovenere and around the little island off Portovenere. At the end of the walk, you'll be dropped off at La Spezia railway station (on the Rome/Genoa line)."
-    title: 'Stone paths linking the villages for centuries'
+            text: 'Santa Margherita Ligure is a lively and picturesque port at the foot of superb Portofino National Park, a large promontory surrounded by cliffs and small coves, which has some of the most rewarding walking on the Italian Riviera. The slopes of the park are covered with wild thyme, pine and holm oak and offer views over successive headlands from the summit. '
     images:
       - self-guided/the-cinque-terre/vernazza-6.jpg
       - self-guided/the-cinque-terre/manarola-1-a.jpg
@@ -49,16 +47,35 @@ page_builder:
         content:
           -
             type: text
-            text: 'We recommend you '
+            text: "Santa Margherita is easily accessed by rail or road and is an ideal base from which to explore this fascinating part of the Ligurian coast. You'll stay in an excellent family-run hotel near the waterfront, making it the perfect location for a quick break. "
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: 'Want to make your trip a bit longer? This is a great add-on to our '
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: 'statamic://entry::65354be1-c899-4486-82f9-2883d090c270'
+                  rel: null
+                  target: null
+                  title: null
+              -
+                type: bold
+            text: 'Cinque Terre'
           -
             type: text
             marks:
               -
                 type: bold
-            text: 'extend your tour by 4 days to take in Santa Margherita and Portofino'
+            text: ' '
           -
             type: text
-            text: ", from A$2,000. Santa Margherita Ligure is a lively and picturesque port at the foot of the superb Portofino National Park. A large promontory surrounded by cliffs and small coves, which has some of the most rewarding walking on the Italian Riviera. Santa Margherita is easily accessed by rail or road and is an ideal base from which to explore this fascinating part of the Ligurian coast. You'll stay in an excellent family-run hotel near the waterfront."
+            text: 'self-guided tour.'
   -
     id: mloocwbk
     heading: 'Highlights of the Cinque Terre walk'
@@ -330,19 +347,6 @@ page_builder:
 simple_likes: 0
 duplicated_from: 65354be1-c899-4486-82f9-2883d090c270
 image: self-guided/linfer3-santa-margherita-2784154_1920.jpg
-gallery:
-  - self-guided/the-cinque-terre/levanto-1.jpg
-  - self-guided/the-cinque-terre/monterosso-9.jpg
-  - self-guided/the-cinque-terre/img_4637-a.jpg
-  - self-guided/the-cinque-terre/vernazza-2.jpg
-  - self-guided/the-cinque-terre/vernazza-11.jpg
-  - self-guided/the-cinque-terre/vernazza-10-a.jpeg
-  - self-guided/the-cinque-terre/djedj-cinque-terre-2928723_1920-a.jpg
-  - self-guided/the-cinque-terre/vernazza-6.jpg
-  - self-guided/the-cinque-terre/manarola-1-a.jpg
-  - self-guided/the-cinque-terre/44.jpg
-  - self-guided/the-cinque-terre/portovenere-town-1.jpg
-  - self-guided/the-cinque-terre/siret-jaksic-yats80aqvmm-unsplash.jpg
 start_location:
   label: 'Santa Margherita Ligure, Genoa, Liguria, 16038, Italy'
   lat: '44.3281018'
@@ -381,7 +385,7 @@ summary:
     content:
       -
         type: text
-        text: 'Send 4-days/3 nights in the beautiful Santa Margherita Ligure, a fishing village that became a seaside resort at the turn of the 20th century. It is still one of the most popular resorts of the Riviera. The lovely park of the 16th century Villa Durazzo opens daily in summer. In the church of the Cappuccini is a fine 13th century statue of the Madonna Enthroned.'
+        text: 'Send 4-days/3 nights in the beautiful Santa Margherita Ligure, a fishing village that became a seaside resort at the turn of the 20th century. It is still one of the most popular resorts of the Riviera. '
 price: 'A$2,100 pp'
 show_from: true
 og_image: liguria-the-cinque-terre-og-1779335291.png
