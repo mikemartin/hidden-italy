@@ -6,7 +6,7 @@ name: 'Sicily: Egadi Islands'
 region: Sicily
 days: 7
 updated_by: 4
-updated_at: 1797365876
+updated_at: 1797412859
 grade: 3
 inclusions:
   - 'Private transfer from Palermo to Trapani on Day 1'
@@ -43,7 +43,29 @@ page_builder:
         content:
           -
             type: text
-            text: "Starting with a private transfer from Palermo, this tour takes you to the Egadi islands off the western tip of Sicily.\_You’ll spend the next four days island hopping, exploring this fascinating and beautiful archipelago.\_From here you’ll be taken to Sicily’s first national park for the last two nights, a spectacular piece of coastline stretching along the Castellamare Gulf, which you’ll walk on the last day."
+            text: "Starting with a private transfer from Palermo, this tour takes you to the Egadi Islands off the western tip of Sicily.\_You’ll spend the next four days island hopping, exploring this fascinating and beautiful archipelago.\_From here you’ll be taken to Sicily’s first national park for the last two nights, a spectacular piece of coastline stretching along the Castellammare Gulf, which you’ll walk on the last day."
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "Explore the wonders of Sicily with our\_"
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: null
+                  rel: null
+                  target: _blank
+                  title: null
+              -
+                type: bold
+            text: "Mt. Etna and Taormina\_"
+          -
+            type: text
+            text: 'tour, the perfect way to discover more!'
     title: 'A place of dramatic beauty'
     images:
       - self-guided/sicily-2-the-egadi-islands/favignana-6.jpg
