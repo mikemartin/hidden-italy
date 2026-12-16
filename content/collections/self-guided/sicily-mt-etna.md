@@ -5,8 +5,8 @@ title: 'Sicily: Mt Etna and Taormina - Sicily'
 name: 'Sicily: Mt Etna and Taormina'
 region: Sicily
 days: 8
-updated_by: 2
-updated_at: 1796865951
+updated_by: 4
+updated_at: 1797412742
 grade: 4
 inclusions:
   - 'Private transfers to and from Catania at the beginning and end of the tour'
@@ -44,6 +44,34 @@ page_builder:
           -
             type: text
             text: "Your tour starts with a private transfer from Catania to Montalbano Elicona, where you spend the first night.\_You then walk for five days, following mountain paths and droving trails that have connected the villages and towns for centuries, and staying in charming, family-run accommodation.\_On Day 4, you will have the opportunity to walk the slopes of Mt Etna, with a high or low option, and the possibility of hiring a local guide.\_The tour finishes with two nights in a 4-star hotel in Castelmola, a pretty town overlooking Taormina. We have included a free day so you can just relax at the end of the hike or take the hotel’s shuttle down to explore Taormina and the Ionian coast."
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "Discover more of what Sicily has to offer with our\_"
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: null
+                  rel: null
+                  target: _blank
+                  title: null
+              -
+                type: bold
+            text: 'Sicily: Egadi Islands'
+          -
+            type: text
+            marks:
+              -
+                type: bold
+            text: "\_"
+          -
+            type: text
+            text: 'tour, the perfect way to explore!'
     title: 'Forests, Mt Etna, Taormina and the Ionian Sea'
     images:
       - self-guided/img_4834.jpeg
