@@ -2,15 +2,15 @@
 id: 49988b0f-ed23-4685-9fde-428666d7a398
 published: false
 blueprint: page
-title: 'Have a night on us!'
+title: 'Free Pre or Post Tour Night'
 header_variant: large
 page_builder:
   -
     id: AlnE_xc7Bkb-kv3EUIcnV
-    heading: 'Exclusive offer for Country Style Retreat readers.'
-    image: basilicata-2.jpg
+    heading: 'Country Style Retreat readers receive a free night'
+    image: denis-zak-wmuyeacdkx4-unsplash.jpg
     image_position: right
-    image_aspect: tall
+    image_aspect: square
     section_background: none
     type: image_and_text
     enabled: true
@@ -20,13 +20,16 @@ page_builder:
         content:
           -
             type: text
-            text: 'We’re delighted to welcome readers of Country Style Retreat to the Hidden Italy Family. '
-      -
-        type: paragraph
-        content:
+            text: 'This special offer is available exclusively to Country Style Retreat readers on all new bookings made by '
           -
             type: text
-            text: 'This special offer is available exclusively to Country Style Retreat readers on all new bookings made by 31 March 2027.'
+            marks:
+              -
+                type: bold
+            text: '30 April 2027'
+          -
+            type: text
+            text: .
       -
         type: paragraph
         content:
@@ -41,19 +44,28 @@ page_builder:
         content:
           -
             type: text
-            text: 'Choose your Guided or Self-Guided tour package.'
+            text: 'Choose your Self-Guided tour package.'
       -
         type: paragraph
         content:
           -
             type: text
-            text: 'Quote promotional code NEW27 at the time of booking.'
+            text: 'Quote promotional code '
+          -
+            type: text
+            marks:
+              -
+                type: bold
+            text: 'PREPOST27 '
+          -
+            type: text
+            text: 'at the time of booking.'
       -
         type: paragraph
         content:
           -
             type: text
-            text: 'Enjoy 5% off your package cost.'
+            text: 'Enjoy one free night of pre- or post-tour accommodation (subject to availability at the tour’s start or end hotel).'
       -
         type: paragraph
         content:
@@ -63,13 +75,13 @@ page_builder:
               -
                 type: link
                 attrs:
-                  href: 'statamic://entry::home'
+                  href: 'statamic://entry::fff5d1d0-e05d-4088-9a54-1f2e7f630c28'
                   rel: null
                   target: null
                   title: null
               -
                 type: bold
-            text: 'Discover our tours today!'
+            text: 'Discover our Self-Guided tours today!'
   -
     id: Ys3bA1m99Fd9tDRU5MaSo
     questions:
@@ -88,7 +100,7 @@ page_builder:
                     content:
                       -
                         type: text
-                        text: 'Receive 5% off the cost of our Guided or Self-Guided tour package for any new Country Style Retreat Reader.'
+                        text: 'Receive one complimentary night of accommodation immediately before or after any new Self-Guided tour package booked by a Country Style Retreat reader.'
               -
                 type: listItem
                 content:
@@ -97,16 +109,7 @@ page_builder:
                     content:
                       -
                         type: text
-                        text: 'Promotional code '
-                      -
-                        type: text
-                        marks:
-                          -
-                            type: bold
-                        text: NEW27
-                      -
-                        type: text
-                        text: "\_must be quoted at the time of booking."
+                        text: 'Promotional code PREPOST27 must be quoted at the time of booking.'
               -
                 type: listItem
                 content:
@@ -115,7 +118,25 @@ page_builder:
                     content:
                       -
                         type: text
-                        text: 'Offer is valid for all new bookings until 31 Mar 2027.'
+                        text: 'Offer is valid for all new Self-Guided tour bookings until 30 April 2027.'
+              -
+                type: listItem
+                content:
+                  -
+                    type: paragraph
+                    content:
+                      -
+                        type: text
+                        text: 'The free night is provided at the hotel used on the first or last night of the tour itinerary (or a comparable property arranged by Hidden Italy).'
+              -
+                type: listItem
+                content:
+                  -
+                    type: paragraph
+                    content:
+                      -
+                        type: text
+                        text: 'Subject to availability at the time of booking.'
               -
                 type: listItem
                 content:
@@ -151,6 +172,15 @@ page_builder:
                     content:
                       -
                         type: text
+                        text: 'Guided tours are excluded from this offer.'
+              -
+                type: listItem
+                content:
+                  -
+                    type: paragraph
+                    content:
+                      -
+                        type: text
                         text: "General Terms and Conditions apply. These Special Offer Terms prevail in the event of any inconsistency.\t"
     show_common_questions: false
     section_background: light
@@ -165,9 +195,9 @@ sitemap_change_frequency: weekly
 sitemap_priority: 0.5
 card_image: guided/trieste-and-friuli/2.7-a.jpg
 updated_by: 4
-updated_at: 1797547442
-headline: 'Free Pre or Post Tour Night'
-description: 'As a Country Style reader, enjoy one complimentary night of accommodation immediately before or after your Hidden Italy Self-Guided tour package.'
+updated_at: 1797548116
+headline: 'Have a night on us!'
+description: 'Enjoy one complimentary night of accommodation immediately before or after your Hidden Italy Self-Guided tour package.'
 og_image: exclusive-offer-og-1796870734.png
 duplicated_from: 885a3ccc-6e90-4d8d-8a60-76da938293f7
 seo_description: 'Country Style Retreat readers, enjoy 5% off any Guided or Self-Guided tour package with Hidden Italy.'
