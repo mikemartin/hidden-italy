@@ -4,7 +4,7 @@ blueprint: home
 title: Home
 template: home
 updated_by: 4
-updated_at: 1796077095
+updated_at: 1797640887
 seo_noindex: inherit
 seo_nofollow: false
 seo_canonical_type: entry
@@ -115,7 +115,7 @@ page_builder:
     id: home_shop
     type: cards
     enabled: true
-    heading: 'Special Offers'
+    heading: 'Shop Hidden Italy'
     cards:
       -
         id: 8weerAwVYSf2Ih6Ck2vTl
@@ -133,7 +133,7 @@ page_builder:
             enabled: true
             label: 'Learn More'
         type: card
-        enabled: true
+        enabled: false
       -
         id: home_shop_gift50
         type: card
@@ -203,6 +203,24 @@ page_builder:
             enabled: true
         type: card
         enabled: false
+      -
+        id: nFdVXWeceLLuPwT0hEuZX
+        image: shop/trails-to-freedom.jpg
+        heading: 'Trails to Freedom'
+        text: 'The True Story of the Medieval Trails Used by Anzac POWs to Escape Italy in 1943–1944'
+        button:
+          -
+            id: DGlToV1-RBw-Lkum8fd-o
+            link_type: url
+            url: 'https://hiddenitaly.myshopify.com/products/trails-to-freedom?variant=52010565534016'
+            button_type: inline
+            target_blank: false
+            attr_title: 'Buy Now'
+            type: button
+            enabled: true
+            label: 'Buy Now'
+        type: card
+        enabled: true
     section_background: none
 seo_title: 'Hidden Italy | Walking Italy since 1993'
 seo_description: "For over 30 years, we've helped inquisitive travellers explore Italy on guided and self-guided walking tours. You'll experience the country at your own pace, with meaningful encounters, local flavour, and the comfort of knowing everything is taken care of."

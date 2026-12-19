@@ -1,5 +1,6 @@
 ---
 id: 85e803cb-fc81-4eea-b0af-b61fd3a9d6c4
+published: false
 blueprint: page
 title: 'Book a tour. Get a gift card.'
 header_variant: large
@@ -158,7 +159,7 @@ sitemap_change_frequency: weekly
 sitemap_priority: 0.5
 card_image: offers/newsletter-offer.png
 updated_by: 4
-updated_at: 1795131578
+updated_at: 1797640600
 headline: 'GEAR UP ON US!'
 description: 'Receive an A$250 per person outdoor adventure store gift card.'
 og_image: special-offer-og-1788230053.png
