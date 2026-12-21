@@ -7,7 +7,7 @@ name: 'Santa Margherita Ligure'
 region: Liguria
 days: 4
 updated_by: 2
-updated_at: 1797825160
+updated_at: 1797825760
 grade: 2
 inclusions:
   - '3 nights accommodation'
@@ -141,10 +141,14 @@ page_builder:
           - breakfast
       -
         id: mlop8uiy
-        title: 'Transfer to Levanto'
-        description: 'After breakfast, you will be transferred to Levanto, a 40 minute drive from Santa Margherita, where you can continue on your holiday or begin our Cinque Terre walk.'
+        title: 'Depart Sant Margherita'
+        description: 'Santa Margherita is well connected by regular trains to Genoa, Milan, Florence and Rome.  Please note, if you are doing the Hidden Italy Cinque Terre walk, after breakfast, you will be transferred to Levanto, a 40 minute drive away, ready to start the next leg of your adventure.'
         meals_included:
           - breakfast
+      -
+        id: zw3E7k-xCJYQS4FEetTBI
+        title: 'Arrive in Santa Margherita Ligure'
+        description: "Arrive in Santa Margherita, one of Liguria's most charming towns.  The town is easily accessible by train on the Genoa/La Spezia railway line.  After you check into your hotel, go for a walk along the waterfront, do a little shopping, then have an aperitivo and an early dinner to be ready for tomorrow's walk!"
     type: itinerary
     enabled: true
     section_background: none
