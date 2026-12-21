@@ -7,7 +7,7 @@ name: 'Santa Margherita Ligure'
 region: Liguria
 days: 4
 updated_by: 2
-updated_at: 1797826891
+updated_at: 1797830576
 grade: 2
 inclusions:
   - '3 nights accommodation'
@@ -354,5 +354,5 @@ seo_nofollow: false
 seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
-overlay_opacity: 30
+overlay_opacity: 20
 ---
