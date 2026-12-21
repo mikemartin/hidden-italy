@@ -7,7 +7,7 @@ name: 'Santa Margherita Ligure'
 region: Liguria
 days: 4
 updated_by: 2
-updated_at: 1797832131
+updated_at: 1797832612
 grade: 2
 inclusions:
   - '3 nights accommodation'
@@ -73,6 +73,10 @@ page_builder:
             type: text
             text: 'self-guided tour.'
     title: 'A Picturesque Port'
+    images:
+      - self-guided/primaselezione-portofino-7504460-v2.jpg
+      - self-guided/engin_akyurt-pasta-4356793.jpg
+      - self-guided/pexels-ahmetyuksek-37965988.jpg
   -
     id: mloocwbk
     heading: 'Highlights of the Santa Margherita walk'
@@ -170,6 +174,7 @@ page_builder:
                 text: "The Portofino headland is part of the Parco Naturale Regionale di Portofino and it is one of the most rewarding areas for walking on the whole Ligurian coast, its highest point is Monte di Portofino, 612 metres.  It is encircled by cliffs and small coves and a scattering of gorgeous villages, including Camogli and Portofino itself.  Well-marked trails cross slopes of wild thyme, pine and holm oak forests, with extraordinary views up and down the coast.  There are some long climbs up stone stairs but they are amply reward by the panoramas on the top.  The walks proposed on this tour can be comfortably done in half a day, which leaves you plenty of time to explore the little villages you'll be staying in.  Full details on each walk are on the itinerary."
         type: walk
         enabled: true
+        image: self-guided/pexels-ahmetyuksek-37965988.jpg
       -
         id: uhLUaATLOCO40xXP-F75V
         title: 'Boutique accommodation'
@@ -182,6 +187,8 @@ page_builder:
                 text: "Hidden Italy always uses the best accommodation available.\_On the Santa Margherita tour, this means a very comfortable, centrally located, family-run, 4-star hotel for your entire stay. All rooms have en suite bathrooms and air-conditioning and you have easy access to the waterfront and the shops, cafes and restaurants of this buzzy town."
         type: accommodation
         enabled: true
+        media:
+          - self-guided/laurin.png
       -
         id: '-1bLf_gGa2RXKSAioqeIB'
         title: 'Authentic food'
