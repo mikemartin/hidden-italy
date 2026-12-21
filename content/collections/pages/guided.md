@@ -4,19 +4,21 @@ blueprint: tour_type
 title: 'Guided Tours'
 template: tours/index
 headline: 'Guided Tours'
-description: 'Our guided walking tours to Basilicata and Puglia are a gentle and unique way to discover a side of this fascinating country that most people only read about.'
+description: 'Our guided walking tours from Basilicata to Puglia offer a gentle and unique way to discover a side of this fascinating country that most people only read about.'
 tour_collections: guided
 card_image: guided/sardinia-in-the-spring/img_5939.jpg
 header_variant: standard
 page_builder:
-  - id: guided_faqs
+  -
+    id: guided_faqs
     type: faqs
     enabled: true
     show_common_questions: true
     tour_type: guided
     heading: 'Frequently asked questions'
     section_background: none
-  - id: guided_walking_benefits
+  -
+    id: guided_walking_benefits
     type: walking_benefits
     enabled: true
     tour_type: guided
@@ -28,6 +30,6 @@ seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
 updated_by: 4
-updated_at: 1786681971
+updated_at: 1797884135
 og_image: guided-tours-og-1779331719.png
 ---
