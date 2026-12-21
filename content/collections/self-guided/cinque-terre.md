@@ -6,7 +6,7 @@ name: 'Cinque Terre'
 region: Liguria
 days: 7
 updated_by: 3
-updated_at: 1797895562
+updated_at: 1797896049
 grade: 3
 inclusions:
   - 'Six nights accommodation'
@@ -35,7 +35,19 @@ page_builder:
         content:
           -
             type: text
-            text: 'This continuous walk along the Cinque Terre follows stone paths that have linked the villages for centuries, starting in Levanto at the eastern end of the National Park and finishing in glorious Portovenere at the western end of the park. '
+            text: "The Cinque Terre are five small villages clinging to the cliffs where the Apennine Mountains tumble into the Mediterranean on the Riviera Levante — the Riviera of the Rising Sun — east of Genoa. It took centuries of patient, backbreaking work to turn this rugged coastline into the extraordinary place it is today. In 1992, the stretch from Levanto in the west to the tiny island of Tinetto off Portovenere in the east was declared a national park.\_"
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: 'While the drama of the sea dominates today, the villages themselves grew out of far older sanctuaries and settlements tucked into the mountains above. People have lived in this hinterland since prehistoric times. '
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: 'This continuous walk along the Cinque Terre follows stone paths that have linked the villages for centuries, starting in Levanto at the eastern end of the National Park and finishing in glorious Portovenere at the western end of the park.'
     title: 'Stone paths linking the villages for centuries'
     images:
       - self-guided/the-cinque-terre/vernazza-6.jpg
@@ -48,7 +60,13 @@ page_builder:
         content:
           -
             type: text
-            text: "They twist and wind along the rugged coast passing through pine forests and terraced vineyards, with breath-taking views out over the Mediterranean, including the less walked routes from Riomaggiore to Portovenere and around the little island off Portovenere. At the end of the walk, you'll be dropped off at La Spezia railway station (on the Rome/Genoa line)."
+            text: ' They twist and wind along the rugged coast passing through pine forests and terraced vineyards, with breath-taking views out over the Mediterranean, including the less walked routes from Riomaggiore to Portovenere and around the little island off Portovenere. '
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "At the end of the walk, you'll be dropped off at La Spezia railway station (on the Rome/Genoa line). "
   -
     id: mloocwbk
     heading: 'Highlights of the Cinque Terre walk'
