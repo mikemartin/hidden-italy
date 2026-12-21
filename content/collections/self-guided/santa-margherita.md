@@ -6,8 +6,8 @@ title: 'Santa Margherita Ligure - Liguria'
 name: 'Santa Margherita Ligure'
 region: Liguria
 days: 4
-updated_by: 4
-updated_at: 1797412358
+updated_by: 2
+updated_at: 1797825160
 grade: 2
 inclusions:
   - '3 nights accommodation'
@@ -80,7 +80,7 @@ page_builder:
       -
         id: mlooee34
         title: Explore
-        summary: XXXX
+        summary: "Explore walking trails through Italy's most beautiful national park: pine forests, rocky coves and beguiling villages."
         icon: trekking-trekking.svg
       -
         id: mloog7vk
@@ -105,7 +105,7 @@ page_builder:
       -
         id: mmbinilb
         title: 'Pull on your boots, we’ll handle the rest'
-        summary: 'Enjoy yourself as everything has been looked after, private transfers, daily bag moves, maps, our app and 24-hour local support.'
+        summary: 'Relax and enjoy yourself as everything is looked after: excellent accommodation, maps, our app and 24-hour local support'
         icon: culture-champagne.svg
     type: highlights
     enabled: true
@@ -361,7 +361,7 @@ summary:
     content:
       -
         type: text
-        text: 'Spend 4-days/3 nights in the beautiful Santa Margherita Ligure, a fishing village that became a seaside resort at the turn of the 20th century. Situated at the foot of the Portofino Regional Natural Park, it is still one of the most popular resorts of the Riviera. '
+        text: "Spend 4-days/3 nights in beautiful Santa Margherita Ligure, a charming fishing village that became a seaside resort at the turn of the 20th century. With its spectacular location at the foot of the Portofino Regional Natural Park, 'Santa' remains one of the most popular resorts of the Riviera, and for very good reason!"
 price: 'A$2,100 pp'
 show_from: true
 og_image: liguria-the-cinque-terre-og-1779335291.png
