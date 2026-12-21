@@ -7,7 +7,7 @@ name: 'Santa Margherita Ligure'
 region: Liguria
 days: 4
 updated_by: 2
-updated_at: 1797825760
+updated_at: 1797826891
 grade: 2
 inclusions:
   - '3 nights accommodation'
@@ -120,7 +120,7 @@ page_builder:
       -
         id: mlooymbz
         title: 'Arrive in Santa Margherita'
-        description: "Arrive in Santa Margherita, easily accessed by rail or road, an ideal base from which to explore this fascinating part of the Ligurian coast. You'll stay in an excellent family-run hotel near the waterfront."
+        description: "Arrive in Santa Margherita, one of Liguria's most charming towns. which is easily accessed by rail or road, an ideal base from which to explore this fascinating part of the coast. You'll stay in an excellent 4-star family-run hotel near the waterfront.  After checking into your hotel, go for a walk along the waterfront, do a little shopping, have an aperitivo and then an early dinner, ready for tomorrow's walk!"
       -
         id: mloozlek
         title: 'Walk a beautiful ancient trail'
@@ -145,10 +145,6 @@ page_builder:
         description: 'Santa Margherita is well connected by regular trains to Genoa, Milan, Florence and Rome.  Please note, if you are doing the Hidden Italy Cinque Terre walk, after breakfast, you will be transferred to Levanto, a 40 minute drive away, ready to start the next leg of your adventure.'
         meals_included:
           - breakfast
-      -
-        id: zw3E7k-xCJYQS4FEetTBI
-        title: 'Arrive in Santa Margherita Ligure'
-        description: "Arrive in Santa Margherita, one of Liguria's most charming towns.  The town is easily accessible by train on the Genoa/La Spezia railway line.  After you check into your hotel, go for a walk along the waterfront, do a little shopping, then have an aperitivo and an early dinner to be ready for tomorrow's walk!"
     type: itinerary
     enabled: true
     section_background: none
@@ -167,23 +163,7 @@ page_builder:
             content:
               -
                 type: text
-                text: "You follow well-marked tracks, and there are some long climbs up stone stairs.\_XXXX "
-          -
-            type: paragraph
-          -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: "The walks can be comfortably done in half a day, which leaves you plenty of time to explore XXXX the little villages you'll be staying in."
-          -
-            type: paragraph
-          -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: 'Full details on each walk are on the itinerary.'
+                text: "The Portofino headland is part of the Parco Naturale Regionale di Portofino and it is one of the most rewarding areas for walking on the whole Ligurian coast, its highest point is Monte di Portofino, 612 metres.  It is encircled by cliffs and small coves and a scattering of gorgeous villages, including Camogli and Portofino itself.  Well-marked trails cross slopes of wild thyme, pine and holm oak forests, with extraordinary views up and down the coast.  There are some long climbs up stone stairs but they are amply reward by the panoramas on the top.  The walks proposed on this tour can be comfortably done in half a day, which leaves you plenty of time to explore the little villages you'll be staying in.  Full details on each walk are on the itinerary."
         type: walk
         enabled: true
       -
@@ -195,7 +175,7 @@ page_builder:
             content:
               -
                 type: text
-                text: "Hidden Italy uses the best accommodation available.\_On the Santa Margherita tour, this means a very comfortable, centrally located, family-run hotel for your entire stay. All rooms have ensuite bathrooms and air-conditioning.\_Please bear in mind that these are essentially small fishing villages and don't have a range of accommodation options."
+                text: "Hidden Italy always uses the best accommodation available.\_On the Santa Margherita tour, this means a very comfortable, centrally located, family-run, 4-star hotel for your entire stay. All rooms have en suite bathrooms and air-conditioning and you have easy access to the waterfront and the shops, cafes and restaurants of this buzzy town."
         type: accommodation
         enabled: true
       -
