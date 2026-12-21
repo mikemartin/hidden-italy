@@ -1,7 +1,7 @@
 ---
 id: 885a3ccc-6e90-4d8d-8a60-76da938293f7
 blueprint: page
-title: 'Exclusive Offer'
+title: 'Country Style Exclusive - 5% Off Offer'
 header_variant: large
 page_builder:
   -
@@ -164,10 +164,9 @@ sitemap_change_frequency: weekly
 sitemap_priority: 0.5
 card_image: guided/trieste-and-friuli/2.7-a.jpg
 updated_by: 4
-updated_at: 1797547253
+updated_at: 1797892531
 headline: 'Country Style Retreat Offer'
 description: 'As a reader of Country Style Retreat, enjoy 5% off any Guided or Self-Guided tour package with Hidden Italy.'
-og_image: exclusive-offer-og-1796870734.png
 duplicated_from: 85e803cb-fc81-4eea-b0af-b61fd3a9d6c4
 seo_description: 'Country Style Retreat readers, enjoy 5% off any Guided or Self-Guided tour package with Hidden Italy.'
 og_description: 'Country Style Retreat readers, enjoy 5% off any Guided or Self-Guided tour package with Hidden Italy.'

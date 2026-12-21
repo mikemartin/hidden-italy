@@ -2,7 +2,7 @@
 id: 49988b0f-ed23-4685-9fde-428666d7a398
 published: false
 blueprint: page
-title: 'Free Pre or Post Tour Night'
+title: 'Country Style Exclusive - Free Pre/Post Night'
 header_variant: large
 page_builder:
   -
@@ -195,10 +195,10 @@ sitemap_change_frequency: weekly
 sitemap_priority: 0.5
 card_image: guided/trieste-and-friuli/2.7-a.jpg
 updated_by: 4
-updated_at: 1797548116
+updated_at: 1797892496
 headline: 'Have a night on us!'
 description: 'Enjoy one complimentary night of accommodation immediately before or after your Hidden Italy Self-Guided tour package.'
-og_image: exclusive-offer-og-1796870734.png
+og_image: free-pre-or-post-tour-night-og-1797892349.png
 duplicated_from: 885a3ccc-6e90-4d8d-8a60-76da938293f7
 seo_description: 'Country Style Retreat readers, enjoy 5% off any Guided or Self-Guided tour package with Hidden Italy.'
 og_description: 'Country Style Retreat readers, enjoy 5% off any Guided or Self-Guided tour package with Hidden Italy.'
