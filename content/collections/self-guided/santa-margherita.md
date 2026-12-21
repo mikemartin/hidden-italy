@@ -7,7 +7,7 @@ name: 'Santa Margherita Ligure'
 region: Liguria
 days: 4
 updated_by: 2
-updated_at: 1797832612
+updated_at: 1797833145
 grade: 2
 inclusions:
   - '3 nights accommodation'
@@ -188,7 +188,7 @@ page_builder:
         type: accommodation
         enabled: true
         media:
-          - self-guided/laurin.png
+          - self-guided/hotel-laurin-camere-4-ohdm1ahjdriqjy0jk35vozmszoketwbsia9941o10e.jpg
       -
         id: '-1bLf_gGa2RXKSAioqeIB'
         title: 'Authentic food'
@@ -209,7 +209,7 @@ page_builder:
                     type: italic
                 text: "Generous breakfasts are included each day.\_Hidden Italy will provide you with a curated list of a range three to four restaurants for each town/village you visit.\_You will be able to make reservations where applicable directly through the Hidden Italy App."
         media:
-          - self-guided/the-cinque-terre/siret-jaksic-yats80aqvmm-unsplash.jpg
+          - self-guided/pexels-patrick-kiekebos-844720-38668012-v2.jpg
         type: food
         enabled: true
     type: experience
