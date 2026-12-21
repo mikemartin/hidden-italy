@@ -7,7 +7,7 @@ name: 'Santa Margherita Ligure'
 region: Liguria
 days: 4
 updated_by: 2
-updated_at: 1797830576
+updated_at: 1797832131
 grade: 2
 inclusions:
   - '3 nights accommodation'
@@ -78,25 +78,25 @@ page_builder:
     heading: 'Highlights of the Santa Margherita walk'
     activities:
       -
+        id: mlooou12
+        title: 'Walk through stunning scenery'
+        summary: 'The ancient walking trails take you through the most stunning scenery in Italy: mountains on the left, sea on the right!'
+        icon: nature-lake.svg
+      -
         id: mlooee34
-        title: Explore
-        summary: "Explore walking trails through Italy's most beautiful national park: pine forests, rocky coves and beguiling villages."
-        icon: trekking-trekking.svg
+        title: 'Excellent accommodation'
+        summary: 'Stay in an excellent 4-star hotel in the  vibrant town, with access to the waterfront, restaurants, cafes and shops.'
+        icon: ski-alpine-hotel.svg
       -
         id: mloog7vk
         title: 'Savour the famous food and wines'
         summary: 'Ligurian cuisine is the delicious result of fresh produce from gardens and sea being combined with generations of skill.'
         icon: gastronomy-spaghetti.svg
       -
-        id: mlooou12
-        title: 'Walk through stunning scenery'
-        summary: 'The ancient walking trails take you through the most stunning scenery in Italy: mountains on the left, sea on the right!'
-        icon: nature-lake.svg
-      -
         id: mlooun08
         title: 'Immerse yourself in gorgeous history'
         summary: 'Visit a picturesque little hamlet in a rocky inlet of a lovely bay, surrounded by wooded hills only accessible by sea.'
-        icon: medieval-castle-church.svg
+        icon: nature-beach.svg
       -
         id: mpkrDehOpEFtkL4YdtWzO
         title: 'Go for a swim'
@@ -121,6 +121,7 @@ page_builder:
         id: mlooymbz
         title: 'Arrive in Santa Margherita'
         description: "Arrive in Santa Margherita, one of Liguria's most charming towns. which is easily accessed by rail or road, an ideal base from which to explore this fascinating part of the coast. You'll stay in an excellent 4-star family-run hotel near the waterfront.  After checking into your hotel, go for a walk along the waterfront, do a little shopping, have an aperitivo and then an early dinner, ready for tomorrow's walk!"
+        photo: self-guided/primaselezione-portofino-7504460-v2.jpg
       -
         id: mloozlek
         title: 'Walk a beautiful ancient trail'
@@ -130,6 +131,7 @@ page_builder:
         elevation: 463
         meals_included:
           - breakfast
+        photo: self-guided/pixamio-monastery-5919157.jpg
       -
         id: mlop159i
         title: 'Spectacular Coastal Walking'
@@ -139,12 +141,14 @@ page_builder:
         elevation: 537
         meals_included:
           - breakfast
+        photo: self-guided/kristine-zale-macro-viewpoint-ezt6quswobq-unsplash.jpg
       -
         id: mlop8uiy
         title: 'Depart Sant Margherita'
         description: 'Santa Margherita is well connected by regular trains to Genoa, Milan, Florence and Rome.  Please note, if you are doing the Hidden Italy Cinque Terre walk, after breakfast, you will be transferred to Levanto, a 40 minute drive away, ready to start the next leg of your adventure.'
         meals_included:
           - breakfast
+        photo: self-guided/erinsummer-colorful-5275310.jpg
     type: itinerary
     enabled: true
     section_background: none
@@ -306,7 +310,18 @@ simple_likes: 0
 duplicated_from: 65354be1-c899-4486-82f9-2883d090c270
 image: self-guided/linfer3-santa-margherita-2784154_1920.jpg
 gallery:
+  - self-guided/primaselezione-portofino-7504460-v2.jpg
+  - self-guided/andreamerten-hill-5154312.jpg
+  - self-guided/erinsummer-colorful-5275310.jpg
+  - self-guided/pexels-ahmetyuksek-37965988.jpg
+  - self-guided/engin_akyurt-pasta-4356793.jpg
+  - self-guided/ludoubu-sea-4313881.jpg
+  - self-guided/kristine-zale-macro-viewpoint-ezt6quswobq-unsplash.jpg
+  - self-guided/pexels-enes-erdemli-649062305-39480916.jpg
+  - self-guided/moira-nazzari-cbtepzflvtu-unsplash(1).jpg
   - self-guided/linfer3-santa-margherita-2784154_1920.jpg
+  - self-guided/pixamio-monastery-5919157.jpg
+  - self-guided/pexels-myersmc16-31413864.jpg
 start_location:
   label: 'Santa Margherita Ligure, Genoa, Liguria, 16038, Italy'
   lat: '44.3281018'
@@ -337,7 +352,7 @@ seasons:
   - autumn
   - summer
   - winter
-headline: '4 days in a seaside village'
+headline: "4 days on Italy's chicest coast"
 teaser: 'Enjoy some of the most rewarding walking on the Italian Riviera!'
 summary:
   -
@@ -345,7 +360,7 @@ summary:
     content:
       -
         type: text
-        text: "Spend 4-days/3 nights in beautiful Santa Margherita Ligure, a charming fishing village that became a seaside resort at the turn of the 20th century. With its spectacular location at the foot of the Portofino Regional Natural Park, 'Santa' remains one of the most popular resorts of the Riviera, and for very good reason!"
+        text: "Spend 4-days/3 nights staying in a 4-star hotel in beautiful Santa Margherita Ligure, a charming fishing village that became a seaside resort at the turn of the 20th century. With its spectacular location at the foot of the Portofino Regional Natural Park, 'Santa' remains one of the most popular resorts of the Riviera, and for very good reason!"
 price: 'A$2,100 pp'
 show_from: true
 og_image: liguria-the-cinque-terre-og-1779335291.png
