@@ -1,13 +1,12 @@
 ---
 id: 809df7a1-32f5-4440-a593-e9547e33e12e
-published: false
 blueprint: tour
 title: 'Santa Margherita Ligure - Liguria'
 name: 'Santa Margherita Ligure'
 region: Liguria
 days: 4
-updated_by: 2
-updated_at: 1797833145
+updated_by: 4
+updated_at: 1797890287
 grade: 2
 inclusions:
   - '3 nights accommodation'
