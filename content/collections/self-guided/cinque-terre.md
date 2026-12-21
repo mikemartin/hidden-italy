@@ -5,8 +5,8 @@ title: 'Cinque Terre - Liguria'
 name: 'Cinque Terre'
 region: Liguria
 days: 7
-updated_by: 4
-updated_at: 1796700127
+updated_by: 3
+updated_at: 1797895562
 grade: 3
 inclusions:
   - 'Six nights accommodation'
@@ -35,7 +35,7 @@ page_builder:
         content:
           -
             type: text
-            text: "This continuous walk along the Cinque Terre follows stone paths that have linked the villages for centuries, starting in Levanto at the eastern end of the National Park and finishing in glorious Portovenere at the western end of the park. They twist and wind along the rugged coast passing through pine forests and terraced vineyards, with breath-taking views out over the Mediterranean, including the less walked routes from Riomaggiore to Portovenere and around the little island off Portovenere. At the end of the walk, you'll be dropped off at La Spezia railway station (on the Rome/Genoa line)."
+            text: 'This continuous walk along the Cinque Terre follows stone paths that have linked the villages for centuries, starting in Levanto at the eastern end of the National Park and finishing in glorious Portovenere at the western end of the park. '
     title: 'Stone paths linking the villages for centuries'
     images:
       - self-guided/the-cinque-terre/vernazza-6.jpg
@@ -48,16 +48,7 @@ page_builder:
         content:
           -
             type: text
-            text: 'We recommend you '
-          -
-            type: text
-            marks:
-              -
-                type: bold
-            text: 'extend your tour by 4 days to take in Santa Margherita and Portofino'
-          -
-            type: text
-            text: ", from A$2,000. Santa Margherita Ligure is a lively and picturesque port at the foot of the superb Portofino National Park. A large promontory surrounded by cliffs and small coves, which has some of the most rewarding walking on the Italian Riviera. Santa Margherita is easily accessed by rail or road and is an ideal base from which to explore this fascinating part of the Ligurian coast. You'll stay in an excellent family-run hotel near the waterfront."
+            text: "They twist and wind along the rugged coast passing through pine forests and terraced vineyards, with breath-taking views out over the Mediterranean, including the less walked routes from Riomaggiore to Portovenere and around the little island off Portovenere. At the end of the walk, you'll be dropped off at La Spezia railway station (on the Rome/Genoa line)."
   -
     id: mloocwbk
     heading: 'Highlights of the Cinque Terre walk'
