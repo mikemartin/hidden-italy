@@ -1,6 +1,5 @@
 ---
 id: 49988b0f-ed23-4685-9fde-428666d7a398
-published: false
 blueprint: page
 title: 'Country Style Exclusive - Free Pre/Post Night'
 header_variant: large
@@ -8,7 +7,7 @@ page_builder:
   -
     id: AlnE_xc7Bkb-kv3EUIcnV
     heading: 'Country Style Retreat readers receive a free night'
-    image: denis-zak-wmuyeacdkx4-unsplash.jpg
+    image: offers/bjorn-agerbeek-uh8ghfmgs3y-unsplash.jpg
     image_position: right
     image_aspect: square
     section_background: none
@@ -163,15 +162,6 @@ page_builder:
                     content:
                       -
                         type: text
-                        text: 'Offer applies to the tour price only and excludes any single supplement, additional nights, additional transfers or any other additional charges.'
-              -
-                type: listItem
-                content:
-                  -
-                    type: paragraph
-                    content:
-                      -
-                        type: text
                         text: 'Guided tours are excluded from this offer.'
               -
                 type: listItem
@@ -193,9 +183,9 @@ seo_nofollow: false
 seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
-card_image: guided/trieste-and-friuli/2.7-a.jpg
+card_image: offers/bjorn-agerbeek-uh8ghfmgs3y-unsplash.jpg
 updated_by: 4
-updated_at: 1797892496
+updated_at: 1797892680
 headline: 'Have a night on us!'
 description: 'Enjoy one complimentary night of accommodation immediately before or after your Hidden Italy Self-Guided tour package.'
 og_image: free-pre-or-post-tour-night-og-1797892349.png
