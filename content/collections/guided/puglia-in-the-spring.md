@@ -5,8 +5,8 @@ title: 'Puglia in the Spring - Puglia'
 name: 'Puglia in the Spring'
 region: Puglia
 days: 13
-updated_by: 4
-updated_at: 1797366141
+updated_by: 2
+updated_at: 1797998013
 grade: 2
 inclusions:
   - '12 nights accommodation (see the itinerary for details) in 4-star boutique hotels'
@@ -360,14 +360,6 @@ page_builder:
     section_background: none
     hide_from_subnav: false
   -
-    id: wb_tKPl4JMLeN5EjGP6
-    type: walking_benefits
-    enabled: true
-    tour_type: auto
-    section_background: light
-    show_topography: false
-    hide_from_subnav: true
-  -
     id: bnZVLPZx_iwTf-Aa_Hu_r
     heading: 'What our travellers are saying'
     testimonials:
@@ -378,6 +370,14 @@ page_builder:
     hide_from_subnav: false
     type: testimonials
     enabled: true
+  -
+    id: wb_tKPl4JMLeN5EjGP6
+    type: walking_benefits
+    enabled: true
+    tour_type: auto
+    section_background: light
+    show_topography: false
+    hide_from_subnav: true
 simple_likes: 0
 seasons: spring
 image: guided/puglia-in-the-spring/40.6.jpg
