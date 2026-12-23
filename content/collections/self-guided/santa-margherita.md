@@ -5,8 +5,8 @@ title: 'Santa Margherita Ligure - Liguria'
 name: 'Santa Margherita Ligure'
 region: Liguria
 days: 4
-updated_by: 4
-updated_at: 1797995917
+updated_by: 2
+updated_at: 1797998427
 grade: 2
 inclusions:
   - '3 nights accommodation'
@@ -358,7 +358,7 @@ seasons:
   - autumn
   - summer
   - winter
-headline: "4 days on Italy's chicest coast"
+headline: "4 days on Italy's chicest coastline"
 teaser: 'Enjoy some of the most rewarding walking on the Italian Riviera!'
 summary:
   -
