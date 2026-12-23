@@ -6,7 +6,7 @@ name: 'Italian Riviera 2'
 region: Liguria
 days: 9
 updated_by: 4
-updated_at: 1797412574
+updated_at: 1797996324
 grade: 3
 inclusions:
   - 'Eight nights accommodation'
@@ -440,6 +440,5 @@ seo_nofollow: false
 seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
-availability_text: 'Part 2 of the 15 day Italian Riviera walk'
 overlay_opacity: 15
 ---

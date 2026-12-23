@@ -6,7 +6,7 @@ name: 'Sicily: Mt Etna and Taormina'
 region: Sicily
 days: 8
 updated_by: 4
-updated_at: 1797412742
+updated_at: 1797996365
 grade: 4
 inclusions:
   - 'Private transfers to and from Catania at the beginning and end of the tour'
@@ -56,19 +56,13 @@ page_builder:
               -
                 type: link
                 attrs:
-                  href: null
+                  href: 'statamic://entry::4890c31c-65dd-42bf-8f81-1bd6835115e9'
                   rel: null
-                  target: _blank
+                  target: null
                   title: null
               -
                 type: bold
-            text: 'Sicily: Egadi Islands'
-          -
-            type: text
-            marks:
-              -
-                type: bold
-            text: "\_"
+            text: "Sicily: Egadi Islands\_"
           -
             type: text
             text: 'tour, the perfect way to explore!'

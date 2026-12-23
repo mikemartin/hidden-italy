@@ -6,7 +6,7 @@ name: 'Italian Riviera 1'
 region: Liguria
 days: 8
 updated_by: 4
-updated_at: 1797412528
+updated_at: 1797996294
 grade: 3
 inclusions:
   - 'Seven nights accommodation'
@@ -65,7 +65,7 @@ page_builder:
             marks:
               -
                 type: italic
-            text: 'Please note that the Italian Riviera 1 walk is the first section of the complete 15-day Italian Riviera walk, which takes you the whole length of the eastern Italian Riviera, from Genoa to Portofino, passing through the Cinque Terre along the way. Read about the Italian Riviera 2 '
+            text: 'Please note that the Italian Riviera 1 walk is the first section of the complete 15 day Italian Riviera walk, which takes you the whole length of the eastern Italian Riviera, from Genoa to Portofino, passing through the Cinque Terre along the way. Read about the Italian Riviera 2 '
           -
             type: text
             marks:
@@ -443,6 +443,5 @@ seo_nofollow: false
 seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
-availability_text: 'Part 1 of the 15 day Italian Riviera walk'
 overlay_opacity: 30
 ---
