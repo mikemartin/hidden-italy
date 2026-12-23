@@ -6,7 +6,7 @@ name: 'Sicily: Egadi Islands'
 region: Sicily
 days: 7
 updated_by: 4
-updated_at: 1797412859
+updated_at: 1797996397
 grade: 3
 inclusions:
   - 'Private transfer from Palermo to Trapani on Day 1'
@@ -56,13 +56,13 @@ page_builder:
               -
                 type: link
                 attrs:
-                  href: null
+                  href: 'statamic://entry::0a9fa8ea-0566-4e26-b235-c7a7b1aa9b34'
                   rel: null
-                  target: _blank
+                  target: null
                   title: null
               -
                 type: bold
-            text: "Mt. Etna and Taormina\_"
+            text: "Mt Etna and Taormina\_"
           -
             type: text
             text: 'tour, the perfect way to discover more!'
