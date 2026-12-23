@@ -5,8 +5,8 @@ title: 'Abruzzo and Molise - Apennines & Adriatic Coast'
 name: 'Abruzzo and Molise'
 region: 'Apennines & Adriatic Coast'
 days: 13
-updated_by: 4
-updated_at: 1797366100
+updated_by: 2
+updated_at: 1797997259
 grade: 3
 inclusions:
   - '12 nights accommodation (see the itinerary for details) in hotels and private apartments'
@@ -342,6 +342,15 @@ page_builder:
     heading: 'Frequently asked questions'
     section_background: none
     hide_from_subnav: false
+  -
+    id: MStcqGb8TS4ehOI5wKxUQ
+    heading: 'What our travellers are saying'
+    testimonials:
+      - 7bf3ca0d-050b-471b-90e0-1e5d67fabacc
+      - a4c4333d-6a92-44bb-8261-0343aebfa926
+    section_background: none
+    type: testimonials
+    enabled: true
   -
     id: wb_EJpcUXVATPKqDV4m
     type: walking_benefits
