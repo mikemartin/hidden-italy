@@ -6,7 +6,7 @@ name: 'Cinque Terre'
 region: Liguria
 days: 7
 updated_by: 4
-updated_at: 1797896712
+updated_at: 1797996094
 grade: 3
 inclusions:
   - 'Six nights accommodation'
@@ -47,7 +47,7 @@ page_builder:
         content:
           -
             type: text
-            text: 'This continuous walk along the Cinque Terre follows stone paths that have linked the villages for centuries, starting in Levanto at the eastern end of the'
+            text: 'This continuous walk along the Cinque Terre follows stone paths that have linked the villages for centuries, starting in Levanto at the western end of the'
     title: 'Stone paths linking the villages for centuries'
     images:
       - self-guided/the-cinque-terre/vernazza-6.jpg
@@ -60,7 +60,7 @@ page_builder:
         content:
           -
             type: text
-            text: 'National Park and finishing in glorious Portovenere at the western end of the park. They twist and wind along the rugged coast passing through pine forests and terraced vineyards, with breath-taking views out over the Mediterranean, including the less walked routes from Riomaggiore to Portovenere and around the little island off Portovenere. '
+            text: 'National Park and finishing in glorious Portovenere at the eastern end of the park. They twist and wind along the rugged coast passing through pine forests and terraced vineyards, with breath-taking views out over the Mediterranean, including the less walked routes from Riomaggiore to Portovenere and around the little island off Portovenere. '
       -
         type: paragraph
         content:
@@ -428,6 +428,5 @@ seo_nofollow: false
 seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
-availability_text: 'Optional extra Santa Margherita/Portofino 4-day/3-night'
 overlay_opacity: 30
 ---

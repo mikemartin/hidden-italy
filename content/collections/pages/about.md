@@ -67,7 +67,7 @@ page_builder:
         id: stat_tours
         type: stat
         enabled: true
-        value: '34'
+        value: '35'
         label: 'Walking tours'
         icon: route
       -
@@ -162,6 +162,6 @@ seo_canonical_type: entry
 sitemap_change_frequency: weekly
 sitemap_priority: 0.5
 updated_by: 4
-updated_at: 1797291976
+updated_at: 1797996166
 og_image: about-og-1779331726.png
 ---

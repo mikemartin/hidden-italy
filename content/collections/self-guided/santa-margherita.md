@@ -6,7 +6,7 @@ name: 'Santa Margherita Ligure'
 region: Liguria
 days: 4
 updated_by: 4
-updated_at: 1797890287
+updated_at: 1797995917
 grade: 2
 inclusions:
   - '3 nights accommodation'
@@ -17,7 +17,7 @@ inclusions:
   - 'A curated list of restaurants for each town you visit'
   - '24-hour support from our local manager'
   - 'City taxes are not included in the cost of the tour'
-  - 'Transfers to Levanto at the end of the tour'
+  - 'Transfers to Levanto at the end of the tour for those on our Cinque Terre tour'
 locations: northern-italy
 landscapes:
   - coastal
@@ -34,7 +34,7 @@ page_builder:
         content:
           -
             type: text
-            text: 'Santa Margherita Ligure is a lively and picturesque port at the foot of superb Portofino National Park, a large promontory surrounded by cliffs and small coves, which has some of the most rewarding walking on the Italian Riviera. The slopes of the park are covered with wild thyme, pine and holm oak and offer views over successive headlands from the summit. '
+            text: 'Santa Margherita Ligure is a lively and picturesque port at the foot of the superb Portofino National Park, a large promontory surrounded by cliffs and small coves, which has some of the most rewarding walking on the Italian Riviera. The slopes of the park are covered with wild thyme, pine and holm oak and offer views over successive headlands from the summit. '
     hide_from_subnav: false
     column_right:
       -
@@ -123,12 +123,12 @@ page_builder:
       -
         id: mlooymbz
         title: 'Arrive in Santa Margherita'
-        description: "Arrive in Santa Margherita, one of Liguria's most charming towns. which is easily accessed by rail or road, an ideal base from which to explore this fascinating part of the coast. You'll stay in an excellent 4-star family-run hotel near the waterfront.  After checking into your hotel, go for a walk along the waterfront, do a little shopping, have an aperitivo and then an early dinner, ready for tomorrow's walk!"
+        description: "Arrive in Santa Margherita, one of Liguria's most charming towns, which is easily accessed by rail or road, an ideal base from which to explore this fascinating part of the coast. You'll stay in an excellent 4-star family-run hotel near the waterfront.  After checking into your hotel, go for a walk along the waterfront, do a little shopping, have an aperitivo and then an early dinner, ready for tomorrow's walk!"
         photo: self-guided/primaselezione-portofino-7504460-v2.jpg
       -
         id: mloozlek
         title: 'Walk a beautiful ancient trail'
-        description: 'Your walk starts with a short ferry ride around the promontory to a beautifully restored 1000 year old abbey tucked in a tiny bay that is only accessible by water or on foot. A beautiful, ancient trail takes you from here up through forest to the top of the national park and then back down through olive groves into Santa Margherita. Along the way, you will have the option of detouring to visit the tiny port of Portofino, one of the most picturesque and glamorous spots on the Italian Riviera, sitting on a tidy bay surrounded by cypress pines, olive groves and very expensive boats.'
+        description: 'Your walk starts with a short ferry ride around the promontory to a beautifully restored 1,000-year-old abbey tucked in a tiny bay that is only accessible by water or on foot. A beautiful, ancient trail takes you from here up through forest to the top of the national park and then back down through olive groves into Santa Margherita. Along the way, you will have the option of detouring to visit the tiny port of Portofino, one of the most picturesque and glamorous spots on the Italian Riviera, sitting on a tidy bay surrounded by cypress pines, olive groves and very expensive boats.'
         duration: 3.0
         distance: 9.0
         elevation: 463
@@ -147,8 +147,8 @@ page_builder:
         photo: self-guided/kristine-zale-macro-viewpoint-ezt6quswobq-unsplash.jpg
       -
         id: mlop8uiy
-        title: 'Depart Sant Margherita'
-        description: 'Santa Margherita is well connected by regular trains to Genoa, Milan, Florence and Rome.  Please note, if you are doing the Hidden Italy Cinque Terre walk, after breakfast, you will be transferred to Levanto, a 40 minute drive away, ready to start the next leg of your adventure.'
+        title: 'Depart Santa Margherita'
+        description: 'Santa Margherita is well connected by regular trains to Genoa, Milan, Florence and Rome.  Please note, if you are doing the Hidden Italy Cinque Terre walk, after breakfast, you will be transferred to Levanto, a 40-minute drive away, ready to start the next leg of your adventure.'
         meals_included:
           - breakfast
         photo: self-guided/erinsummer-colorful-5275310.jpg
@@ -170,7 +170,7 @@ page_builder:
             content:
               -
                 type: text
-                text: "The Portofino headland is part of the Parco Naturale Regionale di Portofino and it is one of the most rewarding areas for walking on the whole Ligurian coast, its highest point is Monte di Portofino, 612 metres.  It is encircled by cliffs and small coves and a scattering of gorgeous villages, including Camogli and Portofino itself.  Well-marked trails cross slopes of wild thyme, pine and holm oak forests, with extraordinary views up and down the coast.  There are some long climbs up stone stairs but they are amply reward by the panoramas on the top.  The walks proposed on this tour can be comfortably done in half a day, which leaves you plenty of time to explore the little villages you'll be staying in.  Full details on each walk are on the itinerary."
+                text: 'The Portofino headland is part of the Parco Naturale Regionale di Portofino and it is one of the most rewarding areas for walking on the whole Ligurian coast, its highest point is Monte di Portofino, 612 metres. It is encircled by cliffs and small coves and a scattering of gorgeous villages, including Camogli and Portofino itself. Well-marked trails cross slopes of wild thyme, pine and holm oak forests, with extraordinary views up and down the coast. There are some long climbs up stone stairs but they are amply rewarded by the panoramas on the top. The walks proposed on this tour can be comfortably done in half a day. Full details on each walk are on the itinerary.'
         type: walk
         enabled: true
         image: self-guided/pexels-ahmetyuksek-37965988.jpg
@@ -206,7 +206,7 @@ page_builder:
                 marks:
                   -
                     type: italic
-                text: "Generous breakfasts are included each day.\_Hidden Italy will provide you with a curated list of a range three to four restaurants for each town/village you visit.\_You will be able to make reservations where applicable directly through the Hidden Italy App."
+                text: "Generous breakfasts are included each day.\_Hidden Italy will provide you with a curated list of three to four restaurants for each town/village you visit.\_You will be able to make reservations where applicable directly through the Hidden Italy App."
         media:
           - self-guided/pexels-patrick-kiekebos-844720-38668012-v2.jpg
         type: food
@@ -366,7 +366,7 @@ summary:
     content:
       -
         type: text
-        text: "Spend 4-days/3 nights staying in a 4-star hotel in beautiful Santa Margherita Ligure, a charming fishing village that became a seaside resort at the turn of the 20th century. With its spectacular location at the foot of the Portofino Regional Natural Park, 'Santa' remains one of the most popular resorts of the Riviera, and for very good reason!"
+        text: "Spend 4 days/3 nights staying in a 4-star hotel in beautiful Santa Margherita Ligure, a charming fishing village that became a seaside resort at the turn of the 20th century. With its spectacular location at the foot of the Portofino Regional Natural Park, 'Santa' remains one of the most popular resorts of the Riviera, and for very good reason!"
 price: 'A$2,100 pp'
 show_from: true
 og_image: liguria-the-cinque-terre-og-1779335291.png
