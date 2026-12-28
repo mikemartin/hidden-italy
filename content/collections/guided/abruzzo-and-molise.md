@@ -5,8 +5,8 @@ title: 'Abruzzo and Molise - Apennines & Adriatic Coast'
 name: 'Abruzzo and Molise'
 region: 'Apennines & Adriatic Coast'
 days: 13
-updated_by: 2
-updated_at: 1797997259
+updated_by: 4
+updated_at: 1798493176
 grade: 3
 inclusions:
   - '12 nights accommodation (see the itinerary for details) in hotels and private apartments'
@@ -126,7 +126,7 @@ page_builder:
         meals_included:
           - breakfast
           - lunch
-        photo: guided/abruzzo-and-molise/img_2869.jpg
+        photo: guided/abruzzo-and-molise/day-4.jpg
       -
         id: mlor10w3
         title: "Visit L'Aquila"
@@ -135,7 +135,7 @@ page_builder:
           - breakfast
           - lunch
           - dinner
-        photo: guided/abruzzo-and-molise/img_8768.jpeg
+        photo: guided/abruzzo-and-molise/day-5.jpg
       -
         id: mlor23s2
         title: 'Walk on the Gran Sasso'
@@ -146,7 +146,7 @@ page_builder:
         meals_included:
           - breakfast
           - lunch
-        photo: guided/abruzzo-and-molise/img_2920.jpg
+        photo: guided/abruzzo-and-molise/day-6.jpg
       -
         id: mlor3ri3
         title: 'Transfer to Alto Molise'
@@ -176,7 +176,7 @@ page_builder:
           - breakfast
           - lunch
           - dinner
-        photo: guided/abruzzo-and-molise/img_2830.jpg
+        photo: guided/abruzzo-and-molise/day-9.jpg
       -
         id: mlora14b
         title: 'Walk in ancient beech forest'
